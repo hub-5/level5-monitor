@@ -2,6 +2,291 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "fdf03781efc94ee3",
+      "timestamp": "2026-12-01T13:33:25Z",
+      "url": "https://www.layton.jp/jouki/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.1"
+        },
+        {
+          "kind": "ADDED",
+          "text": "『レイトン教授と蒸気の新世界』完成披露会を開催、特別企画や次回作情報をお届け！"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.1"
+        },
+        {
+          "kind": "ADDED",
+          "text": "「ファイナルトレーラー」 を公開しました！"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ファイナルトレーラー"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "発売日決定PV"
+        },
+        {
+          "kind": "ADDED",
+          "text": "楽曲配信サイトはこちら"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.1\n➕ 『レイトン教授と蒸気の新世界』完成披露会を開催、特別企画や次回作情報をお届け！\n➕ 2026.12.1\n➕ 「ファイナルトレーラー」 を公開しました！\n➕ ファイナルトレーラー\n➖ 発売日決定PV\n➕ 楽曲配信サイトはこちら",
+      "truncated": false
+    },
+    {
+      "id": "90c60cf388221b5c",
+      "timestamp": "2026-12-01T13:33:25Z",
+      "url": "https://www.layton.jp/jouki/fr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professeur Layton et le Nouveau Monde à vapeur",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professeur Layton et le Nouveau Monde à vapeur",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "1/12/2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Trailer de lancement est désormais disponible !"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Trailer de lancement"
+        }
+      ],
+      "rawDetail": "➕ 1/12/2026\n➕ Trailer de lancement est désormais disponible !\n➕ Trailer de lancement",
+      "truncated": false
+    },
+    {
+      "id": "45d404aa85dc96a1",
+      "timestamp": "2026-12-01T13:33:25Z",
+      "url": "https://www.layton.jp/jouki/kr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "레이튼 교수와 증기의 신세계",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 레이튼 교수와 증기의 신세계",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.1"
+        },
+        {
+          "kind": "ADDED",
+          "text": "최종 트레일러 공개!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "최종 트레일러"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.1\n➕ 최종 트레일러 공개!\n➕ 최종 트레일러",
+      "truncated": false
+    },
+    {
+      "id": "cf744e9c42de4e23",
+      "timestamp": "2026-12-01T13:33:25Z",
+      "url": "https://www.layton.jp/jouki/movie/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "ムービー | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ムービー | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "ファイナルトレーラー"
+        }
+      ],
+      "rawDetail": "➕ ファイナルトレーラー",
+      "truncated": false
+    },
+    {
+      "id": "4edf4fa3882e0c99",
+      "timestamp": "2026-12-01T13:33:25Z",
+      "url": "https://www.layton.jp/jouki/premiere/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "レイトン教授と蒸気の新世界 完成披露会",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界 完成披露会",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "LEVEL5ch（YouTube）"
+        }
+      ],
+      "rawDetail": "➕ LEVEL5ch（YouTube）",
+      "truncated": false
+    },
+    {
+      "id": "487c884ee12752a0",
+      "timestamp": "2026-12-01T13:33:25Z",
+      "url": "https://www.layton.jp/jouki/product/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "商品情報 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 商品情報 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "※店舗で購入した初回版のダウンロード番号（チケット）を引き換えた方も対象になります。"
+        },
+        {
+          "kind": "ADDED",
+          "text": "※店舗で購入した初回版のダウンロード番号（チケット）を引き換えた方も対象になります。"
+        }
+      ],
+      "rawDetail": "➕ ※店舗で購入した初回版のダウンロード番号（チケット）を引き換えた方も対象になります。\n➕ ※店舗で購入した初回版のダウンロード番号（チケット）を引き換えた方も対象になります。",
+      "truncated": false
+    },
+    {
+      "id": "883fe164c29839ef",
+      "timestamp": "2026-12-01T13:33:25Z",
+      "url": "https://www.layton.jp/jouki/topics/261009/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "※ダウンロード版の予約開始は、後日ご案内します。"
+        },
+        {
+          "kind": "ADDED",
+          "text": "※店舗で購入した初回版のダウンロード番号（チケット）を引き換えた方も対象になります。"
+        }
+      ],
+      "rawDetail": "➖ ※ダウンロード版の予約開始は、後日ご案内します。\n➕ ※店舗で購入した初回版のダウンロード番号（チケット）を引き換えた方も対象になります。",
+      "truncated": false
+    },
+    {
+      "id": "eeee41d3fd5b7217",
+      "timestamp": "2026-12-01T13:33:25Z",
+      "url": "https://www.layton.jp/jouki/zh-tw/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "雷頓教授與蒸氣新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 雷頓教授與蒸氣新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.1"
+        },
+        {
+          "kind": "ADDED",
+          "text": "發售前宣傳影片 現已公開！"
+        },
+        {
+          "kind": "ADDED",
+          "text": "發售前宣傳影片"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.1\n➕ 發售前宣傳影片 現已公開！\n➕ 發售前宣傳影片",
+      "truncated": false
+    },
+    {
+      "id": "430bca8f2f7d6d5e",
+      "timestamp": "2026-12-01T13:33:25Z",
+      "url": "https://www.layton.jp/jouki/topics/261201/",
+      "franchise": "professor-layton",
+      "type": "PAGE_NEW",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "OTHER",
+          "text": "トピックス | レイトン教授と蒸気の新世界"
+        },
+        {
+          "kind": "OTHER",
+          "text": "レイトンシリーズサイト"
+        },
+        {
+          "kind": "OTHER",
+          "text": "日本語"
+        },
+        {
+          "kind": "OTHER",
+          "text": "English US"
+        },
+        {
+          "kind": "OTHER",
+          "text": "English UK"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Français"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Italiano"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Deutsch"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Español"
+        },
+        {
+          "kind": "OTHER",
+          "text": "繁體中文"
+        },
+        {
+          "kind": "OTHER",
+          "text": "简体中文"
+        },
+        {
+          "kind": "OTHER",
+          "text": "한국어"
+        },
+        {
+          "kind": "OTHER",
+          "text": "トップページ"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ゲーム概要"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ムービー"
+        },
+        {
+          "kind": "OTHER",
+          "text": "商品情報"
+        },
+        {
+          "kind": "OTHER",
+          "text": "トピックス"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Nintendo Switch™ 2 ／Nintendo Switch™ ／PlayStation®5／Steam®"
+        },
+        {
+          "kind": "OTHER",
+          "text": "『レイトン教授と蒸気の新世界』"
+        },
+        {
+          "kind": "OTHER",
+          "text": "完成披露会を開催…"
+        }
+      ],
+      "rawDetail": "トピックス | レイトン教授と蒸気の新世界\nレイトンシリーズサイト\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nトップページ\nゲーム概要\nムービー\n商品情報\nトピックス\nNintendo Switch™ 2 ／Nintendo Switch™ ／PlayStation®5／Steam®\n『レイトン教授と蒸気の新世界』\n完成披露会を開催…",
+      "truncated": true
+    },
+    {
       "id": "7ccfb163b5569f33",
       "timestamp": "2026-12-01T13:23:36Z",
       "url": "https://www.layton.jp/jouki/de/",
