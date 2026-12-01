@@ -2,6 +2,156 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "7ccfb163b5569f33",
+      "timestamp": "2026-12-01T13:23:36Z",
+      "url": "https://www.layton.jp/jouki/de/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton und die Neue Welt des Dampfes",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton und die Neue Welt des Dampfes",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "1.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Launch-Trailer jetzt verfügbar!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Launch-Trailer"
+        }
+      ],
+      "rawDetail": "➕ 1.12.2026\n➕ Launch-Trailer jetzt verfügbar!\n➕ Launch-Trailer",
+      "truncated": false
+    },
+    {
+      "id": "b206c2a993b8d9da",
+      "timestamp": "2026-12-01T13:23:36Z",
+      "url": "https://www.layton.jp/jouki/en-gb/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton and the New World of Steam",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "1.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Launch Trailer Now Available!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Launch Trailer"
+        }
+      ],
+      "rawDetail": "➕ 1.12.2026\n➕ Launch Trailer Now Available!\n➕ Launch Trailer",
+      "truncated": false
+    },
+    {
+      "id": "55e4d63783e6f85e",
+      "timestamp": "2026-12-01T13:23:36Z",
+      "url": "https://www.layton.jp/jouki/en-us/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton and the New World of Steam",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.1.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Launch Trailer Now Available!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Launch Trailer"
+        }
+      ],
+      "rawDetail": "➕ 12.1.2026\n➕ Launch Trailer Now Available!\n➕ Launch Trailer",
+      "truncated": false
+    },
+    {
+      "id": "12aa44d5057b982c",
+      "timestamp": "2026-12-01T13:23:36Z",
+      "url": "https://www.layton.jp/jouki/es/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "El profesor Layton y el Nuevo Mundo a vapor",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): El profesor Layton y el Nuevo Mundo a vapor",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "1.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "¡Ya está disponible el Tráiler de lanzamiento !"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Tráiler de lanzamiento"
+        }
+      ],
+      "rawDetail": "➕ 1.12.2026\n➕ ¡Ya está disponible el Tráiler de lanzamiento !\n➕ Tráiler de lanzamiento",
+      "truncated": false
+    },
+    {
+      "id": "e27ba6011a7e815a",
+      "timestamp": "2026-12-01T13:23:36Z",
+      "url": "https://www.layton.jp/jouki/it/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Il professor Layton e il Nuovo Mondo a vapore",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Il professor Layton e il Nuovo Mondo a vapore",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "1.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Trailer di lancio ora disponibile!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Trailer di lancio"
+        }
+      ],
+      "rawDetail": "➕ 1.12.2026\n➕ Trailer di lancio ora disponibile!\n➕ Trailer di lancio",
+      "truncated": false
+    },
+    {
+      "id": "5d155fea40bab1d3",
+      "timestamp": "2026-12-01T13:23:36Z",
+      "url": "https://www.layton.jp/jouki/zh-cn/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "雷顿教授与蒸汽新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 雷顿教授与蒸汽新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.1"
+        },
+        {
+          "kind": "ADDED",
+          "text": "发售前宣传视频 现已公开！"
+        },
+        {
+          "kind": "ADDED",
+          "text": "发售前宣传视频"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.1\n➕ 发售前宣传视频 现已公开！\n➕ 发售前宣传视频",
+      "truncated": false
+    },
+    {
       "id": "14acbbd07a07defa",
       "timestamp": "2026-12-01T08:23:37Z",
       "url": "https://www.layton.jp/jouki/premiere/",
