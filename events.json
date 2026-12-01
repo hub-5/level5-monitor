@@ -2,6 +2,27 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "14acbbd07a07defa",
+      "timestamp": "2026-12-01T08:23:37Z",
+      "url": "https://www.layton.jp/jouki/premiere/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "レイトン教授と蒸気の新世界 完成披露会",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界 完成披露会",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "ご視聴ありがとうございました。"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "LEVEL5ch（YouTube）"
+        }
+      ],
+      "rawDetail": "➕ ご視聴ありがとうございました。\n➖ LEVEL5ch（YouTube）",
+      "truncated": false
+    },
+    {
       "id": "92a56d95ab015bb7",
       "timestamp": "2026-11-30T09:13:44Z",
       "url": "https://www.layton.jp/jouki/premiere/",
