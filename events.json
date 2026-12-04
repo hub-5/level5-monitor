@@ -2,6 +2,454 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "d8d56c9c692c730e",
+      "timestamp": "2026-12-04T08:03:58Z",
+      "url": "https://www.inazuma.jp/victory-road/best-shot/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "結果発表 | 感動共有! #イナズマベストショットキャンペーン | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 結果発表 | 感動共有! #イナズマベストショットキャンペーン | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        }
+      ],
+      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
+      "truncated": false
+    },
+    {
+      "id": "0557af84b3e1e0c7",
+      "timestamp": "2026-12-04T08:03:58Z",
+      "url": "https://www.inazuma.jp/victory-road/character/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        }
+      ],
+      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
+      "truncated": false
+    },
+    {
+      "id": "8e8e1e46c5400a6c",
+      "timestamp": "2026-12-04T08:03:58Z",
+      "url": "https://www.inazuma.jp/victory-road/character/chronicle/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "クロニクル | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): クロニクル | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        }
+      ],
+      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
+      "truncated": false
+    },
+    {
+      "id": "615eb51276baf09b",
+      "timestamp": "2026-12-04T08:03:58Z",
+      "url": "https://www.inazuma.jp/victory-road/character/hokuyo/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "北陽学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 北陽学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        }
+      ],
+      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
+      "truncated": false
+    },
+    {
+      "id": "fcb1e631e960fb01",
+      "timestamp": "2026-12-04T08:03:58Z",
+      "url": "https://www.inazuma.jp/victory-road/character/nagumohara-select/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "南雲原中 セレクトキャラ | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 南雲原中 セレクトキャラ | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        }
+      ],
+      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
+      "truncated": false
+    },
+    {
+      "id": "0bcd75b489e90585",
+      "timestamp": "2026-12-04T08:03:58Z",
+      "url": "https://www.inazuma.jp/victory-road/character/nagumohara/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "南雲原中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 南雲原中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        }
+      ],
+      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
+      "truncated": false
+    },
+    {
+      "id": "a0a2d5ca548ae7f0",
+      "timestamp": "2026-12-04T08:03:58Z",
+      "url": "https://www.inazuma.jp/victory-road/character/nishinomiya/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "西ノ宮中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 西ノ宮中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        }
+      ],
+      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
+      "truncated": false
+    },
+    {
+      "id": "8d9d6373da069aed",
+      "timestamp": "2026-12-04T08:03:58Z",
+      "url": "https://www.inazuma.jp/victory-road/character/raimon/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "雷門中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 雷門中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        }
+      ],
+      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
+      "truncated": false
+    },
+    {
+      "id": "02176d9dbe95381b",
+      "timestamp": "2026-12-04T08:03:58Z",
+      "url": "https://www.inazuma.jp/victory-road/character/teikoku/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "帝国学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 帝国学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        }
+      ],
+      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
+      "truncated": false
+    },
+    {
+      "id": "7777d70e7321a00a",
+      "timestamp": "2026-12-04T08:03:58Z",
+      "url": "https://www.inazuma.jp/victory-road/character/tofuikokukan/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "東風異国館 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 東風異国館 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        }
+      ],
+      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
+      "truncated": false
+    },
+    {
+      "id": "57499420e9d511bf",
+      "timestamp": "2026-12-04T08:03:58Z",
+      "url": "https://www.inazuma.jp/victory-road/chronicle/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "クロニクルモード | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): クロニクルモード | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        }
+      ],
+      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
+      "truncated": false
+    },
+    {
+      "id": "d47e5591a468290f",
+      "timestamp": "2026-12-04T08:03:58Z",
+      "url": "https://www.inazuma.jp/victory-road/eula/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "エンドユーザーライセンス契約書 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): エンドユーザーライセンス契約書 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        }
+      ],
+      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
+      "truncated": false
+    },
+    {
+      "id": "c08e8664d0a26baf",
+      "timestamp": "2026-12-04T08:03:58Z",
+      "url": "https://www.inazuma.jp/victory-road/guide/cross-save/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "クロスセーブを行う方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): クロスセーブを行う方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        }
+      ],
+      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
+      "truncated": false
+    },
+    {
+      "id": "6df65dcc08e2799e",
+      "timestamp": "2026-12-04T08:03:58Z",
+      "url": "https://www.inazuma.jp/victory-road/guide/faq/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "よくあるご質問 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): よくあるご質問 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        }
+      ],
+      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
+      "truncated": false
+    },
+    {
+      "id": "b479bf07ddd524ee",
+      "timestamp": "2026-12-04T08:03:58Z",
+      "url": "https://www.inazuma.jp/victory-road/guide/password/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "あいことば入力方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): あいことば入力方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        }
+      ],
+      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
+      "truncated": false
+    },
+    {
+      "id": "f6555914b2a5276d",
+      "timestamp": "2026-12-04T08:03:58Z",
+      "url": "https://www.inazuma.jp/victory-road/guideline/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "動画・静止画投稿に関するガイドライン | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 動画・静止画投稿に関するガイドライン | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        }
+      ],
+      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
+      "truncated": false
+    },
+    {
       "id": "fdf03781efc94ee3",
       "timestamp": "2026-12-01T13:33:25Z",
       "url": "https://www.layton.jp/jouki/",
