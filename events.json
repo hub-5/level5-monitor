@@ -2,6 +2,82 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "01184f3ea8c49913",
+      "timestamp": "2026-12-04T08:13:19Z",
+      "url": "https://www.inazuma.jp/victory-road/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.4"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ver.7.3.0配信のお知らせ（Nintendo Switch 2／Nintendo Switch）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.4"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ver.7.3.1配信のお知らせ（PlayStation®5／PlayStation®4／Steam）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.4"
+        }
+      ],
+      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n➕ 2026.12.4\n➕ ver.7.3.0配信のお知らせ（Nintendo Switch 2／Nintendo Switch）\n➕ 2026.12.4\n➕ ver.7.3.1配信のお知らせ（PlayStation®5／PlayStation®4／Steam）\n➕ 2026.12.4\n…y 13 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
+      "id": "a2e9ae99f3f1372b",
+      "timestamp": "2026-12-04T08:13:19Z",
+      "url": "https://www.inazuma.jp/victory-road/competition/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "対戦 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 対戦 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "（2026.11.11更新）",
+          "newText": "（2026.12.4更新）"
+        }
+      ],
+      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
+      "truncated": false
+    },
+    {
       "id": "d8d56c9c692c730e",
       "timestamp": "2026-12-04T08:03:58Z",
       "url": "https://www.inazuma.jp/victory-road/best-shot/",
