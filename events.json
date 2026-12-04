@@ -2,6 +2,807 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "698bfb7b601fb9e1",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.4"
+        },
+        {
+          "kind": "ADDED",
+          "text": "「動画・静止画・攻略情報等の投稿および掲載に関するガイドライン」 、 「ストリーマーキット」 を公開しました！"
+        },
+        {
+          "kind": "ADDED",
+          "text": "動画・静止画・攻略情報等の"
+        },
+        {
+          "kind": "ADDED",
+          "text": "投稿および掲載に関するガイドライン"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ストリーマーキット"
+        },
+        {
+          "kind": "ADDED",
+          "text": "動画・静止画・攻略情報等の"
+        },
+        {
+          "kind": "ADDED",
+          "text": "投稿および掲載に関するガイドライン"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ストリーマーキット"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.4\n➕ 「動画・静止画・攻略情報等の投稿および掲載に関するガイドライン」 、 「ストリーマーキット」 を公開しました！\n➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット\n➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット",
+      "truncated": false
+    },
+    {
+      "id": "2822c512c79d6d0a",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/de/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton und die Neue Welt des Dampfes",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton und die Neue Welt des Dampfes",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "4.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Richtlinien zur Veröffentlichung von Videos, Bildern, Spieltipps, Komplettlösungen und weiteren Inhalten & Streamer-Kit ab sofort verfügbar!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Richtlinien zur Veröffentlichung von Videos, Bildern, Spieltipps, Komplettlösungen und weiteren Inhalten"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Streamer-Kit"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Richtlinien zur Veröffentlichung von Videos, Bildern, Spieltipps, Komplettlösungen und weiteren Inhalten"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Streamer-Kit"
+        }
+      ],
+      "rawDetail": "➕ 4.12.2026\n➕ Richtlinien zur Veröffentlichung von Videos, Bildern, Spieltipps, Komplettlösungen und weiteren Inhalten & Streamer-Kit ab sofort verfügbar!\n➕ Richtlinien zur Veröffentlichung von Videos, Bildern, Spieltipps, Komplettlösungen und weiteren Inhalten\n➕ Streamer-Kit\n➕ Richtlinien zur Veröffentlichung von Videos, Bildern, Spieltipps, Komplettlösungen und weiteren Inhalten\n➕ Streamer-Kit",
+      "truncated": false
+    },
+    {
+      "id": "fa2bdc8aa7de6d32",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/en-gb/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton and the New World of Steam",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "4.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Guidelines for Posting Videos, Images, Gameplay Tips, Walkthroughs, and Other Content & Streamer Kit Now Available!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Guidelines for Posting Videos, Images, Gameplay Tips, Walkthroughs, and Other Content"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Streamer Kit"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Guidelines for Posting Videos, Images, Gameplay Tips, Walkthroughs, and Other Content"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Streamer Kit"
+        }
+      ],
+      "rawDetail": "➕ 4.12.2026\n➕ Guidelines for Posting Videos, Images, Gameplay Tips, Walkthroughs, and Other Content & Streamer Kit Now Available!\n➕ Guidelines for Posting Videos, Images, Gameplay Tips, Walkthroughs, and Other Content\n➕ Streamer Kit\n➕ Guidelines for Posting Videos, Images, Gameplay Tips, Walkthroughs, and Other Content\n➕ Streamer Kit",
+      "truncated": false
+    },
+    {
+      "id": "b8e15f3036815cba",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/en-us/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton and the New World of Steam",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.4.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Guidelines for Posting Videos, Images, Gameplay Tips, Walkthroughs, and Other Content & Streamer Kit Now Available!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Guidelines for Posting Videos, Images, Gameplay Tips, Walkthroughs, and Other Content"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Streamer Kit"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Guidelines for Posting Videos, Images, Gameplay Tips, Walkthroughs, and Other Content"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Streamer Kit"
+        }
+      ],
+      "rawDetail": "➕ 12.4.2026\n➕ Guidelines for Posting Videos, Images, Gameplay Tips, Walkthroughs, and Other Content & Streamer Kit Now Available!\n➕ Guidelines for Posting Videos, Images, Gameplay Tips, Walkthroughs, and Other Content\n➕ Streamer Kit\n➕ Guidelines for Posting Videos, Images, Gameplay Tips, Walkthroughs, and Other Content\n➕ Streamer Kit",
+      "truncated": false
+    },
+    {
+      "id": "0e7538a46855b41d",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/es/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "El profesor Layton y el Nuevo Mundo a vapor",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): El profesor Layton y el Nuevo Mundo a vapor",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "4.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "¡Ya está disponible la guía de publicación de imágenes, vídeos, consejos de juego, guías u otros contenidos ! ¡También está disponible el kit para streamers !"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Guía de publicación de imágenes, vídeos, consejos de juego, guías u otros contenidos"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Kit para streamers"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Guía de publicación de imágenes, vídeos, consejos de juego, guías u otros contenidos"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Kit para streamers"
+        }
+      ],
+      "rawDetail": "➕ 4.12.2026\n➕ ¡Ya está disponible la guía de publicación de imágenes, vídeos, consejos de juego, guías u otros contenidos ! ¡También está disponible el kit para streamers !\n➕ Guía de publicación de imágenes, vídeos, consejos de juego, guías u otros contenidos\n➕ Kit para streamers\n➕ Guía de publicación de imágenes, vídeos, consejos de juego, guías u otros contenidos\n➕ Kit para streamers",
+      "truncated": false
+    },
+    {
+      "id": "05e559a837cdf4dd",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/fr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professeur Layton et le Nouveau Monde à vapeur",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professeur Layton et le Nouveau Monde à vapeur",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "4/12/2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Les consignes relatives à la diffusion de vidéos, d'images, d'astuces de jeu, de guides ou autres types de contenus, ainsi que le kit du streamer, sont disponibles !"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Consignes relatives à la diffusion de vidéos, d'images, d'astuces de jeu, de guides ou autres types de contenus"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Kit du streamer"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Consignes relatives à la diffusion de vidéos, d'images, d'astuces de jeu, de guides ou autres types de contenus"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Kit du streamer"
+        }
+      ],
+      "rawDetail": "➕ 4/12/2026\n➕ Les consignes relatives à la diffusion de vidéos, d'images, d'astuces de jeu, de guides ou autres types de contenus, ainsi que le kit du streamer, sont disponibles !\n➕ Consignes relatives à la diffusion de vidéos, d'images, d'astuces de jeu, de guides ou autres types de contenus\n➕ Kit du streamer\n➕ Consignes relatives à la diffusion de vidéos, d'images, d'astuces de jeu, de guides ou autres types de contenus\n➕ Kit du streamer",
+      "truncated": false
+    },
+    {
+      "id": "ee825ea3d242b775",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/game/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "ゲーム概要 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ゲーム概要 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "動画・静止画・攻略情報等の"
+        },
+        {
+          "kind": "ADDED",
+          "text": "投稿および掲載に関するガイドライン"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ストリーマーキット"
+        }
+      ],
+      "rawDetail": "➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット",
+      "truncated": false
+    },
+    {
+      "id": "1ddfeafd3d6aa787",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/history/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "「レイトン教授」シリーズ作品紹介 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 「レイトン教授」シリーズ作品紹介 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "動画・静止画・攻略情報等の"
+        },
+        {
+          "kind": "ADDED",
+          "text": "投稿および掲載に関するガイドライン"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ストリーマーキット"
+        }
+      ],
+      "rawDetail": "➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット",
+      "truncated": false
+    },
+    {
+      "id": "b4a440685050c7be",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/it/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Il professor Layton e il Nuovo Mondo a vapore",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Il professor Layton e il Nuovo Mondo a vapore",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "4.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Le regole per la condivisione di video, immagini, consigli di gioco, guide, altri contenuti e il kit per gli streamer sono ora disponibili!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Regole per la condivisione di video, immagini, consigli di gioco, guide e altri contenuti"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Kit per gli streamer"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Regole per la condivisione di video, immagini, consigli di gioco, guide e altri contenuti"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Kit per gli streamer"
+        }
+      ],
+      "rawDetail": "➕ 4.12.2026\n➕ Le regole per la condivisione di video, immagini, consigli di gioco, guide, altri contenuti e il kit per gli streamer sono ora disponibili!\n➕ Regole per la condivisione di video, immagini, consigli di gioco, guide e altri contenuti\n➕ Kit per gli streamer\n➕ Regole per la condivisione di video, immagini, consigli di gioco, guide e altri contenuti\n➕ Kit per gli streamer",
+      "truncated": false
+    },
+    {
+      "id": "21d17536d1da35d6",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/kr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "레이튼 교수와 증기의 신세계",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 레이튼 교수와 증기의 신세계",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.4"
+        },
+        {
+          "kind": "ADDED",
+          "text": "「 동영상, 이미지, 공략 정보 등의 게시·게재 가이드라인 」 및 「 스트리머 키트 」 공개!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "동영상, 이미지, 공략 정보 등의 게시·게재 가이드라인"
+        },
+        {
+          "kind": "ADDED",
+          "text": "스트리머 키트"
+        },
+        {
+          "kind": "ADDED",
+          "text": "동영상, 이미지, 공략 정보 등의 게시·게재 가이드라인"
+        },
+        {
+          "kind": "ADDED",
+          "text": "스트리머 키트"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.4\n➕ 「 동영상, 이미지, 공략 정보 등의 게시·게재 가이드라인 」 및 「 스트리머 키트 」 공개!\n➕ 동영상, 이미지, 공략 정보 등의 게시·게재 가이드라인\n➕ 스트리머 키트\n➕ 동영상, 이미지, 공략 정보 등의 게시·게재 가이드라인\n➕ 스트리머 키트",
+      "truncated": false
+    },
+    {
+      "id": "b23482eed3e76fc1",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/movie/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "ムービー | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ムービー | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "動画・静止画・攻略情報等の"
+        },
+        {
+          "kind": "ADDED",
+          "text": "投稿および掲載に関するガイドライン"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ストリーマーキット"
+        }
+      ],
+      "rawDetail": "➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット",
+      "truncated": false
+    },
+    {
+      "id": "12006f97eca59d42",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/product/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "商品情報 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 商品情報 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "動画・静止画・攻略情報等の"
+        },
+        {
+          "kind": "ADDED",
+          "text": "投稿および掲載に関するガイドライン"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ストリーマーキット"
+        }
+      ],
+      "rawDetail": "➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット",
+      "truncated": false
+    },
+    {
+      "id": "5b30efa4ed080246",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/topics/240929/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "動画・静止画・攻略情報等の"
+        },
+        {
+          "kind": "ADDED",
+          "text": "投稿および掲載に関するガイドライン"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ストリーマーキット"
+        }
+      ],
+      "rawDetail": "➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット",
+      "truncated": false
+    },
+    {
+      "id": "daccc3bfcf97bf1a",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/topics/250925/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "動画・静止画・攻略情報等の"
+        },
+        {
+          "kind": "ADDED",
+          "text": "投稿および掲載に関するガイドライン"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ストリーマーキット"
+        }
+      ],
+      "rawDetail": "➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット",
+      "truncated": false
+    },
+    {
+      "id": "5f7dfa32707bd151",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/topics/261001/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "動画・静止画・攻略情報等の"
+        },
+        {
+          "kind": "ADDED",
+          "text": "投稿および掲載に関するガイドライン"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ストリーマーキット"
+        }
+      ],
+      "rawDetail": "➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット",
+      "truncated": false
+    },
+    {
+      "id": "08ffeff78b558c15",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/topics/261009/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "動画・静止画・攻略情報等の"
+        },
+        {
+          "kind": "ADDED",
+          "text": "投稿および掲載に関するガイドライン"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ストリーマーキット"
+        }
+      ],
+      "rawDetail": "➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット",
+      "truncated": false
+    },
+    {
+      "id": "fa67be58d6e7dca9",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/topics/261201/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "動画・静止画・攻略情報等の"
+        },
+        {
+          "kind": "ADDED",
+          "text": "投稿および掲載に関するガイドライン"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ストリーマーキット"
+        }
+      ],
+      "rawDetail": "➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット",
+      "truncated": false
+    },
+    {
+      "id": "38e6322e19cbdb4a",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/zh-cn/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "雷顿教授与蒸汽新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 雷顿教授与蒸汽新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.4"
+        },
+        {
+          "kind": "ADDED",
+          "text": "视频、图片、攻略信息等内容的发布及上传细则 及 直播素材包 现已发布！"
+        },
+        {
+          "kind": "ADDED",
+          "text": "视频、图片、攻略信息等内容的"
+        },
+        {
+          "kind": "ADDED",
+          "text": "发布及上传细则"
+        },
+        {
+          "kind": "ADDED",
+          "text": "直播素材包"
+        },
+        {
+          "kind": "ADDED",
+          "text": "视频、图片、攻略信息等内容的"
+        },
+        {
+          "kind": "ADDED",
+          "text": "发布及上传细则"
+        },
+        {
+          "kind": "ADDED",
+          "text": "直播素材包"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.4\n➕ 视频、图片、攻略信息等内容的发布及上传细则 及 直播素材包 现已发布！\n➕ 视频、图片、攻略信息等内容的\n➕ 发布及上传细则\n➕ 直播素材包\n➕ 视频、图片、攻略信息等内容的\n➕ 发布及上传细则\n➕ 直播素材包",
+      "truncated": false
+    },
+    {
+      "id": "ef84fc0bd5478103",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/zh-tw/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "雷頓教授與蒸氣新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 雷頓教授與蒸氣新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.4"
+        },
+        {
+          "kind": "ADDED",
+          "text": "「 影片、圖像及遊戲攻略的發布與刊載準則 」、「 實況主素材包 」現已公開！"
+        },
+        {
+          "kind": "ADDED",
+          "text": "影片、圖像及遊戲攻略的"
+        },
+        {
+          "kind": "ADDED",
+          "text": "發布與刊載準則"
+        },
+        {
+          "kind": "ADDED",
+          "text": "實況主素材包"
+        },
+        {
+          "kind": "ADDED",
+          "text": "影片、圖像及遊戲攻略的"
+        },
+        {
+          "kind": "ADDED",
+          "text": "發布與刊載準則"
+        },
+        {
+          "kind": "ADDED",
+          "text": "實況主素材包"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.4\n➕ 「 影片、圖像及遊戲攻略的發布與刊載準則 」、「 實況主素材包 」現已公開！\n➕ 影片、圖像及遊戲攻略的\n➕ 發布與刊載準則\n➕ 實況主素材包\n➕ 影片、圖像及遊戲攻略的\n➕ 發布與刊載準則\n➕ 實況主素材包",
+      "truncated": false
+    },
+    {
+      "id": "11affc804a5863ae",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/guideline/",
+      "franchise": "professor-layton",
+      "type": "PAGE_NEW",
+      "title": "動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界",
+      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): 動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "OTHER",
+          "text": "動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界"
+        },
+        {
+          "kind": "OTHER",
+          "text": "レイトンシリーズサイト"
+        },
+        {
+          "kind": "OTHER",
+          "text": "日本語"
+        },
+        {
+          "kind": "OTHER",
+          "text": "English US"
+        },
+        {
+          "kind": "OTHER",
+          "text": "English UK"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Français"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Italiano"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Deutsch"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Español"
+        },
+        {
+          "kind": "OTHER",
+          "text": "繁體中文"
+        },
+        {
+          "kind": "OTHER",
+          "text": "简体中文"
+        },
+        {
+          "kind": "OTHER",
+          "text": "한국어"
+        },
+        {
+          "kind": "OTHER",
+          "text": "トップページ"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ゲーム概要"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ムービー"
+        },
+        {
+          "kind": "OTHER",
+          "text": "商品情報"
+        },
+        {
+          "kind": "OTHER",
+          "text": "動画・静止画・攻略情報等の"
+        },
+        {
+          "kind": "OTHER",
+          "text": "投稿および掲載に関するガイドライン"
+        },
+        {
+          "kind": "OTHER",
+          "text": "動画・静止画・攻略情報等の投稿"
+        },
+        {
+          "kind": "OTHER",
+          "text": "および掲載について"
+        },
+        {
+          "kind": "OTHER",
+          "text": "『レイトン教…"
+        }
+      ],
+      "rawDetail": "動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界\nレイトンシリーズサイト\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nトップページ\nゲーム概要\nムービー\n商品情報\n動画・静止画・攻略情報等の\n投稿および掲載に関するガイドライン\n動画・静止画・攻略情報等の投稿\nおよび掲載について\n『レイトン教…",
+      "truncated": true
+    },
+    {
+      "id": "672a716888a66cd5",
+      "timestamp": "2026-12-04T09:13:21Z",
+      "url": "https://www.layton.jp/jouki/streamer-kit/",
+      "franchise": "professor-layton",
+      "type": "PAGE_NEW",
+      "title": "ストリーマーキット | レイトン教授と蒸気の新世界",
+      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): ストリーマーキット | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "OTHER",
+          "text": "ストリーマーキット | レイトン教授と蒸気の新世界"
+        },
+        {
+          "kind": "OTHER",
+          "text": "レイトンシリーズサイト"
+        },
+        {
+          "kind": "OTHER",
+          "text": "日本語"
+        },
+        {
+          "kind": "OTHER",
+          "text": "English US"
+        },
+        {
+          "kind": "OTHER",
+          "text": "English UK"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Français"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Italiano"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Deutsch"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Español"
+        },
+        {
+          "kind": "OTHER",
+          "text": "繁體中文"
+        },
+        {
+          "kind": "OTHER",
+          "text": "简体中文"
+        },
+        {
+          "kind": "OTHER",
+          "text": "한국어"
+        },
+        {
+          "kind": "OTHER",
+          "text": "トップページ"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ゲーム概要"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ムービー"
+        },
+        {
+          "kind": "OTHER",
+          "text": "商品情報"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ストリーマーキット"
+        },
+        {
+          "kind": "OTHER",
+          "text": "「レイトン教授と蒸気の新世界 ストリーマーキット」では、配信の際に使用できる「レイトン教授と蒸気の新世界」をモチーフにした様々な素材を公開しています。…"
+        }
+      ],
+      "rawDetail": "ストリーマーキット | レイトン教授と蒸気の新世界\nレイトンシリーズサイト\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nトップページ\nゲーム概要\nムービー\n商品情報\nストリーマーキット\n「レイトン教授と蒸気の新世界 ストリーマーキット」では、配信の際に使用できる「レイトン教授と蒸気の新世界」をモチーフにした様々な素材を公開しています。…",
+      "truncated": true
+    },
+    {
       "id": "01184f3ea8c49913",
       "timestamp": "2026-12-04T08:13:19Z",
       "url": "https://www.inazuma.jp/victory-road/",
