@@ -2,6 +2,76 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "0e7525914e44a0cb",
+      "timestamp": "2026-12-05T06:13:12Z",
+      "url": "https://www.layton.jp/jouki/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.5"
+        },
+        {
+          "kind": "ADDED",
+          "text": "「TVCM 家族会議篇」 、 「TVCM 言わないで篇」 、 「TVCM 家族でひらめいた篇」 を公開しました！"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "東京ゲームショウ2026 試遊体験版 プレイ動画"
+        },
+        {
+          "kind": "ADDED",
+          "text": "TVCM 家族会議篇"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "PV（LEVEL5 VISION 2026 II Ver.）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "TVCM 言わないで篇"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "The Making of \"The New World\" Theme Song"
+        },
+        {
+          "kind": "ADDED",
+          "text": "TVCM 家族でひらめいた篇"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.5\n➕ 「TVCM 家族会議篇」 、 「TVCM 言わないで篇」 、 「TVCM 家族でひらめいた篇」 を公開しました！\n➖ 東京ゲームショウ2026 試遊体験版 プレイ動画\n➕ TVCM 家族会議篇\n➖ PV（LEVEL5 VISION 2026 II Ver.）\n➕ TVCM 言わないで篇\n➖ The Making of \"The New World\" Theme Song\n➕ TVCM 家族でひらめいた篇",
+      "truncated": false
+    },
+    {
+      "id": "0f68704894205100",
+      "timestamp": "2026-12-05T06:13:12Z",
+      "url": "https://www.layton.jp/jouki/movie/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "ムービー | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ムービー | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "TVCM 家族会議篇"
+        },
+        {
+          "kind": "ADDED",
+          "text": "TVCM 言わないで篇"
+        },
+        {
+          "kind": "ADDED",
+          "text": "TVCM 家族でひらめいた篇"
+        }
+      ],
+      "rawDetail": "➕ TVCM 家族会議篇\n➕ TVCM 言わないで篇\n➕ TVCM 家族でひらめいた篇",
+      "truncated": false
+    },
+    {
       "id": "698bfb7b601fb9e1",
       "timestamp": "2026-12-04T09:13:21Z",
       "url": "https://www.layton.jp/jouki/",
