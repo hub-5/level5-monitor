@@ -2,6 +2,40 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "d8e71e020c91b74d",
+      "timestamp": "2026-12-07T11:53:38Z",
+      "url": "https://www.layton.jp/jouki/en-gb/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton and the New World of Steam",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
+      "lines": [
+        {
+          "kind": "OTHER",
+          "text": "✏️ Latest Info on Characters & Cast~~␣~~, Main Theme Song !"
+        }
+      ],
+      "rawDetail": "✏️ Latest Info on Characters & Cast~~␣~~, Main Theme Song !",
+      "truncated": false
+    },
+    {
+      "id": "92b906baf1314231",
+      "timestamp": "2026-12-07T11:53:38Z",
+      "url": "https://www.layton.jp/jouki/zh-cn/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "雷顿教授与蒸汽新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 雷顿教授与蒸汽新世界",
+      "lines": [
+        {
+          "kind": "OTHER",
+          "text": "✏️ 角色 、~~␣~~配音阵容~~␣~~、 主题曲 相关内容更新！"
+        }
+      ],
+      "rawDetail": "✏️ 角色 、~~␣~~配音阵容~~␣~~、 主题曲 相关内容更新！",
+      "truncated": false
+    },
+    {
       "id": "9f86024fd1a5e7af",
       "timestamp": "2026-12-07T11:33:24Z",
       "url": "https://www.layton.jp/jouki/",
