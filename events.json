@@ -2,6 +2,111 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "2238f19a26690349",
+      "timestamp": "2026-12-07T09:23:40Z",
+      "url": "https://www.inazuma.jp/victory-road/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.7"
+        },
+        {
+          "kind": "ADDED",
+          "text": "無料でたっぷり遊べる体験版の配信が決定！"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.7\n➕ 無料でたっぷり遊べる体験版の配信が決定！",
+      "truncated": false
+    },
+    {
+      "id": "369e6138b3ed39b3",
+      "timestamp": "2026-12-07T09:23:40Z",
+      "url": "https://www.inazuma.jp/victory-road/de/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Helden der Siegesstraße",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Helden der Siegesstraße",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.7"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Inazuma Eleven: Victory Road Free Content-Packed Demo Coming Soon!"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.7\n➕ Inazuma Eleven: Victory Road Free Content-Packed Demo Coming Soon!",
+      "truncated": false
+    },
+    {
+      "id": "3bf2a4767ae2f903",
+      "timestamp": "2026-12-07T09:23:40Z",
+      "url": "https://www.inazuma.jp/victory-road/en/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Victory Road",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.7"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Inazuma Eleven: Victory Road Free Content-Packed Demo Coming Soon!"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.7\n➕ Inazuma Eleven: Victory Road Free Content-Packed Demo Coming Soon!",
+      "truncated": false
+    },
+    {
+      "id": "e3ddf8cfd9eb4ca0",
+      "timestamp": "2026-12-07T09:23:40Z",
+      "url": "https://www.inazuma.jp/victory-road/es/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Heroes' Victory Road",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Heroes' Victory Road",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.7"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Inazuma Eleven: Victory Road Free Content-Packed Demo Coming Soon!"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.7\n➕ Inazuma Eleven: Victory Road Free Content-Packed Demo Coming Soon!",
+      "truncated": false
+    },
+    {
+      "id": "3aadff3c5af14e0b",
+      "timestamp": "2026-12-07T09:23:40Z",
+      "url": "https://www.inazuma.jp/victory-road/fr/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Victory Road",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.7"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Inazuma Eleven: Victory Road Free Content-Packed Demo Coming Soon!"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.7\n➕ Inazuma Eleven: Victory Road Free Content-Packed Demo Coming Soon!",
+      "truncated": false
+    },
+    {
       "id": "0e7525914e44a0cb",
       "timestamp": "2026-12-05T06:13:12Z",
       "url": "https://www.layton.jp/jouki/",
