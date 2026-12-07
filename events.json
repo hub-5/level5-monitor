@@ -2,6 +2,40 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "38469edaf0e797f7",
+      "timestamp": "2026-12-07T12:03:46Z",
+      "url": "https://www.layton.jp/jouki/kr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "레이튼 교수와 증기의 신세계",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 레이튼 교수와 증기의 신세계",
+      "lines": [
+        {
+          "kind": "OTHER",
+          "text": "✏️ 「캐릭터」 , 「성우진」~~␣~~, 「메인 테마곡 정보」 업데이트!"
+        }
+      ],
+      "rawDetail": "✏️ 「캐릭터」 , 「성우진」~~␣~~, 「메인 테마곡 정보」 업데이트!",
+      "truncated": false
+    },
+    {
+      "id": "65915712035dfce9",
+      "timestamp": "2026-12-07T12:03:46Z",
+      "url": "https://www.layton.jp/jouki/zh-tw/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "雷頓教授與蒸氣新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 雷頓教授與蒸氣新世界",
+      "lines": [
+        {
+          "kind": "OTHER",
+          "text": "✏️ 「角色」 、~~␣~~「配音陣容」~~␣~~、 「主題曲」 資訊更新！"
+        }
+      ],
+      "rawDetail": "✏️ 「角色」 、~~␣~~「配音陣容」~~␣~~、 「主題曲」 資訊更新！",
+      "truncated": false
+    },
+    {
       "id": "d8e71e020c91b74d",
       "timestamp": "2026-12-07T11:53:38Z",
       "url": "https://www.layton.jp/jouki/en-gb/",
