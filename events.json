@@ -2,6 +2,131 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "7c4cb62df3d78725",
+      "timestamp": "2026-12-07T12:13:40Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/ver_1_3_2/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_NEW",
+      "title": "アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Nueva página en Fantasy Life i (FLI): アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "OTHER",
+          "text": "アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ファンタジーライフシリーズサイト"
+        },
+        {
+          "kind": "OTHER",
+          "text": "日本語"
+        },
+        {
+          "kind": "OTHER",
+          "text": "English"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Français"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Italiano"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Deutsch"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Español"
+        },
+        {
+          "kind": "OTHER",
+          "text": "繁體中文"
+        },
+        {
+          "kind": "OTHER",
+          "text": "简体中文"
+        },
+        {
+          "kind": "OTHER",
+          "text": "한국어"
+        },
+        {
+          "kind": "OTHER",
+          "text": "MENU"
+        },
+        {
+          "kind": "OTHER",
+          "text": "トップページ"
+        },
+        {
+          "kind": "OTHER",
+          "text": "島での楽しみ方"
+        },
+        {
+          "kind": "OTHER",
+          "text": "バカデッカーナ"
+        },
+        {
+          "kind": "OTHER",
+          "text": "大陸"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ストーリー／"
+        },
+        {
+          "kind": "OTHER",
+          "text": "キャラクター"
+        },
+        {
+          "kind": "OTHER",
+          "text": "14 のライフ"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ムービー"
+        },
+        {
+          "kind": "OTHER",
+          "text": "商品情報"
+        },
+        {
+          "kind": "OTHER",
+          "text": "トップページ"
+        },
+        {
+          "kind": "OTHER",
+          "text": "島での楽しみ方"
+        },
+        {
+          "kind": "OTHER",
+          "text": "バカデッカーナ"
+        },
+        {
+          "kind": "OTHER",
+          "text": "大陸"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ストーリー／"
+        },
+        {
+          "kind": "OTHER",
+          "text": "キャラクター"
+        },
+        {
+          "kind": "OTHER",
+          "text": "14…"
+        }
+      ],
+      "rawDetail": "アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女\nファンタジーライフシリーズサイト\n日本語\nEnglish\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nMENU\nトップページ\n島での楽しみ方\nバカデッカーナ\n大陸\nストーリー／\nキャラクター\n14 のライフ\nムービー\n商品情報\nトップページ\n島での楽しみ方\nバカデッカーナ\n大陸\nストーリー／\nキャラクター\n14…",
+      "truncated": true
+    },
+    {
       "id": "38469edaf0e797f7",
       "timestamp": "2026-12-07T12:03:46Z",
       "url": "https://www.layton.jp/jouki/kr/",
