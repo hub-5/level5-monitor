@@ -2,6 +2,1014 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "9f86024fd1a5e7af",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.7"
+        },
+        {
+          "kind": "ADDED",
+          "text": "「クロスセーブを行う方法」 、 「よくあるご質問」 、 「日刊ナゾ通信に関する機能の更新について」 を公開しました！"
+        },
+        {
+          "kind": "ADDED",
+          "text": "アップデート情報 （2026.12.7更新）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "クロスセーブを行う方法"
+        },
+        {
+          "kind": "ADDED",
+          "text": "よくあるご質問"
+        },
+        {
+          "kind": "ADDED",
+          "text": "アップデート情報 （2026.12.7更新）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "クロスセーブを行う方法"
+        },
+        {
+          "kind": "ADDED",
+          "text": "よくあるご質問"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.7\n➕ 「クロスセーブを行う方法」 、 「よくあるご質問」 、 「日刊ナゾ通信に関する機能の更新について」 を公開しました！\n➕ アップデート情報 （2026.12.7更新）\n➕ クロスセーブを行う方法\n➕ よくあるご質問\n➕ アップデート情報 （2026.12.7更新）\n➕ クロスセーブを行う方法\n➕ よくあるご質問",
+      "truncated": false
+    },
+    {
+      "id": "ca07514e5a17360e",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/de/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton und die Neue Welt des Dampfes",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton und die Neue Welt des Dampfes",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "7.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Cross-Save-Anleitung , FAQ und Kleines Update für „Rätsel des Tages“ jetzt verfügbar!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Aktualisierungsinfo"
+        },
+        {
+          "kind": "ADDED",
+          "text": "(Aktualisierungsdatum: 7.12.2026 [JST])"
+        },
+        {
+          "kind": "ADDED",
+          "text": "So funktioniert Cross-Save"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Häufig gestellte Fragen"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Aktualisierungsinfo"
+        },
+        {
+          "kind": "ADDED",
+          "text": "(Aktualisierungsdatum: 7.12.2026 [JST])"
+        }
+      ],
+      "rawDetail": "➕ 7.12.2026\n➕ Cross-Save-Anleitung , FAQ und Kleines Update für „Rätsel des Tages“ jetzt verfügbar!\n➕ Aktualisierungsinfo\n➕ (Aktualisierungsdatum: 7.12.2026 [JST])\n➕ So funktioniert Cross-Save\n➕ Häufig gestellte Fragen\n➕ Aktualisierungsinfo\n➕ (Aktualisierungsdatum: 7.12.2026 [JST])\n…y 2 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
+      "id": "df493636f7a2453f",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/en-gb/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton and the New World of Steam",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "7.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Cross-Save Guide , FAQ , and Minor Update to the Daily Puzzle Feature Now Available!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "1.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Completion Celebration Event Successfully Held!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Update Information"
+        },
+        {
+          "kind": "ADDED",
+          "text": "(Update Date: 7.12.2026 [JST])"
+        },
+        {
+          "kind": "ADDED",
+          "text": "How to Use Cross-Save"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Frequently Asked Questions"
+        }
+      ],
+      "rawDetail": "➕ 7.12.2026\n➕ Cross-Save Guide , FAQ , and Minor Update to the Daily Puzzle Feature Now Available!\n➕ 1.12.2026\n➕ Completion Celebration Event Successfully Held!\n➕ Update Information\n➕ (Update Date: 7.12.2026 [JST])\n➕ How to Use Cross-Save\n➕ Frequently Asked Questions\n…y 4 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
+      "id": "7ad1f34fb8b28d4c",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/en-us/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton and the New World of Steam",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.7.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Cross-Save Guide , FAQ , and Minor Update to the Daily Puzzle Feature Now Available!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "12.1.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Completion Celebration Event Successfully Held!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Update Information"
+        },
+        {
+          "kind": "ADDED",
+          "text": "(Update Date: 12.7.2026 [JST])"
+        },
+        {
+          "kind": "ADDED",
+          "text": "How to Use Cross-Save"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Frequently Asked Questions"
+        }
+      ],
+      "rawDetail": "➕ 12.7.2026\n➕ Cross-Save Guide , FAQ , and Minor Update to the Daily Puzzle Feature Now Available!\n➕ 12.1.2026\n➕ Completion Celebration Event Successfully Held!\n➕ Update Information\n➕ (Update Date: 12.7.2026 [JST])\n➕ How to Use Cross-Save\n➕ Frequently Asked Questions\n…y 4 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
+      "id": "dc37e18701f1da31",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/es/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "El profesor Layton y el Nuevo Mundo a vapor",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): El profesor Layton y el Nuevo Mundo a vapor",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "7.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "¡Ya están disponibles las páginas de guardado multiplataforma , preguntas frecuentes y actualización de \"Puzles diarios\" !"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Información de actualizaciones"
+        },
+        {
+          "kind": "ADDED",
+          "text": "(Última actualización: 7.12.2026 (JST))"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Cómo utilizar el guardado multiplataforma"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Preguntas frecuentes"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Información de actualizaciones"
+        },
+        {
+          "kind": "ADDED",
+          "text": "(Última actualización: 7.12.2026 (JST))"
+        }
+      ],
+      "rawDetail": "➕ 7.12.2026\n➕ ¡Ya están disponibles las páginas de guardado multiplataforma , preguntas frecuentes y actualización de \"Puzles diarios\" !\n➕ Información de actualizaciones\n➕ (Última actualización: 7.12.2026 (JST))\n➕ Cómo utilizar el guardado multiplataforma\n➕ Preguntas frecuentes\n➕ Información de actualizaciones\n➕ (Última actualización: 7.12.2026 (JST))\n…y 2 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
+      "id": "8f6817a372dd548c",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/fr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professeur Layton et le Nouveau Monde à vapeur",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professeur Layton et le Nouveau Monde à vapeur",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "7/12/2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Les pages : « Comment effectuer une sauvegarde multi-plateforme », « Foire aux questions » et une mise à jour des énigmes du jour sont désormais disponibles !"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Informations relatives aux mises à jour"
+        },
+        {
+          "kind": "ADDED",
+          "text": "(Dernière actualisation : 7/12/2026 (JST))"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Comment effectuer une sauvegarde multi-plateforme"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Foire aux questions"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Informations relatives aux mises à jour"
+        },
+        {
+          "kind": "ADDED",
+          "text": "(Dernière actualisation : 7/12/2026 (JST))"
+        }
+      ],
+      "rawDetail": "➕ 7/12/2026\n➕ Les pages : « Comment effectuer une sauvegarde multi-plateforme », « Foire aux questions » et une mise à jour des énigmes du jour sont désormais disponibles !\n➕ Informations relatives aux mises à jour\n➕ (Dernière actualisation : 7/12/2026 (JST))\n➕ Comment effectuer une sauvegarde multi-plateforme\n➕ Foire aux questions\n➕ Informations relatives aux mises à jour\n➕ (Dernière actualisation : 7/12/2026 (JST))\n…y 2 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
+      "id": "d4827379b286e068",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/game/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "ゲーム概要 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ゲーム概要 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "アップデート情報 （2026.12.7更新）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "クロスセーブを行う方法"
+        },
+        {
+          "kind": "ADDED",
+          "text": "よくあるご質問"
+        }
+      ],
+      "rawDetail": "➕ アップデート情報 （2026.12.7更新）\n➕ クロスセーブを行う方法\n➕ よくあるご質問",
+      "truncated": false
+    },
+    {
+      "id": "fd3c529fda74941e",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/guideline/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "アップデート情報 （2026.12.7更新）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "クロスセーブを行う方法"
+        },
+        {
+          "kind": "ADDED",
+          "text": "よくあるご質問"
+        }
+      ],
+      "rawDetail": "➕ アップデート情報 （2026.12.7更新）\n➕ クロスセーブを行う方法\n➕ よくあるご質問",
+      "truncated": false
+    },
+    {
+      "id": "919e761aafacae37",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/history/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "「レイトン教授」シリーズ作品紹介 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 「レイトン教授」シリーズ作品紹介 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "アップデート情報 （2026.12.7更新）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "クロスセーブを行う方法"
+        },
+        {
+          "kind": "ADDED",
+          "text": "よくあるご質問"
+        }
+      ],
+      "rawDetail": "➕ アップデート情報 （2026.12.7更新）\n➕ クロスセーブを行う方法\n➕ よくあるご質問",
+      "truncated": false
+    },
+    {
+      "id": "31ce764396058f3a",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/it/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Il professor Layton e il Nuovo Mondo a vapore",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Il professor Layton e il Nuovo Mondo a vapore",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "7.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Ora disponibili la guida al Cross Save , le FAQ e un piccolo aggiornamento alla funzione \"Enigma del giorno\"!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Informazioni sull'aggiornamento"
+        },
+        {
+          "kind": "ADDED",
+          "text": "(Data di aggiornamento: 7.12.2026 [JST])"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Come effettuare il Cross Save"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Domande frequenti"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Informazioni sull'aggiornamento"
+        },
+        {
+          "kind": "ADDED",
+          "text": "(Data di aggiornamento: 7.12.2026 [JST])"
+        }
+      ],
+      "rawDetail": "➕ 7.12.2026\n➕ Ora disponibili la guida al Cross Save , le FAQ e un piccolo aggiornamento alla funzione \"Enigma del giorno\"!\n➕ Informazioni sull'aggiornamento\n➕ (Data di aggiornamento: 7.12.2026 [JST])\n➕ Come effettuare il Cross Save\n➕ Domande frequenti\n➕ Informazioni sull'aggiornamento\n➕ (Data di aggiornamento: 7.12.2026 [JST])\n…y 2 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
+      "id": "15a7e60db5fc9460",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/kr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "레이튼 교수와 증기의 신세계",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 레이튼 교수와 증기의 신세계",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.7"
+        },
+        {
+          "kind": "ADDED",
+          "text": "「 공유 데이터 이용 방법 」, 「 자주 묻는 질문 」, 「 오늘의 수수께끼 관련 기능 업데이트 」 안내!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "업데이트 정보"
+        },
+        {
+          "kind": "ADDED",
+          "text": "(2026.12.7)"
+        },
+        {
+          "kind": "ADDED",
+          "text": "공유 데이터 이용 방법"
+        },
+        {
+          "kind": "ADDED",
+          "text": "자주 묻는 질문"
+        },
+        {
+          "kind": "ADDED",
+          "text": "업데이트 정보"
+        },
+        {
+          "kind": "ADDED",
+          "text": "(2026.12.7)"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.7\n➕ 「 공유 데이터 이용 방법 」, 「 자주 묻는 질문 」, 「 오늘의 수수께끼 관련 기능 업데이트 」 안내!\n➕ 업데이트 정보\n➕ (2026.12.7)\n➕ 공유 데이터 이용 방법\n➕ 자주 묻는 질문\n➕ 업데이트 정보\n➕ (2026.12.7)\n…y 2 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
+      "id": "8deb0180f2cd92f7",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/movie/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "ムービー | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ムービー | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "アップデート情報 （2026.12.7更新）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "クロスセーブを行う方法"
+        },
+        {
+          "kind": "ADDED",
+          "text": "よくあるご質問"
+        }
+      ],
+      "rawDetail": "➕ アップデート情報 （2026.12.7更新）\n➕ クロスセーブを行う方法\n➕ よくあるご質問",
+      "truncated": false
+    },
+    {
+      "id": "c7c7b3a15cbebf6d",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/product/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "商品情報 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 商品情報 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "アップデート情報 （2026.12.7更新）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "クロスセーブを行う方法"
+        },
+        {
+          "kind": "ADDED",
+          "text": "よくあるご質問"
+        }
+      ],
+      "rawDetail": "➕ アップデート情報 （2026.12.7更新）\n➕ クロスセーブを行う方法\n➕ よくあるご質問",
+      "truncated": false
+    },
+    {
+      "id": "6e795a93cbf6c862",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/streamer-kit/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "ストリーマーキット | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ストリーマーキット | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "アップデート情報 （2026.12.7更新）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "クロスセーブを行う方法"
+        },
+        {
+          "kind": "ADDED",
+          "text": "よくあるご質問"
+        }
+      ],
+      "rawDetail": "➕ アップデート情報 （2026.12.7更新）\n➕ クロスセーブを行う方法\n➕ よくあるご質問",
+      "truncated": false
+    },
+    {
+      "id": "2155d06756757f9d",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/topics/240929/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "アップデート情報 （2026.12.7更新）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "クロスセーブを行う方法"
+        },
+        {
+          "kind": "ADDED",
+          "text": "よくあるご質問"
+        }
+      ],
+      "rawDetail": "➕ アップデート情報 （2026.12.7更新）\n➕ クロスセーブを行う方法\n➕ よくあるご質問",
+      "truncated": false
+    },
+    {
+      "id": "530617b71e400508",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/topics/250925/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "アップデート情報 （2026.12.7更新）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "クロスセーブを行う方法"
+        },
+        {
+          "kind": "ADDED",
+          "text": "よくあるご質問"
+        }
+      ],
+      "rawDetail": "➕ アップデート情報 （2026.12.7更新）\n➕ クロスセーブを行う方法\n➕ よくあるご質問",
+      "truncated": false
+    },
+    {
+      "id": "eb87f550084e964f",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/topics/261001/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "アップデート情報 （2026.12.7更新）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "クロスセーブを行う方法"
+        },
+        {
+          "kind": "ADDED",
+          "text": "よくあるご質問"
+        }
+      ],
+      "rawDetail": "➕ アップデート情報 （2026.12.7更新）\n➕ クロスセーブを行う方法\n➕ よくあるご質問",
+      "truncated": false
+    },
+    {
+      "id": "d9ecea5b48fed706",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/topics/261009/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "アップデート情報 （2026.12.7更新）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "クロスセーブを行う方法"
+        },
+        {
+          "kind": "ADDED",
+          "text": "よくあるご質問"
+        }
+      ],
+      "rawDetail": "➕ アップデート情報 （2026.12.7更新）\n➕ クロスセーブを行う方法\n➕ よくあるご質問",
+      "truncated": false
+    },
+    {
+      "id": "a0c9e4fdedc24742",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/topics/261201/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "アップデート情報 （2026.12.7更新）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "クロスセーブを行う方法"
+        },
+        {
+          "kind": "ADDED",
+          "text": "よくあるご質問"
+        }
+      ],
+      "rawDetail": "➕ アップデート情報 （2026.12.7更新）\n➕ クロスセーブを行う方法\n➕ よくあるご質問",
+      "truncated": false
+    },
+    {
+      "id": "50999987a000c78e",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/zh-cn/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "雷顿教授与蒸汽新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 雷顿教授与蒸汽新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.7"
+        },
+        {
+          "kind": "ADDED",
+          "text": "共享存档操作指南 、 常见问题 、 每日谜题功能更新公告 现已公开！"
+        },
+        {
+          "kind": "ADDED",
+          "text": "版本更新公告"
+        },
+        {
+          "kind": "ADDED",
+          "text": "（2026.12.7）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "共享存档操作指南"
+        },
+        {
+          "kind": "ADDED",
+          "text": "常见问题"
+        },
+        {
+          "kind": "ADDED",
+          "text": "版本更新公告"
+        },
+        {
+          "kind": "ADDED",
+          "text": "（2026.12.7）"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.7\n➕ 共享存档操作指南 、 常见问题 、 每日谜题功能更新公告 现已公开！\n➕ 版本更新公告\n➕ （2026.12.7）\n➕ 共享存档操作指南\n➕ 常见问题\n➕ 版本更新公告\n➕ （2026.12.7）\n…y 2 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
+      "id": "98fb690ba830104e",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/zh-tw/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "雷頓教授與蒸氣新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 雷頓教授與蒸氣新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.7"
+        },
+        {
+          "kind": "ADDED",
+          "text": "「 跨平台存檔操作方法 」、「 常見問題 」、「 每日謎題功能更新資訊 」現已公開！"
+        },
+        {
+          "kind": "ADDED",
+          "text": "版本更新資訊"
+        },
+        {
+          "kind": "ADDED",
+          "text": "（2026.12.7）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "跨平台存檔操作方法"
+        },
+        {
+          "kind": "ADDED",
+          "text": "常見問題"
+        },
+        {
+          "kind": "ADDED",
+          "text": "版本更新資訊"
+        },
+        {
+          "kind": "ADDED",
+          "text": "（2026.12.7）"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.7\n➕ 「 跨平台存檔操作方法 」、「 常見問題 」、「 每日謎題功能更新資訊 」現已公開！\n➕ 版本更新資訊\n➕ （2026.12.7）\n➕ 跨平台存檔操作方法\n➕ 常見問題\n➕ 版本更新資訊\n➕ （2026.12.7）\n…y 2 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
+      "id": "68417ccb95d4f596",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/guide/cross-save/",
+      "franchise": "professor-layton",
+      "type": "PAGE_NEW",
+      "title": "クロスセーブを行う方法 | レイトン教授と蒸気の新世界",
+      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): クロスセーブを行う方法 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "OTHER",
+          "text": "クロスセーブを行う方法 | レイトン教授と蒸気の新世界"
+        },
+        {
+          "kind": "OTHER",
+          "text": "レイトンシリーズサイト"
+        },
+        {
+          "kind": "OTHER",
+          "text": "日本語"
+        },
+        {
+          "kind": "OTHER",
+          "text": "English US"
+        },
+        {
+          "kind": "OTHER",
+          "text": "English UK"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Français"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Italiano"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Deutsch"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Español"
+        },
+        {
+          "kind": "OTHER",
+          "text": "繁體中文"
+        },
+        {
+          "kind": "OTHER",
+          "text": "简体中文"
+        },
+        {
+          "kind": "OTHER",
+          "text": "한국어"
+        },
+        {
+          "kind": "OTHER",
+          "text": "トップページ"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ゲーム概要"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ムービー"
+        },
+        {
+          "kind": "OTHER",
+          "text": "商品情報"
+        },
+        {
+          "kind": "OTHER",
+          "text": "クロスセーブを行う方法"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Epic Gamesアカウントと連携することで、"
+        },
+        {
+          "kind": "OTHER",
+          "text": "異なるプラットフォーム間でクロスセーブが可能になります。"
+        },
+        {
+          "kind": "OTHER",
+          "text": "クロスセーブにおける注意事項"
+        },
+        {
+          "kind": "OTHER",
+          "text": "●…"
+        }
+      ],
+      "rawDetail": "クロスセーブを行う方法 | レイトン教授と蒸気の新世界\nレイトンシリーズサイト\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nトップページ\nゲーム概要\nムービー\n商品情報\nクロスセーブを行う方法\nEpic Gamesアカウントと連携することで、\n異なるプラットフォーム間でクロスセーブが可能になります。\nクロスセーブにおける注意事項\n●…",
+      "truncated": true
+    },
+    {
+      "id": "dc633c4fa4ea602c",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/guide/faq/",
+      "franchise": "professor-layton",
+      "type": "PAGE_NEW",
+      "title": "よくあるご質問 | レイトン教授と蒸気の新世界",
+      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): よくあるご質問 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "OTHER",
+          "text": "よくあるご質問 | レイトン教授と蒸気の新世界"
+        },
+        {
+          "kind": "OTHER",
+          "text": "レイトンシリーズサイト"
+        },
+        {
+          "kind": "OTHER",
+          "text": "日本語"
+        },
+        {
+          "kind": "OTHER",
+          "text": "English US"
+        },
+        {
+          "kind": "OTHER",
+          "text": "English UK"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Français"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Italiano"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Deutsch"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Español"
+        },
+        {
+          "kind": "OTHER",
+          "text": "繁體中文"
+        },
+        {
+          "kind": "OTHER",
+          "text": "简体中文"
+        },
+        {
+          "kind": "OTHER",
+          "text": "한국어"
+        },
+        {
+          "kind": "OTHER",
+          "text": "トップページ"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ゲーム概要"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ムービー"
+        },
+        {
+          "kind": "OTHER",
+          "text": "商品情報"
+        },
+        {
+          "kind": "OTHER",
+          "text": "よくあるご質問"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Nintendo Switch版を、Nintendo Switch 2版にアップグレードすることはできますか？"
+        },
+        {
+          "kind": "OTHER",
+          "text": "いいえ、Nintendo Switch版をNi…"
+        }
+      ],
+      "rawDetail": "よくあるご質問 | レイトン教授と蒸気の新世界\nレイトンシリーズサイト\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nトップページ\nゲーム概要\nムービー\n商品情報\nよくあるご質問\nNintendo Switch版を、Nintendo Switch 2版にアップグレードすることはできますか？\nいいえ、Nintendo Switch版をNi…",
+      "truncated": true
+    },
+    {
+      "id": "19e56e444ad9d8c8",
+      "timestamp": "2026-12-07T11:33:24Z",
+      "url": "https://www.layton.jp/jouki/patchnote/261207/",
+      "franchise": "professor-layton",
+      "type": "PAGE_NEW",
+      "title": "日刊ナゾ通信に関する機能の更新について | レイトン教授と蒸気の新世界",
+      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): 日刊ナゾ通信に関する機能の更新について | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "OTHER",
+          "text": "日刊ナゾ通信に関する機能の更新について | レイトン教授と蒸気の新世界"
+        },
+        {
+          "kind": "OTHER",
+          "text": "レイトンシリーズサイト"
+        },
+        {
+          "kind": "OTHER",
+          "text": "日本語"
+        },
+        {
+          "kind": "OTHER",
+          "text": "English US"
+        },
+        {
+          "kind": "OTHER",
+          "text": "English UK"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Français"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Italiano"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Deutsch"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Español"
+        },
+        {
+          "kind": "OTHER",
+          "text": "繁體中文"
+        },
+        {
+          "kind": "OTHER",
+          "text": "简体中文"
+        },
+        {
+          "kind": "OTHER",
+          "text": "한국어"
+        },
+        {
+          "kind": "OTHER",
+          "text": "トップページ"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ゲーム概要"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ムービー"
+        },
+        {
+          "kind": "OTHER",
+          "text": "商品情報"
+        },
+        {
+          "kind": "OTHER",
+          "text": "アップデート情報"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Switch"
+        },
+        {
+          "kind": "OTHER",
+          "text": "日刊ナゾ通信に関する機能の更新について"
+        },
+        {
+          "kind": "OTHER",
+          "text": "更新日：2026.12.7 [JST]"
+        },
+        {
+          "kind": "OTHER",
+          "text": "発売に合わせ、Nintendo Swi…"
+        }
+      ],
+      "rawDetail": "日刊ナゾ通信に関する機能の更新について | レイトン教授と蒸気の新世界\nレイトンシリーズサイト\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nトップページ\nゲーム概要\nムービー\n商品情報\nアップデート情報\nSwitch\n日刊ナゾ通信に関する機能の更新について\n更新日：2026.12.7 [JST]\n発売に合わせ、Nintendo Swi…",
+      "truncated": true
+    },
+    {
       "id": "2238f19a26690349",
       "timestamp": "2026-12-07T09:23:40Z",
       "url": "https://www.inazuma.jp/victory-road/",
