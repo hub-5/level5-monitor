@@ -2,6 +2,95 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "656c2a7ba843b9d0",
+      "timestamp": "2026-12-08T10:43:33Z",
+      "url": "https://www.layton.jp/jouki/de/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton und die Neue Welt des Dampfes",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton und die Neue Welt des Dampfes",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "Aktualisierungsinfo"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Update-Informationen"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Aktualisierungsdatum: 7.12.2026 [JST])",
+          "newText": "(Datum des Updates: 7.12.2026 [JST])"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Aktualisierungsinfo"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Update-Informationen"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Aktualisierungsdatum: 7.12.2026 [JST])",
+          "newText": "(Datum des Updates: 7.12.2026 [JST])"
+        },
+        {
+          "kind": "OTHER",
+          "text": "✏️ ***␣**Die unbefugte Vervielfältig**ung oder Weiterverbreit**ung von Texten, Bildern, Audio- oder Videoinhalten dieser Website ist strengstens untersagt."
+        }
+      ],
+      "rawDetail": "➖ Aktualisierungsinfo\n➕ Update-Informationen\n✏️ (~~Aktualisierungsd~~**D**atum** des Updates**: 7.12.2026 [JST])\n➖ Aktualisierungsinfo\n➕ Update-Informationen\n✏️ (~~Aktualisierungsd~~**D**atum** des Updates**: 7.12.2026 [JST])\n✏️ ***␣**Die unbefugte Vervielfältig**ung oder Weiterverbreit**ung von Texten, Bildern, Audio- oder Videoinhalten dieser Website ist strengstens untersagt.",
+      "truncated": false
+    },
+    {
+      "id": "8339c5c2d044814c",
+      "timestamp": "2026-12-08T10:43:33Z",
+      "url": "https://www.layton.jp/jouki/es/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "El profesor Layton y el Nuevo Mundo a vapor",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): El profesor Layton y el Nuevo Mundo a vapor",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "(Última actualización: 7.12.2026 (JST))",
+          "newText": "(Última actualización: 7.12.2026 [JST])"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Última actualización: 7.12.2026 (JST))",
+          "newText": "(Última actualización: 7.12.2026 [JST])"
+        }
+      ],
+      "rawDetail": "✏️ (Última actualización: 7.12.2026 ~~(~~**[**JST**]**)~~)~~\n✏️ (Última actualización: 7.12.2026 ~~(~~**[**JST**]**)~~)~~",
+      "truncated": false
+    },
+    {
+      "id": "d4fc48230118c1cc",
+      "timestamp": "2026-12-08T10:43:33Z",
+      "url": "https://www.layton.jp/jouki/it/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Il professor Layton e il Nuovo Mondo a vapore",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Il professor Layton e il Nuovo Mondo a vapore",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "Tiene traccia degli enigmi che Layton e i suoi compagni devono ancora risolvere.",
+          "newText": "Tiene traccia degli enigmi che Layton e Luke devono ancora risolvere."
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "*La riproduzione non autorizzata di qualsiasi testo, immagine, audio o video presente su questo sito è severamente proibita.",
+          "newText": "*La riproduzione o ridistribuzione non autorizzata di qualsiasi testo, immagine, audio o video presente su questo sito web è severamente proibita."
+        }
+      ],
+      "rawDetail": "✏️ Tiene traccia degli enigmi che Layton e ~~i s~~**L**u~~oi compagni~~**ke** devono ancora risolvere.\n✏️ *La riprod**uzione o ridistrib**uzione non autorizzata di qualsiasi testo, immagine, audio o video presente su questo sito **web **è severamente proibita.",
+      "truncated": false
+    },
+    {
       "id": "4b8c5caeada66fc0",
       "timestamp": "2026-12-08T08:13:34Z",
       "url": "https://www.layton.jp/jouki/fr/",
