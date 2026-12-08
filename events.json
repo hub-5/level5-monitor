@@ -2,6 +2,29 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "4b8c5caeada66fc0",
+      "timestamp": "2026-12-08T08:13:34Z",
+      "url": "https://www.layton.jp/jouki/fr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professeur Layton et le Nouveau Monde à vapeur",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professeur Layton et le Nouveau Monde à vapeur",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "(Dernière actualisation : 7/12/2026 (JST))",
+          "newText": "(Dernière actualisation : 7/12/2026 [JST])"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Dernière actualisation : 7/12/2026 (JST))",
+          "newText": "(Dernière actualisation : 7/12/2026 [JST])"
+        }
+      ],
+      "rawDetail": "✏️ (Dernière actualisation : 7/12/2026 ~~(~~**[**JST**]**)~~)~~\n✏️ (Dernière actualisation : 7/12/2026 ~~(~~**[**JST**]**)~~)~~",
+      "truncated": false
+    },
+    {
       "id": "7c4cb62df3d78725",
       "timestamp": "2026-12-07T12:13:40Z",
       "url": "https://www.fantasylife.jp/fli/patchnote/ver_1_3_2/",
