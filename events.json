@@ -2,6 +2,224 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "60c44ace5209db85",
+      "timestamp": "2026-12-09T16:43:35Z",
+      "url": "https://www.layton.jp/jouki/guide/cross-save/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "クロスセーブを行う方法 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): クロスセーブを行う方法 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "毎日新しいナゾを配信"
+        },
+        {
+          "kind": "ADDED",
+          "text": "日刊ナゾ通信"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "2026年12月10日（木）予定",
+          "newText": "2026年12月10日（木）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "©LEVEL5 Inc.",
+          "newText": "©2026 LEVEL5 Inc."
+        }
+      ],
+      "rawDetail": "➕ 毎日新しいナゾを配信\n➕ 日刊ナゾ通信\n✏️ 2026年12月10日（木）~~予定~~\n✏️ ©**2026 **LEVEL5 Inc.",
+      "truncated": false
+    },
+    {
+      "id": "da059cc431ad88a7",
+      "timestamp": "2026-12-09T16:43:35Z",
+      "url": "https://www.layton.jp/jouki/guideline/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "毎日新しいナゾを配信"
+        },
+        {
+          "kind": "ADDED",
+          "text": "日刊ナゾ通信"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "2026年12月10日（木）予定",
+          "newText": "2026年12月10日（木）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "©LEVEL5 Inc.",
+          "newText": "©2026 LEVEL5 Inc."
+        }
+      ],
+      "rawDetail": "➕ 毎日新しいナゾを配信\n➕ 日刊ナゾ通信\n✏️ 2026年12月10日（木）~~予定~~\n✏️ ©**2026 **LEVEL5 Inc.",
+      "truncated": false
+    },
+    {
+      "id": "8a7b4b2cf87d570e",
+      "timestamp": "2026-12-09T16:43:35Z",
+      "url": "https://www.layton.jp/jouki/it/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Il professor Layton e il Nuovo Mondo a vapore",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Il professor Layton e il Nuovo Mondo a vapore",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "A tutti voi che state giocando"
+        },
+        {
+          "kind": "ADDED",
+          "text": "A tutti voi che state giocando"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Un enigma nuovo ogni giorno"
+        },
+        {
+          "kind": "ADDED",
+          "text": "enigmi del giorno"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Un enigma nuovo ogni giorno"
+        },
+        {
+          "kind": "ADDED",
+          "text": "enigmi del giorno"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "Uscita prevista per il 10 dicembre 2026 (JST)",
+          "newText": "10 dicembre 2026 (JST)"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "©LEVEL5 Inc.",
+          "newText": "©2026 LEVEL5 Inc."
+        }
+      ],
+      "rawDetail": "➕ A tutti voi che state giocando\n➕ A tutti voi che state giocando\n➕ Un enigma nuovo ogni giorno\n➕ enigmi del giorno\n➕ Un enigma nuovo ogni giorno\n➕ enigmi del giorno\n✏️ ~~Uscita prevista per il ~~10 dicembre 2026 (JST)\n✏️ ©**2026 **LEVEL5 Inc.",
+      "truncated": false
+    },
+    {
+      "id": "f818c7dbe8c64c49",
+      "timestamp": "2026-12-09T16:43:35Z",
+      "url": "https://www.layton.jp/jouki/kr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "레이튼 교수와 증기의 신세계",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 레이튼 교수와 증기의 신세계",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "플레이어분들께"
+        },
+        {
+          "kind": "ADDED",
+          "text": "플레이어분들께"
+        },
+        {
+          "kind": "ADDED",
+          "text": "매일 새로운 수수께끼 배포"
+        },
+        {
+          "kind": "ADDED",
+          "text": "오늘의 수수께끼"
+        },
+        {
+          "kind": "ADDED",
+          "text": "매일 새로운 수수께끼 배포"
+        },
+        {
+          "kind": "ADDED",
+          "text": "오늘의 수수께끼"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "2026년 12월 10일(목) 출시 예정（JST）",
+          "newText": "2026년 12월 10일(목)"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "©LEVEL5 Inc.",
+          "newText": "©2026 LEVEL5 Inc."
+        }
+      ],
+      "rawDetail": "➕ 플레이어분들께\n➕ 플레이어분들께\n➕ 매일 새로운 수수께끼 배포\n➕ 오늘의 수수께끼\n➕ 매일 새로운 수수께끼 배포\n➕ 오늘의 수수께끼\n✏️ 2026년 12월 10일(목)~~ 출시 예정（JST）~~\n✏️ ©**2026 **LEVEL5 Inc.",
+      "truncated": false
+    },
+    {
+      "id": "e93232217eff55a0",
+      "timestamp": "2026-12-09T16:43:35Z",
+      "url": "https://www.layton.jp/jouki/patchnote/261207/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "日刊ナゾ通信に関する機能の更新について | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 日刊ナゾ通信に関する機能の更新について | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "毎日新しいナゾを配信"
+        },
+        {
+          "kind": "ADDED",
+          "text": "日刊ナゾ通信"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "2026年12月10日（木）予定",
+          "newText": "2026年12月10日（木）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "©LEVEL5 Inc.",
+          "newText": "©2026 LEVEL5 Inc."
+        }
+      ],
+      "rawDetail": "➕ 毎日新しいナゾを配信\n➕ 日刊ナゾ通信\n✏️ 2026年12月10日（木）~~予定~~\n✏️ ©**2026 **LEVEL5 Inc.",
+      "truncated": false
+    },
+    {
+      "id": "9e7e9ce32dd9533a",
+      "timestamp": "2026-12-09T16:43:35Z",
+      "url": "https://www.layton.jp/jouki/topics/261009/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "毎日新しいナゾを配信"
+        },
+        {
+          "kind": "ADDED",
+          "text": "日刊ナゾ通信"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "2026年12月10日（木）予定",
+          "newText": "2026年12月10日（木）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "©LEVEL5 Inc.",
+          "newText": "©2026 LEVEL5 Inc."
+        }
+      ],
+      "rawDetail": "➕ 毎日新しいナゾを配信\n➕ 日刊ナゾ通信\n✏️ 2026年12月10日（木）~~予定~~\n✏️ ©**2026 **LEVEL5 Inc.",
+      "truncated": false
+    },
+    {
       "id": "3c606291aaefa60e",
       "timestamp": "2026-12-09T16:33:51Z",
       "url": "https://www.layton.jp/jouki/",
