@@ -2,6 +2,655 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "aa3b79c379baf6ab",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.10"
+        },
+        {
+          "kind": "ADDED",
+          "text": "『レイトン教授と蒸気の新世界』12月10日（木）発売！発売初日で全世界累計販売本数50万本を突破！！"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.10"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ナゾトキ特設サイト 「QuizKnockからの挑戦状」 を公開しました！"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※“ ”、“PlayStation”、“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。",
+          "newText": "※“ ”、“PlayStation”および“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.10\n➕ 『レイトン教授と蒸気の新世界』12月10日（木）発売！発売初日で全世界累計販売本数50万本を突破！！\n➕ 2026.12.10\n➕ ナゾトキ特設サイト 「QuizKnockからの挑戦状」 を公開しました！\n✏️ ※“ ”、“PlayStation”~~、~~**および**“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。\n✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "5b07451195d9998b",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/de/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton und die Neue Welt des Dampfes",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton und die Neue Welt des Dampfes",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "10.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Professor Layton und die Neue Welt des Dampfes ist ab heute erhältlich!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "10.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Die Rätsel-Website „ Eine Herausforderung von QuizKnock! “ ist jetzt online!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Jetzt anhören"
+        }
+      ],
+      "rawDetail": "➕ 10.12.2026\n➕ Professor Layton und die Neue Welt des Dampfes ist ab heute erhältlich!\n➕ 10.12.2026\n➕ Die Rätsel-Website „ Eine Herausforderung von QuizKnock! “ ist jetzt online!\n➕ Jetzt anhören",
+      "truncated": false
+    },
+    {
+      "id": "0ee84f1932fa2af5",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/en-gb/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton and the New World of Steam",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "10.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Professor Layton and the New World of Steam Launches Today!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "10.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "QuizKnock Challenge! Special Puzzle Website Now Live!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Listen Now"
+        }
+      ],
+      "rawDetail": "➕ 10.12.2026\n➕ Professor Layton and the New World of Steam Launches Today!\n➕ 10.12.2026\n➕ QuizKnock Challenge! Special Puzzle Website Now Live!\n➕ Listen Now",
+      "truncated": false
+    },
+    {
+      "id": "0d2c6b7c266718d7",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/en-us/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton and the New World of Steam",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.10.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Professor Layton and the New World of Steam Launches Today!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "12.10.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "QuizKnock Challenge! Special Puzzle Website Now Live!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "12.10.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Puzzle Time with Family and Puzzle Time over Pizza Now Available!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Puzzle Time with Family"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Puzzle Time over Pizza"
+        }
+      ],
+      "rawDetail": "➕ 12.10.2026\n➕ Professor Layton and the New World of Steam Launches Today!\n➕ 12.10.2026\n➕ QuizKnock Challenge! Special Puzzle Website Now Live!\n➕ 12.10.2026\n➕ Puzzle Time with Family and Puzzle Time over Pizza Now Available!\n➕ Puzzle Time with Family\n➕ Puzzle Time over Pizza\n…y 1 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
+      "id": "01e43ef8cecf2edb",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/enq/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "購入者アンケート | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 購入者アンケート | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※“ ”、“PlayStation”、“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。",
+          "newText": "※“ ”、“PlayStation”および“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※“ ”、“PlayStation”~~、~~**および**“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。\n✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "c53e8bbfbe046c5f",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/es/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "El profesor Layton y el Nuevo Mundo a vapor",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): El profesor Layton y el Nuevo Mundo a vapor",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "10.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "¡Hoy sale a la venta \"El profesor Layton y el Nuevo Mundo a vapor\"!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "10.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "¡Desafío de QuizKnock! ¡Ya disponible en la página web especial de puzles!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Escuchar"
+        }
+      ],
+      "rawDetail": "➕ 10.12.2026\n➕ ¡Hoy sale a la venta \"El profesor Layton y el Nuevo Mundo a vapor\"!\n➕ 10.12.2026\n➕ ¡Desafío de QuizKnock! ¡Ya disponible en la página web especial de puzles!\n➕ Escuchar",
+      "truncated": false
+    },
+    {
+      "id": "5cd366d846cced55",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/eula/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "エンドユーザーライセンス契約書 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): エンドユーザーライセンス契約書 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※“ ”、“PlayStation”、“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。",
+          "newText": "※“ ”、“PlayStation”および“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※“ ”、“PlayStation”~~、~~**および**“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。\n✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "655e3f54d34afc2a",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/fr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professeur Layton et le Nouveau Monde à vapeur",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professeur Layton et le Nouveau Monde à vapeur",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "10/12/2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Sortie aujourd'hui de « Professeur Layton et le Nouveau Monde à vapeur » !"
+        },
+        {
+          "kind": "ADDED",
+          "text": "10/12/2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Le site d'énigmes « Les défis de QuizKnock ! » est désormais disponible !"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Écouter maintenant"
+        }
+      ],
+      "rawDetail": "➕ 10/12/2026\n➕ Sortie aujourd'hui de « Professeur Layton et le Nouveau Monde à vapeur » !\n➕ 10/12/2026\n➕ Le site d'énigmes « Les défis de QuizKnock ! » est désormais disponible !\n➕ Écouter maintenant",
+      "truncated": false
+    },
+    {
+      "id": "9fd04efc9a6bc9ae",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/game/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "ゲーム概要 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ゲーム概要 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※“ ”、“PlayStation”、“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。",
+          "newText": "※“ ”、“PlayStation”および“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※“ ”、“PlayStation”~~、~~**および**“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。\n✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "6f21ebe0f65aae77",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/guide/cross-save/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "クロスセーブを行う方法 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): クロスセーブを行う方法 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※“ ”、“PlayStation”、“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。",
+          "newText": "※“ ”、“PlayStation”および“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※“ ”、“PlayStation”~~、~~**および**“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。\n✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "8fb7e59dc687f7e3",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/guide/faq/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "よくあるご質問 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): よくあるご質問 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※“ ”、“PlayStation”、“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。",
+          "newText": "※“ ”、“PlayStation”および“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※“ ”、“PlayStation”~~、~~**および**“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。\n✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "d443e42dac18548c",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/history/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "「レイトン教授」シリーズ作品紹介 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 「レイトン教授」シリーズ作品紹介 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※“ ”、“PlayStation”、“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。",
+          "newText": "※“ ”、“PlayStation”および“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※“ ”、“PlayStation”~~、~~**および**“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。\n✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "3c7c8af057c54644",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/it/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Il professor Layton e il Nuovo Mondo a vapore",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Il professor Layton e il Nuovo Mondo a vapore",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "10.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Il professor Layton e il Nuovo Mondo a vapore esce oggi!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "10.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "I rompicapi di QuizKnock! Lo speciale sito web dedicato agli enigmi è ora disponibile!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Ascolta ora"
+        }
+      ],
+      "rawDetail": "➕ 10.12.2026\n➕ Il professor Layton e il Nuovo Mondo a vapore esce oggi!\n➕ 10.12.2026\n➕ I rompicapi di QuizKnock! Lo speciale sito web dedicato agli enigmi è ora disponibile!\n➕ Ascolta ora",
+      "truncated": false
+    },
+    {
+      "id": "fc7366974bc21c0f",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/kr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "레이튼 교수와 증기의 신세계",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 레이튼 교수와 증기의 신세계",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.10"
+        },
+        {
+          "kind": "ADDED",
+          "text": "『레이튼 교수와 증기의 신세계』 12월 10일(목) 출시!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.10"
+        },
+        {
+          "kind": "ADDED",
+          "text": "온라인 수수께끼 이벤트 「 QuizKnock의 도전장 」 공개!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "음악 감상하기"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.10\n➕ 『레이튼 교수와 증기의 신세계』 12월 10일(목) 출시!\n➕ 2026.12.10\n➕ 온라인 수수께끼 이벤트 「 QuizKnock의 도전장 」 공개!\n➕ 음악 감상하기",
+      "truncated": false
+    },
+    {
+      "id": "2d220f8eca02af64",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/movie/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "ムービー | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ムービー | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※“ ”、“PlayStation”、“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。",
+          "newText": "※“ ”、“PlayStation”および“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※“ ”、“PlayStation”~~、~~**および**“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。\n✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "6e8db55ac5ae3950",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/patchnote/261207/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "日刊ナゾ通信に関する機能の更新について | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 日刊ナゾ通信に関する機能の更新について | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※“ ”、“PlayStation”、“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。",
+          "newText": "※“ ”、“PlayStation”および“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※“ ”、“PlayStation”~~、~~**および**“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。\n✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "cc6f307e6567cc6f",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/product/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "商品情報 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 商品情報 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "Nintendo Switch 2版"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Nintendo Switch版"
+        },
+        {
+          "kind": "ADDED",
+          "text": "本特典は終了しました"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Nintendo Switch 2版"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Nintendo Switch版"
+        },
+        {
+          "kind": "ADDED",
+          "text": "本特典は終了しました"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Nintendo Switch 2版／"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Nintendo Switch版"
+        }
+      ],
+      "rawDetail": "➖ Nintendo Switch 2版\n➖ Nintendo Switch版\n➕ 本特典は終了しました\n➖ Nintendo Switch 2版\n➖ Nintendo Switch版\n➕ 本特典は終了しました\n➖ Nintendo Switch 2版／\n➖ Nintendo Switch版\n…y 24 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
+      "id": "5f51c95e3c826bd9",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/streamer-kit/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "ストリーマーキット | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ストリーマーキット | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※“ ”、“PlayStation”、“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。",
+          "newText": "※“ ”、“PlayStation”および“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※“ ”、“PlayStation”~~、~~**および**“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。\n✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "0de1820d6b7c598a",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/topics/240929/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※“ ”、“PlayStation”、“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。",
+          "newText": "※“ ”、“PlayStation”および“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※“ ”、“PlayStation”~~、~~**および**“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。\n✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "c21a6b510fc84b4d",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/topics/250925/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※“ ”、“PlayStation”、“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。",
+          "newText": "※“ ”、“PlayStation”および“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※“ ”、“PlayStation”~~、~~**および**“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。\n✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "c8724af267828adb",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/topics/261001/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※“ ”、“PlayStation”、“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。",
+          "newText": "※“ ”、“PlayStation”および“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※“ ”、“PlayStation”~~、~~**および**“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。\n✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "c0a088db083c65af",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/topics/261009/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※“ ”、“PlayStation”、“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。",
+          "newText": "※“ ”、“PlayStation”および“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※“ ”、“PlayStation”~~、~~**および**“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。\n✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "cd23a51a9435be70",
+      "timestamp": "2026-12-10T09:43:37Z",
+      "url": "https://www.layton.jp/jouki/topics/261201/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※“ ”、“PlayStation”、“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。",
+          "newText": "※“ ”、“PlayStation”および“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※“ ”、“PlayStation”~~、~~**および**“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。\n✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
       "id": "88dcb25d92cfd44e",
       "timestamp": "2026-12-10T07:03:32Z",
       "url": "https://www.inazuma.jp/victory-road/character/nagumohara-select/",
@@ -10422,465 +11071,6 @@
       ],
       "rawDetail": "➕ イベントレポート\n➕ &プレイ動画\n➖ 【2026.9.19掲載】\n➖ 台風25号接近に伴う\n➖ 9月20日（日）・21日（月・祝）の\n➖ 開催について\n➖ 台風25号の日本列島への接近に伴う「東京ゲームショウ2026」の開催について、\n➖ 東京ゲームショウ事務局より、下記の通り発表がございましたのでお知らせいたします。\n…y 15 líneas más de diferencia.",
       "truncated": true
-    },
-    {
-      "id": "b1301ae89300db89",
-      "timestamp": "2026-09-26T01:58:06Z",
-      "url": "https://www.level5.co.jp/tgs2026/report/",
-      "franchise": "level5",
-      "type": "PAGE_NEW",
-      "title": "イベントレポート&プレイ動画 | レベルファイブ 東京ゲームショウ2026 出展情報",
-      "summary": "Nueva página en LEVEL-5 TGS2026: イベントレポート&プレイ動画 | レベルファイブ 東京ゲームショウ2026 出展情報",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "イベントレポート&プレイ動画 | レベルファイブ 東京ゲームショウ2026 出展情報"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English"
-        },
-        {
-          "kind": "OTHER",
-          "text": "レベルファイブ 東京ゲームショウ2026 出展情報"
-        },
-        {
-          "kind": "OTHER",
-          "text": "イベントレポート"
-        },
-        {
-          "kind": "OTHER",
-          "text": "&プレイ動画"
-        },
-        {
-          "kind": "OTHER",
-          "text": "出展タイトル"
-        },
-        {
-          "kind": "OTHER",
-          "text": "ブース来場者特典"
-        },
-        {
-          "kind": "OTHER",
-          "text": "ブースマップ"
-        },
-        {
-          "kind": "OTHER",
-          "text": "CLOSE"
-        },
-        {
-          "kind": "OTHER",
-          "text": "MENU"
-        },
-        {
-          "kind": "OTHER",
-          "text": "EVENT REPORT"
-        },
-        {
-          "kind": "OTHER",
-          "text": "イベントレポート&プレイ動画"
-        },
-        {
-          "kind": "OTHER",
-          "text": "レベルファイブ"
-        },
-        {
-          "kind": "OTHER",
-          "text": "史上最大規模のブースに"
-        },
-        {
-          "kind": "OTHER",
-          "text": "フォトスポットも！"
-        },
-        {
-          "kind": "OTHER",
-          "text": "最新4タイトルを試遊出展"
-        },
-        {
-          "kind": "OTHER",
-          "text": "「東京ゲームショウ2026」では、『…"
-        }
-      ],
-      "rawDetail": "イベントレポート&プレイ動画 | レベルファイブ 東京ゲームショウ2026 出展情報\n日本語\nEnglish\nレベルファイブ 東京ゲームショウ2026 出展情報\nイベントレポート\n&プレイ動画\n出展タイトル\nブース来場者特典\nブースマップ\nCLOSE\nMENU\nEVENT REPORT\nイベントレポート&プレイ動画\nレベルファイブ\n史上最大規模のブースに\nフォトスポットも！\n最新4タイトルを試遊出展\n「東京ゲームショウ2026」では、『…",
-      "truncated": true
-    },
-    {
-      "id": "6ae54a69de03bc79",
-      "timestamp": "2026-09-26T01:58:06Z",
-      "url": "https://www.layton.jp/jouki/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "2026.9.26"
-        },
-        {
-          "kind": "ADDED",
-          "text": "「東京ゲームショウ2026 試遊体験版 プレイ動画」 を公開しました！"
-        },
-        {
-          "kind": "ADDED",
-          "text": "東京ゲームショウ2026 試遊体験版 プレイ動画"
-        }
-      ],
-      "rawDetail": "➕ 2026.9.26\n➕ 「東京ゲームショウ2026 試遊体験版 プレイ動画」 を公開しました！\n➕ 東京ゲームショウ2026 試遊体験版 プレイ動画",
-      "truncated": false
-    },
-    {
-      "id": "b43cddd24434929b",
-      "timestamp": "2026-09-26T01:58:06Z",
-      "url": "https://www.holy-horror.jp",
-      "franchise": "holy-horror-mansion",
-      "type": "PAGE_CHANGED",
-      "title": "ホーリーホラーマンション",
-      "summary": "Modificada en Holy Horror Mansion (HHM): ホーリーホラーマンション",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "東京ゲームショウ2026 試遊体験版 プレイ動画"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "ティザーPV"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "（TGS 2026 Ver.）"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "ティザーPV"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "（LEVEL5 VISION 2026 Ver.）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ティザーPV（TGS 2026 Ver.）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ティザーPV（LEVEL5 VISION 2026 Ver.）"
-        }
-      ],
-      "rawDetail": "➕ 東京ゲームショウ2026 試遊体験版 プレイ動画\n➖ ティザーPV\n➖ （TGS 2026 Ver.）\n➖ ティザーPV\n➖ （LEVEL5 VISION 2026 Ver.）\n➕ ティザーPV（TGS 2026 Ver.）\n➕ ティザーPV（LEVEL5 VISION 2026 Ver.）",
-      "truncated": false
-    },
-    {
-      "id": "7d1fbc01c8ae36a9",
-      "timestamp": "2026-09-26T01:58:06Z",
-      "url": "https://www.holy-horror.jp/",
-      "franchise": "holy-horror-mansion",
-      "type": "PAGE_CHANGED",
-      "title": "ホーリーホラーマンション",
-      "summary": "Modificada en Holy Horror Mansion (HHM): ホーリーホラーマンション",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "東京ゲームショウ2026 試遊体験版 プレイ動画"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "ティザーPV"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "（TGS 2026 Ver.）"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "ティザーPV"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "（LEVEL5 VISION 2026 Ver.）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ティザーPV（TGS 2026 Ver.）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ティザーPV（LEVEL5 VISION 2026 Ver.）"
-        }
-      ],
-      "rawDetail": "➕ 東京ゲームショウ2026 試遊体験版 プレイ動画\n➖ ティザーPV\n➖ （TGS 2026 Ver.）\n➖ ティザーPV\n➖ （LEVEL5 VISION 2026 Ver.）\n➕ ティザーPV（TGS 2026 Ver.）\n➕ ティザーPV（LEVEL5 VISION 2026 Ver.）",
-      "truncated": false
-    },
-    {
-      "id": "866a077bd7b4ebac",
-      "timestamp": "2026-09-26T01:58:06Z",
-      "url": "https://www.decapolice.jp",
-      "franchise": "decapolice",
-      "type": "PAGE_CHANGED",
-      "title": "デカポリス",
-      "summary": "Modificada en Decapolice (DP): デカポリス",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "~事件クエスト~ 東京ゲームショウ2026 試遊体験版 プレイ動画"
-        },
-        {
-          "kind": "ADDED",
-          "text": "NEW"
-        },
-        {
-          "kind": "ADDED",
-          "text": "~街パトロール~ 東京ゲームショウ2026 試遊体験版 プレイ動画"
-        },
-        {
-          "kind": "ADDED",
-          "text": "NEW"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "ティザーPV"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "（TGS 2026 Ver.）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ティザーPV（TGS 2026 Ver.）"
-        }
-      ],
-      "rawDetail": "➕ ~事件クエスト~ 東京ゲームショウ2026 試遊体験版 プレイ動画\n➕ NEW\n➕ ~街パトロール~ 東京ゲームショウ2026 試遊体験版 プレイ動画\n➕ NEW\n➖ ティザーPV\n➖ （TGS 2026 Ver.）\n➕ ティザーPV（TGS 2026 Ver.）",
-      "truncated": false
-    },
-    {
-      "id": "7e8df9936625820d",
-      "timestamp": "2026-09-26T01:58:06Z",
-      "url": "https://www.decapolice.jp/",
-      "franchise": "decapolice",
-      "type": "PAGE_CHANGED",
-      "title": "デカポリス",
-      "summary": "Modificada en Decapolice (DP): デカポリス",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "~事件クエスト~ 東京ゲームショウ2026 試遊体験版 プレイ動画"
-        },
-        {
-          "kind": "ADDED",
-          "text": "NEW"
-        },
-        {
-          "kind": "ADDED",
-          "text": "~街パトロール~ 東京ゲームショウ2026 試遊体験版 プレイ動画"
-        },
-        {
-          "kind": "ADDED",
-          "text": "NEW"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "ティザーPV"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "（TGS 2026 Ver.）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ティザーPV（TGS 2026 Ver.）"
-        }
-      ],
-      "rawDetail": "➕ ~事件クエスト~ 東京ゲームショウ2026 試遊体験版 プレイ動画\n➕ NEW\n➕ ~街パトロール~ 東京ゲームショウ2026 試遊体験版 プレイ動画\n➕ NEW\n➖ ティザーPV\n➖ （TGS 2026 Ver.）\n➕ ティザーPV（TGS 2026 Ver.）",
-      "truncated": false
-    },
-    {
-      "id": "2c1cae75a8196ff9",
-      "timestamp": "2026-09-26T01:48:52Z",
-      "url": "https://www.snack-world.jp/reloaded/",
-      "franchise": "snack-world",
-      "type": "PAGE_CHANGED",
-      "title": "スナックワールド RELOADED",
-      "summary": "Modificada en Snack World RELOADED (SWRE): スナックワールド RELOADED",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "東京ゲームショウ2026 試遊体験版プレイ動画"
-        }
-      ],
-      "rawDetail": "➕ 東京ゲームショウ2026 試遊体験版プレイ動画",
-      "truncated": false
-    },
-    {
-      "id": "008573eb74cf7c2b",
-      "timestamp": "2026-09-24T07:01:07Z",
-      "url": "https://www.inazuma.jp/victory-road/de/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Helden der Siegesstraße",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Helden der Siegesstraße",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "2026.9.10"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Sequel to Inazuma Eleven: Victory Road Announced!"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "„Wettkampfmodus“ ,"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "„Häufig gestellte Fragen“"
-        },
-        {
-          "kind": "ADDED",
-          "text": "„Wettkampfmodus“ , „Häufig gestellte Fragen“"
-        }
-      ],
-      "rawDetail": "➕ 2026.9.10\n➕ Sequel to Inazuma Eleven: Victory Road Announced!\n➖ „Wettkampfmodus“ ,\n➖ „Häufig gestellte Fragen“\n➕ „Wettkampfmodus“ , „Häufig gestellte Fragen“",
-      "truncated": false
-    },
-    {
-      "id": "71774980644fb2d1",
-      "timestamp": "2026-09-24T07:01:07Z",
-      "url": "https://www.inazuma.jp/victory-road/en/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Victory Road",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "2026.9.10"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Sequel to Inazuma Eleven: Victory Road Announced!"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "“Competition Mode” ,"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "“Frequently Asked Questions”"
-        },
-        {
-          "kind": "ADDED",
-          "text": "“Competition Mode” , “Frequently Asked Questions”"
-        }
-      ],
-      "rawDetail": "➕ 2026.9.10\n➕ Sequel to Inazuma Eleven: Victory Road Announced!\n➖ “Competition Mode” ,\n➖ “Frequently Asked Questions”\n➕ “Competition Mode” , “Frequently Asked Questions”",
-      "truncated": false
-    },
-    {
-      "id": "68a84c0b7ac5601d",
-      "timestamp": "2026-09-24T07:01:07Z",
-      "url": "https://www.inazuma.jp/victory-road/es/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Heroes' Victory Road",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Heroes' Victory Road",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "2026.9.10"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Sequel to Inazuma Eleven: Victory Road Announced!"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "¡«Modo Competición» ,"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "«Preguntas frecuentes»"
-        },
-        {
-          "kind": "ADDED",
-          "text": "¡«Modo Competición» , «Preguntas frecuentes»"
-        }
-      ],
-      "rawDetail": "➕ 2026.9.10\n➕ Sequel to Inazuma Eleven: Victory Road Announced!\n➖ ¡«Modo Competición» ,\n➖ «Preguntas frecuentes»\n➕ ¡«Modo Competición» , «Preguntas frecuentes»",
-      "truncated": false
-    },
-    {
-      "id": "242f0f6a4563f72f",
-      "timestamp": "2026-09-24T07:01:07Z",
-      "url": "https://www.inazuma.jp/victory-road/fr/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Victory Road",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "2026.9.10"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Sequel to Inazuma Eleven: Victory Road Announced!"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "« le mode Compétition » ,"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "« Foire aux questions »"
-        },
-        {
-          "kind": "ADDED",
-          "text": "« le mode Compétition » , « Foire aux questions »"
-        }
-      ],
-      "rawDetail": "➕ 2026.9.10\n➕ Sequel to Inazuma Eleven: Victory Road Announced!\n➖ « le mode Compétition » ,\n➖ « Foire aux questions »\n➕ « le mode Compétition » , « Foire aux questions »",
-      "truncated": false
-    },
-    {
-      "id": "test-6009bc882d9",
-      "timestamp": "2026-09-20T21:33:09Z",
-      "url": "https://github.com/hub-5/level5-monitor/actions/runs/35539035199",
-      "franchise": "general",
-      "type": "TEST",
-      "title": "Evento de prueba",
-      "summary": "Evento de prueba del monitor (no corresponde a un cambio real)",
-      "lines": [],
-      "rawDetail": "",
-      "truncated": false
-    },
-    {
-      "id": "test-79a23aec89e",
-      "timestamp": "2026-09-20T20:57:14Z",
-      "url": "https://github.com/hub-5/level5-monitor/actions/runs/35537153174",
-      "franchise": "general",
-      "type": "TEST",
-      "title": "Evento de prueba",
-      "summary": "Evento de prueba del monitor (no corresponde a un cambio real)",
-      "lines": [],
-      "rawDetail": "",
-      "truncated": false
-    },
-    {
-      "id": "test-b87fd5aec0f",
-      "timestamp": "2026-09-20T20:27:32Z",
-      "url": "https://github.com/hub-5/level5-monitor/actions/runs/35535596926",
-      "franchise": "general",
-      "type": "TEST",
-      "title": "Evento de prueba",
-      "summary": "Evento de prueba del monitor (no corresponde a un cambio real)",
-      "lines": [],
-      "rawDetail": "",
-      "truncated": false
     }
   ]
 }
