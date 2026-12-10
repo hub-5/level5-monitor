@@ -2,6 +2,27 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "88dcb25d92cfd44e",
+      "timestamp": "2026-12-10T07:03:32Z",
+      "url": "https://www.inazuma.jp/victory-road/character/nagumohara-select/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "南雲原中 セレクトキャラ | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 南雲原中 セレクトキャラ | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "（hololive DEV_IS）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "（ホロライブ）"
+        }
+      ],
+      "rawDetail": "➖ （hololive DEV_IS）\n➕ （ホロライブ）",
+      "truncated": false
+    },
+    {
       "id": "60c44ace5209db85",
       "timestamp": "2026-12-09T16:43:35Z",
       "url": "https://www.layton.jp/jouki/guide/cross-save/",
