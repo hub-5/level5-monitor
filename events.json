@@ -2,6 +2,29 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "2e8afbd5c7ca017a",
+      "timestamp": "2026-12-10T09:53:36Z",
+      "url": "https://www.layton.jp/jouki/guideline/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※“ ”、“PlayStation”、“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。",
+          "newText": "※“ ”、“PlayStation”および“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※“ ”、“PlayStation”~~、~~**および**“ ”は株式会社ソニー・インタラクティブエンタテインメントの登録商標または商標です。\n✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
       "id": "aa3b79c379baf6ab",
       "timestamp": "2026-12-10T09:43:37Z",
       "url": "https://www.layton.jp/jouki/",
@@ -11025,51 +11048,6 @@
         }
       ],
       "rawDetail": "トピックス | レイトン教授と蒸気の新世界\nレイトンシリーズサイト\n日本語\nEnglish\nトップページに戻る\n『レイトン教授と蒸気の新世界』\n東京ゲームショウ2026 試遊体験版\nプレイ動画\n修正版公開のお知らせ\n先日公開いたしました「『レイトン教授と蒸気の新世界』東京ゲームショウ2026 試遊体験版 プレイ動画」につきまして、一部、映像の色調が正しく表示されていない場面がございましたため、修正版を公開いたしました。\n再投稿となってし…",
-      "truncated": true
-    },
-    {
-      "id": "dc11dafa2db41bef",
-      "timestamp": "2026-09-26T01:58:06Z",
-      "url": "https://www.level5.co.jp/tgs2026/",
-      "franchise": "level5",
-      "type": "PAGE_CHANGED",
-      "title": "レベルファイブ 東京ゲームショウ2026 出展情報",
-      "summary": "Modificada en LEVEL-5 TGS2026: レベルファイブ 東京ゲームショウ2026 出展情報",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "イベントレポート"
-        },
-        {
-          "kind": "ADDED",
-          "text": "&プレイ動画"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "【2026.9.19掲載】"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "台風25号接近に伴う"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "9月20日（日）・21日（月・祝）の"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "開催について"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "台風25号の日本列島への接近に伴う「東京ゲームショウ2026」の開催について、"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "東京ゲームショウ事務局より、下記の通り発表がございましたのでお知らせいたします。"
-        }
-      ],
-      "rawDetail": "➕ イベントレポート\n➕ &プレイ動画\n➖ 【2026.9.19掲載】\n➖ 台風25号接近に伴う\n➖ 9月20日（日）・21日（月・祝）の\n➖ 開催について\n➖ 台風25号の日本列島への接近に伴う「東京ゲームショウ2026」の開催について、\n➖ 東京ゲームショウ事務局より、下記の通り発表がございましたのでお知らせいたします。\n…y 15 líneas más de diferencia.",
       "truncated": true
     }
   ]
