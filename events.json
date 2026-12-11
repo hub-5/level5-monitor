@@ -2,6 +2,153 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "3229f39f053f27f2",
+      "timestamp": "2026-12-11T09:13:06Z",
+      "url": "https://www.layton.jp/jouki/de/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton und die Neue Welt des Dampfes",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton und die Neue Welt des Dampfes",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.11.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding HDR Display Issues"
+        }
+      ],
+      "rawDetail": "➕ 12.11.2026\n➕ Notice Regarding HDR Display Issues",
+      "truncated": false
+    },
+    {
+      "id": "5e70f518f168ca57",
+      "timestamp": "2026-12-11T09:13:06Z",
+      "url": "https://www.layton.jp/jouki/en-gb/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton and the New World of Steam",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.11.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding HDR Display Issues"
+        }
+      ],
+      "rawDetail": "➕ 12.11.2026\n➕ Notice Regarding HDR Display Issues",
+      "truncated": false
+    },
+    {
+      "id": "ef228281349564e7",
+      "timestamp": "2026-12-11T09:13:06Z",
+      "url": "https://www.layton.jp/jouki/en-us/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton and the New World of Steam",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.11.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding HDR Display Issues"
+        }
+      ],
+      "rawDetail": "➕ 12.11.2026\n➕ Notice Regarding HDR Display Issues",
+      "truncated": false
+    },
+    {
+      "id": "cbc66fa88a88454b",
+      "timestamp": "2026-12-11T09:13:06Z",
+      "url": "https://www.layton.jp/jouki/es/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "El profesor Layton y el Nuevo Mundo a vapor",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): El profesor Layton y el Nuevo Mundo a vapor",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.11.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding HDR Display Issues"
+        }
+      ],
+      "rawDetail": "➕ 12.11.2026\n➕ Notice Regarding HDR Display Issues",
+      "truncated": false
+    },
+    {
+      "id": "199d84a117285a81",
+      "timestamp": "2026-12-11T09:13:06Z",
+      "url": "https://www.layton.jp/jouki/fr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professeur Layton et le Nouveau Monde à vapeur",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professeur Layton et le Nouveau Monde à vapeur",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.11.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding HDR Display Issues"
+        }
+      ],
+      "rawDetail": "➕ 12.11.2026\n➕ Notice Regarding HDR Display Issues",
+      "truncated": false
+    },
+    {
+      "id": "1b1ac84c09ec7f2e",
+      "timestamp": "2026-12-11T09:13:06Z",
+      "url": "https://www.layton.jp/jouki/it/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Il professor Layton e il Nuovo Mondo a vapore",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Il professor Layton e il Nuovo Mondo a vapore",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.11.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding HDR Display Issues"
+        }
+      ],
+      "rawDetail": "➕ 12.11.2026\n➕ Notice Regarding HDR Display Issues",
+      "truncated": false
+    },
+    {
+      "id": "b8e34306ba1d2bb3",
+      "timestamp": "2026-12-11T09:13:06Z",
+      "url": "https://www.layton.jp/jouki/kr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "레이튼 교수와 증기의 신세계",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 레이튼 교수와 증기의 신세계",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.11.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding HDR Display Issues"
+        }
+      ],
+      "rawDetail": "➕ 12.11.2026\n➕ Notice Regarding HDR Display Issues",
+      "truncated": false
+    },
+    {
       "id": "b811ca292c82ebac",
       "timestamp": "2026-12-11T06:13:43Z",
       "url": "https://www.layton.jp/jouki/",
@@ -10778,233 +10925,6 @@
       ],
       "rawDetail": "➖ 2026.7.6\n➖ Official Online Tournament Guide Trailer is now live !\n➖ 2026.5.29\n➖ \"Victory Road Tournament Brief\" is now live !\n➖ ●\n➖ Basisspiel\n➕ ● Basisspiel\n➖ ●\n…y 26 líneas más de diferencia.",
       "truncated": true
-    },
-    {
-      "id": "92d499711a31b4d0",
-      "timestamp": "2026-10-17T09:13:18Z",
-      "url": "https://www.inazuma.jp/victory-road/en/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Victory Road",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "2026.7.6"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "Official Online Tournament Guide Trailer is now live !"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "2026.5.29"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "\"Victory Road Tournament Brief\" is now live !"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "●"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "Base Game"
-        },
-        {
-          "kind": "ADDED",
-          "text": "● Base Game"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "●"
-        }
-      ],
-      "rawDetail": "➖ 2026.7.6\n➖ Official Online Tournament Guide Trailer is now live !\n➖ 2026.5.29\n➖ \"Victory Road Tournament Brief\" is now live !\n➖ ●\n➖ Base Game\n➕ ● Base Game\n➖ ●\n…y 26 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "f3e722cca08d184b",
-      "timestamp": "2026-10-17T09:13:18Z",
-      "url": "https://www.inazuma.jp/victory-road/es/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Heroes' Victory Road",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Heroes' Victory Road",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "2026.7.6"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "Official Online Tournament Guide Trailer is now live !"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "2026.5.29"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "\"Victory Road Tournament Brief\" is now live !"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "●"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "Juego básico"
-        },
-        {
-          "kind": "ADDED",
-          "text": "● Juego básico"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "●"
-        }
-      ],
-      "rawDetail": "➖ 2026.7.6\n➖ Official Online Tournament Guide Trailer is now live !\n➖ 2026.5.29\n➖ \"Victory Road Tournament Brief\" is now live !\n➖ ●\n➖ Juego básico\n➕ ● Juego básico\n➖ ●\n…y 26 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "2eee9bc15376fd81",
-      "timestamp": "2026-10-17T09:13:18Z",
-      "url": "https://www.inazuma.jp/victory-road/fr/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Victory Road",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "2026.7.6"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "Official Online Tournament Guide Trailer is now live !"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "2026.5.29"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "\"Victory Road Tournament Brief\" is now live !"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "●"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "Jeu de base"
-        },
-        {
-          "kind": "ADDED",
-          "text": "● Jeu de base"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "●"
-        }
-      ],
-      "rawDetail": "➖ 2026.7.6\n➖ Official Online Tournament Guide Trailer is now live !\n➖ 2026.5.29\n➖ \"Victory Road Tournament Brief\" is now live !\n➖ ●\n➖ Jeu de base\n➕ ● Jeu de base\n➖ ●\n…y 26 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "8cfa29bb3f9e2f0a",
-      "timestamp": "2026-10-09T04:43:15Z",
-      "url": "https://www.layton.jp/jouki/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "2026.10.9"
-        },
-        {
-          "kind": "ADDED",
-          "text": "『レイトン教授と蒸気の新世界』早期購入特典／予約特典が決定！"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "CERO"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "審査予定"
-        }
-      ],
-      "rawDetail": "➕ 2026.10.9\n➕ 『レイトン教授と蒸気の新世界』早期購入特典／予約特典が決定！\n➖ CERO\n➖ 審査予定",
-      "truncated": false
-    },
-    {
-      "id": "b00e67637c7fc565",
-      "timestamp": "2026-10-09T04:43:15Z",
-      "url": "https://www.layton.jp/jouki/topics/240929/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "CERO"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "審査予定"
-        }
-      ],
-      "rawDetail": "➖ CERO\n➖ 審査予定",
-      "truncated": false
-    },
-    {
-      "id": "e1fb9114f29431f8",
-      "timestamp": "2026-10-09T04:43:15Z",
-      "url": "https://www.layton.jp/jouki/topics/250925/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "CERO"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "審査予定"
-        }
-      ],
-      "rawDetail": "➖ CERO\n➖ 審査予定",
-      "truncated": false
-    },
-    {
-      "id": "70cc19a9bcbea9eb",
-      "timestamp": "2026-10-09T04:43:15Z",
-      "url": "https://www.layton.jp/jouki/topics/261001/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "CERO"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "審査予定"
-        }
-      ],
-      "rawDetail": "➖ CERO\n➖ 審査予定",
-      "truncated": false
     }
   ]
 }
