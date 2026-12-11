@@ -2,6 +2,68 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "b811ca292c82ebac",
+      "timestamp": "2026-12-11T06:13:43Z",
+      "url": "https://www.layton.jp/jouki/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.11"
+        },
+        {
+          "kind": "ADDED",
+          "text": "「TVCM このナゾつくったよ篇」 、 「TVCM 難問解明篇」 、 「TVCM 試行錯誤篇」 を公開しました！"
+        },
+        {
+          "kind": "ADDED",
+          "text": "TVCM このナゾつくったよ篇"
+        },
+        {
+          "kind": "ADDED",
+          "text": "TVCM 難問解明篇"
+        },
+        {
+          "kind": "ADDED",
+          "text": "TVCM 試行錯誤篇"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.11\n➕ 「TVCM このナゾつくったよ篇」 、 「TVCM 難問解明篇」 、 「TVCM 試行錯誤篇」 を公開しました！\n➕ TVCM このナゾつくったよ篇\n➕ TVCM 難問解明篇\n➕ TVCM 試行錯誤篇",
+      "truncated": false
+    },
+    {
+      "id": "f5ce293d4c62e8fb",
+      "timestamp": "2026-12-11T06:13:43Z",
+      "url": "https://www.layton.jp/jouki/movie/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "ムービー | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ムービー | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "ファイナルトレーラー"
+        },
+        {
+          "kind": "ADDED",
+          "text": "TVCM このナゾつくったよ篇"
+        },
+        {
+          "kind": "ADDED",
+          "text": "TVCM 難問解明篇"
+        },
+        {
+          "kind": "ADDED",
+          "text": "TVCM 試行錯誤篇"
+        }
+      ],
+      "rawDetail": "➕ ファイナルトレーラー\n➕ TVCM このナゾつくったよ篇\n➕ TVCM 難問解明篇\n➕ TVCM 試行錯誤篇",
+      "truncated": false
+    },
+    {
       "id": "cd10e0c476a32ff5",
       "timestamp": "2026-12-10T15:33:23Z",
       "url": "https://www.layton.jp/jouki/",
@@ -10942,76 +11004,6 @@
         }
       ],
       "rawDetail": "➖ CERO\n➖ 審査予定",
-      "truncated": false
-    },
-    {
-      "id": "77d082812b8b9a55",
-      "timestamp": "2026-10-09T04:43:15Z",
-      "url": "https://www.layton.jp/jouki/topics/261009/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "トピックス | レイトン教授と蒸気の新世界"
-        },
-        {
-          "kind": "OTHER",
-          "text": "レイトンシリーズサイト"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English"
-        },
-        {
-          "kind": "OTHER",
-          "text": "トップページに戻る"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Nintendo Switch™ 2 ／Nintendo Switch™ ／PlayStation®5／Steam®"
-        },
-        {
-          "kind": "OTHER",
-          "text": "『レイトン教授と蒸気の新世界』"
-        },
-        {
-          "kind": "OTHER",
-          "text": "早期購入特典／予約特典が決定"
-        },
-        {
-          "kind": "OTHER",
-          "text": "株式会社レベルファイブ（本社：福岡市中央区、代表取締役社長／CEO：日野晃博）は、Nintendo Switch 2／ Nintendo Switc…"
-        }
-      ],
-      "rawDetail": "トピックス | レイトン教授と蒸気の新世界\nレイトンシリーズサイト\n日本語\nEnglish\nトップページに戻る\nNintendo Switch™ 2 ／Nintendo Switch™ ／PlayStation®5／Steam®\n『レイトン教授と蒸気の新世界』\n早期購入特典／予約特典が決定\n株式会社レベルファイブ（本社：福岡市中央区、代表取締役社長／CEO：日野晃博）は、Nintendo Switch 2／ Nintendo Switc…",
-      "truncated": true
-    },
-    {
-      "id": "814a91aca32b78a6",
-      "timestamp": "2026-10-01T10:52:52Z",
-      "url": "https://www.layton.jp/jouki/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "2026.10.1"
-        },
-        {
-          "kind": "ADDED",
-          "text": "東京ゲームショウ2026 試遊体験版 プレイ動画 修正版公開のお知らせ"
-        }
-      ],
-      "rawDetail": "➕ 2026.10.1\n➕ 東京ゲームショウ2026 試遊体験版 プレイ動画 修正版公開のお知らせ",
       "truncated": false
     }
   ]
