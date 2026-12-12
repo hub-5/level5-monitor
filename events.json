@@ -2,6 +2,215 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "31c6800bcb87e8fe",
+      "timestamp": "2026-12-12T03:03:28Z",
+      "url": "https://www.inazuma.jp/victory-road/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.12"
+        },
+        {
+          "kind": "ADDED",
+          "text": "「体験版特設ページ」を公開しました！"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.12"
+        },
+        {
+          "kind": "ADDED",
+          "text": "「体験版 トレーラー」を公開しました！"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.12\n➕ 「体験版特設ページ」を公開しました！\n➕ 2026.12.12\n➕ 「体験版 トレーラー」を公開しました！",
+      "truncated": false
+    },
+    {
+      "id": "a0cd416daed3160d",
+      "timestamp": "2026-12-12T03:03:28Z",
+      "url": "https://www.inazuma.jp/victory-road/de/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Helden der Siegesstraße",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Helden der Siegesstraße",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.12"
+        },
+        {
+          "kind": "ADDED",
+          "text": "The Official Page for the Demo Is Now Live!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.12"
+        },
+        {
+          "kind": "ADDED",
+          "text": "\"Demo Trailer\" is now live !"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "● Basisspiel"
+        },
+        {
+          "kind": "ADDED",
+          "text": "●"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Basisspiel"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "● Basisspiel"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.12\n➕ The Official Page for the Demo Is Now Live!\n➕ 2026.12.12\n➕ \"Demo Trailer\" is now live !\n➖ ● Basisspiel\n➕ ●\n➕ Basisspiel\n➖ ● Basisspiel\n…y 26 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
+      "id": "71e1cb37972a34fe",
+      "timestamp": "2026-12-12T03:03:28Z",
+      "url": "https://www.inazuma.jp/victory-road/en/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Victory Road",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.12"
+        },
+        {
+          "kind": "ADDED",
+          "text": "The Official Page for the Demo Is Now Live!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.12"
+        },
+        {
+          "kind": "ADDED",
+          "text": "\"Demo Trailer\" is now live !"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "● Base Game"
+        },
+        {
+          "kind": "ADDED",
+          "text": "●"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Base Game"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "● Base Game"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.12\n➕ The Official Page for the Demo Is Now Live!\n➕ 2026.12.12\n➕ \"Demo Trailer\" is now live !\n➖ ● Base Game\n➕ ●\n➕ Base Game\n➖ ● Base Game\n…y 26 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
+      "id": "400cd95153b69a83",
+      "timestamp": "2026-12-12T03:03:28Z",
+      "url": "https://www.inazuma.jp/victory-road/es/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Heroes' Victory Road",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Heroes' Victory Road",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.12"
+        },
+        {
+          "kind": "ADDED",
+          "text": "The Official Page for the Demo Is Now Live!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.12"
+        },
+        {
+          "kind": "ADDED",
+          "text": "\"Demo Trailer\" is now live !"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "● Juego básico"
+        },
+        {
+          "kind": "ADDED",
+          "text": "●"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Juego básico"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "● Juego básico"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.12\n➕ The Official Page for the Demo Is Now Live!\n➕ 2026.12.12\n➕ \"Demo Trailer\" is now live !\n➖ ● Juego básico\n➕ ●\n➕ Juego básico\n➖ ● Juego básico\n…y 26 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
+      "id": "6989ea6ed7057476",
+      "timestamp": "2026-12-12T03:03:28Z",
+      "url": "https://www.inazuma.jp/victory-road/fr/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Victory Road",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.12"
+        },
+        {
+          "kind": "ADDED",
+          "text": "The Official Page for the Demo Is Now Live!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.12"
+        },
+        {
+          "kind": "ADDED",
+          "text": "\"Demo Trailer\" is now live !"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "● Jeu de base"
+        },
+        {
+          "kind": "ADDED",
+          "text": "●"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Jeu de base"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "● Jeu de base"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.12\n➕ The Official Page for the Demo Is Now Live!\n➕ 2026.12.12\n➕ \"Demo Trailer\" is now live !\n➖ ● Jeu de base\n➕ ●\n➕ Jeu de base\n➖ ● Jeu de base\n…y 26 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
       "id": "3229f39f053f27f2",
       "timestamp": "2026-12-11T09:13:06Z",
       "url": "https://www.layton.jp/jouki/de/",
@@ -10751,180 +10960,6 @@
       ],
       "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）",
       "truncated": false
-    },
-    {
-      "id": "cc5e2e06b9d21d17",
-      "timestamp": "2026-10-19T08:03:45Z",
-      "url": "https://www.inazuma.jp/victory-road/guide/cross-save/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "クロスセーブを行う方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): クロスセーブを行う方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）",
-      "truncated": false
-    },
-    {
-      "id": "5e2ae357b7e7f3c5",
-      "timestamp": "2026-10-19T08:03:45Z",
-      "url": "https://www.inazuma.jp/victory-road/guide/faq/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "よくあるご質問 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): よくあるご質問 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）",
-      "truncated": false
-    },
-    {
-      "id": "7272dcf5a48419b5",
-      "timestamp": "2026-10-19T08:03:45Z",
-      "url": "https://www.inazuma.jp/victory-road/guide/password/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "あいことば入力方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): あいことば入力方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）",
-      "truncated": false
-    },
-    {
-      "id": "d37008292167c17b",
-      "timestamp": "2026-10-17T09:13:18Z",
-      "url": "https://www.inazuma.jp/victory-road/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "2026.10.17"
-        },
-        {
-          "kind": "ADDED",
-          "text": "「公式オンライン大会《ヴィクトリーロード》完全ガイド【シーズン1～】」を公開しました！"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.17"
-        },
-        {
-          "kind": "ADDED",
-          "text": "「公式オンライン大会《ヴィクトリーロード》シーズン1開催予告PV」を公開しました！"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.17"
-        },
-        {
-          "kind": "ADDED",
-          "text": "「 オンライン大会」を更新しました！"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "2026.7.6"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "「公式オンライン大会 ヴィクトリーロード完全ガイド」を公開しました！"
-        }
-      ],
-      "rawDetail": "➕ 2026.10.17\n➕ 「公式オンライン大会《ヴィクトリーロード》完全ガイド【シーズン1～】」を公開しました！\n➕ 2026.10.17\n➕ 「公式オンライン大会《ヴィクトリーロード》シーズン1開催予告PV」を公開しました！\n➕ 2026.10.17\n➕ 「 オンライン大会」を更新しました！\n➖ 2026.7.6\n➖ 「公式オンライン大会 ヴィクトリーロード完全ガイド」を公開しました！\n…y 2 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "bc5de0f6d737b462",
-      "timestamp": "2026-10-17T09:13:18Z",
-      "url": "https://www.inazuma.jp/victory-road/de/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Helden der Siegesstraße",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Helden der Siegesstraße",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "2026.7.6"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "Official Online Tournament Guide Trailer is now live !"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "2026.5.29"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "\"Victory Road Tournament Brief\" is now live !"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "●"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "Basisspiel"
-        },
-        {
-          "kind": "ADDED",
-          "text": "● Basisspiel"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "●"
-        }
-      ],
-      "rawDetail": "➖ 2026.7.6\n➖ Official Online Tournament Guide Trailer is now live !\n➖ 2026.5.29\n➖ \"Victory Road Tournament Brief\" is now live !\n➖ ●\n➖ Basisspiel\n➕ ● Basisspiel\n➖ ●\n…y 26 líneas más de diferencia.",
-      "truncated": true
     }
   ]
 }
