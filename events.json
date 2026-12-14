@@ -2,6 +2,27 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "9914f85233d0f418",
+      "timestamp": "2026-12-14T10:43:18Z",
+      "url": "https://www.layton.jp/jouki/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "『レイトン教授と蒸気の新世界』東京・名古屋・大阪・福岡でナゾトキ屋外広告を掲出！"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.14\n➕ 『レイトン教授と蒸気の新世界』東京・名古屋・大阪・福岡でナゾトキ屋外広告を掲出！",
+      "truncated": false
+    },
+    {
       "id": "050dd3766be8d854",
       "timestamp": "2026-12-14T08:13:35Z",
       "url": "https://www.fantasylife.jp/fli/",
@@ -10938,54 +10959,6 @@
       ],
       "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）",
       "truncated": false
-    },
-    {
-      "id": "499e109cd2ded41b",
-      "timestamp": "2026-10-19T08:03:45Z",
-      "url": "https://www.inazuma.jp/victory-road/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.19"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ver.7.2.0配信のお知らせ（Nintendo Switch 2／Nintendo Switch）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.19"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ver.7.2.1配信のお知らせ（PlayStation®5／PlayStation®4／Steam）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.19"
-        }
-      ],
-      "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n➕ 2026.10.19\n➕ ver.7.2.0配信のお知らせ（Nintendo Switch 2／Nintendo Switch）\n➕ 2026.10.19\n➕ ver.7.2.1配信のお知らせ（PlayStation®5／PlayStation®4／Steam）\n➕ 2026.10.19\n…y 7 líneas más de diferencia.",
-      "truncated": true
     }
   ]
 }
