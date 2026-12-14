@@ -2,6 +2,155 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "49854a91c78ad2ee",
+      "timestamp": "2026-12-14T03:33:29Z",
+      "url": "https://www.inazuma.jp/victory-road/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "『イナズマイレブン 英雄たちのヴィクトリーロード』が期間限定で40%OFF!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "XBOX Series X｜S版 体験版配信遅延のお知らせ"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.14\n➕ 『イナズマイレブン 英雄たちのヴィクトリーロード』が期間限定で40%OFF!\n➕ 2026.12.14\n➕ XBOX Series X｜S版 体験版配信遅延のお知らせ",
+      "truncated": false
+    },
+    {
+      "id": "901ffc0119fc7137",
+      "timestamp": "2026-12-14T03:33:29Z",
+      "url": "https://www.inazuma.jp/victory-road/de/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Helden der Siegesstraße",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Helden der Siegesstraße",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "INAZUMA ELEVEN: Helden der Siegesstraße ist für"
+        },
+        {
+          "kind": "ADDED",
+          "text": "eine limitierte Zeit um 40 % reduziert!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding the Xbox Series X|S Demo Release Delay"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.14\n➕ INAZUMA ELEVEN: Helden der Siegesstraße ist für\n➕ eine limitierte Zeit um 40 % reduziert!\n➕ 2026.12.14\n➕ Notice Regarding the Xbox Series X|S Demo Release Delay",
+      "truncated": false
+    },
+    {
+      "id": "15a6ea436cbc6104",
+      "timestamp": "2026-12-14T03:33:29Z",
+      "url": "https://www.inazuma.jp/victory-road/en/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Victory Road",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "INAZUMA ELEVEN: Victory Road is 40% off for a limited time only!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding the Xbox Series X|S Demo Release Delay"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.14\n➕ INAZUMA ELEVEN: Victory Road is 40% off for a limited time only!\n➕ 2026.12.14\n➕ Notice Regarding the Xbox Series X|S Demo Release Delay",
+      "truncated": false
+    },
+    {
+      "id": "aa6016f1cfa02e08",
+      "timestamp": "2026-12-14T03:33:29Z",
+      "url": "https://www.inazuma.jp/victory-road/es/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Heroes' Victory Road",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Heroes' Victory Road",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "¡INAZUMA ELEVEN: Heroes' Victory Road tiene un 40% de descuento por tiempo limitado!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding the Xbox Series X|S Demo Release Delay"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.14\n➕ ¡INAZUMA ELEVEN: Heroes' Victory Road tiene un 40% de descuento por tiempo limitado!\n➕ 2026.12.14\n➕ Notice Regarding the Xbox Series X|S Demo Release Delay",
+      "truncated": false
+    },
+    {
+      "id": "201c0f0419f6a133",
+      "timestamp": "2026-12-14T03:33:29Z",
+      "url": "https://www.inazuma.jp/victory-road/fr/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Victory Road",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "INAZUMA ELEVEN: Victory Road est à -40 % pendant une durée limitée !"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding the Xbox Series X|S Demo Release Delay"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.14\n➕ INAZUMA ELEVEN: Victory Road est à -40 % pendant une durée limitée !\n➕ 2026.12.14\n➕ Notice Regarding the Xbox Series X|S Demo Release Delay",
+      "truncated": false
+    },
+    {
       "id": "31c6800bcb87e8fe",
       "timestamp": "2026-12-12T03:03:28Z",
       "url": "https://www.inazuma.jp/victory-road/",
@@ -10801,146 +10950,6 @@
       "type": "PAGE_CHANGED",
       "title": "雷門中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
       "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 雷門中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）",
-      "truncated": false
-    },
-    {
-      "id": "9db1a3e9df99c566",
-      "timestamp": "2026-10-19T08:03:45Z",
-      "url": "https://www.inazuma.jp/victory-road/character/teikoku/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "帝国学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 帝国学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）",
-      "truncated": false
-    },
-    {
-      "id": "a54dd0acda50cbb7",
-      "timestamp": "2026-10-19T08:03:45Z",
-      "url": "https://www.inazuma.jp/victory-road/character/tofuikokukan/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "東風異国館 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 東風異国館 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）",
-      "truncated": false
-    },
-    {
-      "id": "4b7c9bff050a675a",
-      "timestamp": "2026-10-19T08:03:45Z",
-      "url": "https://www.inazuma.jp/victory-road/chronicle/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "クロニクルモード | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): クロニクルモード | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）",
-      "truncated": false
-    },
-    {
-      "id": "d4ba94958be46568",
-      "timestamp": "2026-10-19T08:03:45Z",
-      "url": "https://www.inazuma.jp/victory-road/competition/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "対戦 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 対戦 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）",
-      "truncated": false
-    },
-    {
-      "id": "8eed564ca49f3cd7",
-      "timestamp": "2026-10-19T08:03:45Z",
-      "url": "https://www.inazuma.jp/victory-road/eula/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "エンドユーザーライセンス契約書 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): エンドユーザーライセンス契約書 | イナズマイレブン 英雄たちのヴィクトリーロード",
       "lines": [
         {
           "kind": "CHANGED",
