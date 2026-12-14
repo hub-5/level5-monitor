@@ -2,6 +2,247 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "050dd3766be8d854",
+      "timestamp": "2026-12-14T08:13:35Z",
+      "url": "https://www.fantasylife.jp/fli/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "『ファンタジーライフｉ グルグルの竜と時をぬすむ少女』が期間限定で40%OFF!"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.14\n➕ 『ファンタジーライフｉ グルグルの竜と時をぬすむ少女』が期間限定で40%OFF!",
+      "truncated": false
+    },
+    {
+      "id": "95ed33775a4c0018",
+      "timestamp": "2026-12-14T08:13:35Z",
+      "url": "https://www.fantasylife.jp/fli/de/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "FANTASY LIFE i: Die Zeitdiebin",
+      "summary": "Modificada en Fantasy Life i (FLI): FANTASY LIFE i: Die Zeitdiebin",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "2026.9.11",
+          "newText": "2026.12.14"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Fantasy Life i: The Girl Who Steals Time"
+        },
+        {
+          "kind": "ADDED",
+          "text": "FANTASY LIFE i: Die Zeitdiebin ist für"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "New LINE Stickers Now Available!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "eine limitierte Zeit um 40 % reduziert!"
+        }
+      ],
+      "rawDetail": "✏️ 2026.~~9~~**12**.1~~1~~**4**\n➖ Fantasy Life i: The Girl Who Steals Time\n➕ FANTASY LIFE i: Die Zeitdiebin ist für\n➖ New LINE Stickers Now Available!\n➕ eine limitierte Zeit um 40 % reduziert!",
+      "truncated": false
+    },
+    {
+      "id": "f95277e601f9033b",
+      "timestamp": "2026-12-14T08:13:35Z",
+      "url": "https://www.fantasylife.jp/fli/en/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "FANTASY LIFE i: The Girl Who Steals Time",
+      "summary": "Modificada en Fantasy Life i (FLI): FANTASY LIFE i: The Girl Who Steals Time",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "2026.9.11"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Fantasy Life i: The Girl Who Steals Time"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "New LINE Stickers Now Available!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "FANTASY LIFE i: The Girl Who Steals Time is 40% off for a limited time only!"
+        }
+      ],
+      "rawDetail": "➖ 2026.9.11\n➖ Fantasy Life i: The Girl Who Steals Time\n➖ New LINE Stickers Now Available!\n➕ 2026.12.14\n➕ FANTASY LIFE i: The Girl Who Steals Time is 40% off for a limited time only!",
+      "truncated": false
+    },
+    {
+      "id": "3c1c3bc579b7e38f",
+      "timestamp": "2026-12-14T08:13:35Z",
+      "url": "https://www.fantasylife.jp/fli/es/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "FANTASY LIFE i: La pequeña ladrona del tiempo",
+      "summary": "Modificada en Fantasy Life i (FLI): FANTASY LIFE i: La pequeña ladrona del tiempo",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "2026.9.11"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Fantasy Life i: The Girl Who Steals Time"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "New LINE Stickers Now Available!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "¡FANTASY LIFE i: La pequeña ladrona del tiempo tiene un 40% de descuento por tiempo limitado!"
+        }
+      ],
+      "rawDetail": "➖ 2026.9.11\n➖ Fantasy Life i: The Girl Who Steals Time\n➖ New LINE Stickers Now Available!\n➕ 2026.12.14\n➕ ¡FANTASY LIFE i: La pequeña ladrona del tiempo tiene un 40% de descuento por tiempo limitado!",
+      "truncated": false
+    },
+    {
+      "id": "c909b07abde5e838",
+      "timestamp": "2026-12-14T08:13:35Z",
+      "url": "https://www.fantasylife.jp/fli/fr/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "FANTASY LIFE i : La voleuse de temps",
+      "summary": "Modificada en Fantasy Life i (FLI): FANTASY LIFE i : La voleuse de temps",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "2026.9.11"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Fantasy Life i: The Girl Who Steals Time"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "New LINE Stickers Now Available!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "FANTASY LIFE i : La voleuse de temps est à -40 % pendant une durée limitée !"
+        }
+      ],
+      "rawDetail": "➖ 2026.9.11\n➖ Fantasy Life i: The Girl Who Steals Time\n➖ New LINE Stickers Now Available!\n➕ 2026.12.14\n➕ FANTASY LIFE i : La voleuse de temps est à -40 % pendant une durée limitée !",
+      "truncated": false
+    },
+    {
+      "id": "fc75bc2f1b431934",
+      "timestamp": "2026-12-14T08:13:35Z",
+      "url": "https://www.fantasylife.jp/fli/it/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "FANTASY LIFE i: La ragazza che ruba il tempo",
+      "summary": "Modificada en Fantasy Life i (FLI): FANTASY LIFE i: La ragazza che ruba il tempo",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "2026.9.11"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Fantasy Life i: The Girl Who Steals Time"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "New LINE Stickers Now Available!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "FANTASY LIFE i: La ragazza che ruba il tempo è in sconto del 40% per un periodo di tempo limitato!"
+        }
+      ],
+      "rawDetail": "➖ 2026.9.11\n➖ Fantasy Life i: The Girl Who Steals Time\n➖ New LINE Stickers Now Available!\n➕ 2026.12.14\n➕ FANTASY LIFE i: La ragazza che ruba il tempo è in sconto del 40% per un periodo di tempo limitato!",
+      "truncated": false
+    },
+    {
+      "id": "ebb1dd110366880b",
+      "timestamp": "2026-12-14T08:13:35Z",
+      "url": "https://www.fantasylife.jp/fli/kr/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "FANTASY LIFE i : 빙글빙글 용과 시간을 훔치는 소녀",
+      "summary": "Modificada en Fantasy Life i (FLI): FANTASY LIFE i : 빙글빙글 용과 시간을 훔치는 소녀",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "2026.9.11"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Fantasy Life i: The Girl Who Steals Time"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "New LINE Stickers Now Available!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "FANTASY LIFE i : 빙글빙글 용과 시간을 훔치는 소녀가 기간 한정으로 40% 할인!"
+        }
+      ],
+      "rawDetail": "➖ 2026.9.11\n➖ Fantasy Life i: The Girl Who Steals Time\n➖ New LINE Stickers Now Available!\n➕ 2026.12.14\n➕ FANTASY LIFE i : 빙글빙글 용과 시간을 훔치는 소녀가 기간 한정으로 40% 할인!",
+      "truncated": false
+    },
+    {
+      "id": "7f975822e4f1d95c",
+      "timestamp": "2026-12-14T08:13:35Z",
+      "url": "https://www.inazuma.jp/victory-road/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Xbox Series X｜S版 体験版配信開始のお知らせ"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.14\n➕ Xbox Series X｜S版 体験版配信開始のお知らせ",
+      "truncated": false
+    },
+    {
       "id": "49854a91c78ad2ee",
       "timestamp": "2026-12-14T03:33:29Z",
       "url": "https://www.inazuma.jp/victory-road/",
@@ -10745,230 +10986,6 @@
       ],
       "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n➕ 2026.10.19\n➕ ver.7.2.0配信のお知らせ（Nintendo Switch 2／Nintendo Switch）\n➕ 2026.10.19\n➕ ver.7.2.1配信のお知らせ（PlayStation®5／PlayStation®4／Steam）\n➕ 2026.10.19\n…y 7 líneas más de diferencia.",
       "truncated": true
-    },
-    {
-      "id": "4eecc6fcb1a376ca",
-      "timestamp": "2026-10-19T08:03:45Z",
-      "url": "https://www.inazuma.jp/victory-road/best-shot/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "結果発表 | 感動共有! #イナズマベストショットキャンペーン | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 結果発表 | 感動共有! #イナズマベストショットキャンペーン | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）",
-      "truncated": false
-    },
-    {
-      "id": "5a40e77e2b28ada3",
-      "timestamp": "2026-10-19T08:03:45Z",
-      "url": "https://www.inazuma.jp/victory-road/character/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）",
-      "truncated": false
-    },
-    {
-      "id": "be33d077c8624135",
-      "timestamp": "2026-10-19T08:03:45Z",
-      "url": "https://www.inazuma.jp/victory-road/character/chronicle/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "クロニクル | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): クロニクル | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）",
-      "truncated": false
-    },
-    {
-      "id": "62516f0eb01d2f3d",
-      "timestamp": "2026-10-19T08:03:45Z",
-      "url": "https://www.inazuma.jp/victory-road/character/hokuyo/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "北陽学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 北陽学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）",
-      "truncated": false
-    },
-    {
-      "id": "e4713173d90ff1d0",
-      "timestamp": "2026-10-19T08:03:45Z",
-      "url": "https://www.inazuma.jp/victory-road/character/nagumohara-select/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "南雲原中 セレクトキャラ | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 南雲原中 セレクトキャラ | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）",
-      "truncated": false
-    },
-    {
-      "id": "177e843c93aedaa3",
-      "timestamp": "2026-10-19T08:03:45Z",
-      "url": "https://www.inazuma.jp/victory-road/character/nagumohara/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "南雲原中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 南雲原中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）",
-      "truncated": false
-    },
-    {
-      "id": "1ae1af51953a5f72",
-      "timestamp": "2026-10-19T08:03:45Z",
-      "url": "https://www.inazuma.jp/victory-road/character/nishinomiya/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "西ノ宮中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 西ノ宮中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）",
-      "truncated": false
-    },
-    {
-      "id": "c03b47e49d87f24d",
-      "timestamp": "2026-10-19T08:03:45Z",
-      "url": "https://www.inazuma.jp/victory-road/character/raimon/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "雷門中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 雷門中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）",
-      "truncated": false
     }
   ]
 }
