@@ -2,6 +2,90 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "7eb46f5565ef124f",
+      "timestamp": "2026-12-14T12:23:13Z",
+      "url": "https://www.inazuma.jp/victory-road/de/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Helden der Siegesstraße",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Helden der Siegesstraße",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Xbox Series X|S Demo Now Available"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.14\n➕ Xbox Series X|S Demo Now Available",
+      "truncated": false
+    },
+    {
+      "id": "6a63a896bb2ba457",
+      "timestamp": "2026-12-14T12:23:13Z",
+      "url": "https://www.inazuma.jp/victory-road/en/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Victory Road",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Xbox Series X|S Demo Now Available"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.14\n➕ Xbox Series X|S Demo Now Available",
+      "truncated": false
+    },
+    {
+      "id": "1ce856d2371fb07c",
+      "timestamp": "2026-12-14T12:23:13Z",
+      "url": "https://www.inazuma.jp/victory-road/es/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Heroes' Victory Road",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Heroes' Victory Road",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Xbox Series X|S Demo Now Available"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.14\n➕ Xbox Series X|S Demo Now Available",
+      "truncated": false
+    },
+    {
+      "id": "faa898dba9952d33",
+      "timestamp": "2026-12-14T12:23:13Z",
+      "url": "https://www.inazuma.jp/victory-road/fr/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Victory Road",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.14"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Xbox Series X|S Demo Now Available"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.14\n➕ Xbox Series X|S Demo Now Available",
+      "truncated": false
+    },
+    {
       "id": "9914f85233d0f418",
       "timestamp": "2026-12-14T10:43:18Z",
       "url": "https://www.layton.jp/jouki/",
@@ -10732,233 +10816,6 @@
       ],
       "rawDetail": "➕ 2026.10.20\n➕ オンライン大会「ヴィクトリーロード」が本格始動 システムを刷新してシーズン１が開幕！\n➖ 2026.8.22\n➖ 「イナズマイレブン18周年記念 特設サイト」を公開しました！\n➖ 2026.7.31\n➖ 『イナズマイレブン 英雄たちのヴィクトリーロード』「コロツアー2026」開催中止のお知らせ\n➖ 2026.7.28\n➖ ver.7.1.2配信のお知らせ（Nintendo Switch 2／Nintendo Switch）\n…y 56 líneas más de diferencia.",
       "truncated": true
-    },
-    {
-      "id": "ccef089b2997908f",
-      "timestamp": "2026-10-19T10:53:28Z",
-      "url": "https://www.layton.jp/jouki/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "トップページ"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ムービー"
-        },
-        {
-          "kind": "ADDED",
-          "text": "商品情報"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.19"
-        },
-        {
-          "kind": "ADDED",
-          "text": "「商品情報」 を公開しました！"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "PV（LEVEL5 VISION 2026 Ver.）"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "Interview With the Voice Cast（LEVEL5 VISION 2026 Ver.）"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "PV（TGS 2025 Ver.）"
-        }
-      ],
-      "rawDetail": "➕ トップページ\n➕ ムービー\n➕ 商品情報\n➕ 2026.10.19\n➕ 「商品情報」 を公開しました！\n➖ PV（LEVEL5 VISION 2026 Ver.）\n➖ Interview With the Voice Cast（LEVEL5 VISION 2026 Ver.）\n➖ PV（TGS 2025 Ver.）\n…y 8 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "2274ee25c35372e2",
-      "timestamp": "2026-10-19T10:53:28Z",
-      "url": "https://www.layton.jp/jouki/movie/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "ムービー | レイトン教授と蒸気の新世界",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): ムービー | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "ムービー | レイトン教授と蒸気の新世界"
-        },
-        {
-          "kind": "OTHER",
-          "text": "レイトンシリーズサイト"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English"
-        },
-        {
-          "kind": "OTHER",
-          "text": "トップページ"
-        },
-        {
-          "kind": "OTHER",
-          "text": "ムービー"
-        },
-        {
-          "kind": "OTHER",
-          "text": "商品情報"
-        },
-        {
-          "kind": "OTHER",
-          "text": "ムービー"
-        },
-        {
-          "kind": "OTHER",
-          "text": "東京ゲームショウ2026 試遊体験版 プレイ動画"
-        },
-        {
-          "kind": "OTHER",
-          "text": "PV（LEVEL5 VISION 2026 II Ver.）"
-        },
-        {
-          "kind": "OTHER",
-          "text": "The Making of \"The New World\" Theme Song"
-        },
-        {
-          "kind": "OTHER",
-          "text": "発売日決定PV"
-        },
-        {
-          "kind": "OTHER",
-          "text": "PV（LEVEL5 VISION 2026 Ver.）"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Interview With the V…"
-        }
-      ],
-      "rawDetail": "ムービー | レイトン教授と蒸気の新世界\nレイトンシリーズサイト\n日本語\nEnglish\nトップページ\nムービー\n商品情報\nムービー\n東京ゲームショウ2026 試遊体験版 プレイ動画\nPV（LEVEL5 VISION 2026 II Ver.）\nThe Making of \"The New World\" Theme Song\n発売日決定PV\nPV（LEVEL5 VISION 2026 Ver.）\nInterview With the V…",
-      "truncated": true
-    },
-    {
-      "id": "e1f290462f78492c",
-      "timestamp": "2026-10-19T10:53:28Z",
-      "url": "https://www.layton.jp/jouki/product/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "商品情報 | レイトン教授と蒸気の新世界",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): 商品情報 | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "商品情報 | レイトン教授と蒸気の新世界"
-        },
-        {
-          "kind": "OTHER",
-          "text": "レイトンシリーズサイト"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English"
-        },
-        {
-          "kind": "OTHER",
-          "text": "トップページ"
-        },
-        {
-          "kind": "OTHER",
-          "text": "ムービー"
-        },
-        {
-          "kind": "OTHER",
-          "text": "商品情報"
-        },
-        {
-          "kind": "OTHER",
-          "text": "商品情報"
-        },
-        {
-          "kind": "OTHER",
-          "text": "パッケージ版"
-        },
-        {
-          "kind": "OTHER",
-          "text": "（限定機種・日本のみ）"
-        },
-        {
-          "kind": "OTHER",
-          "text": "ダウンロード版"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Nintendo Switch 2／Nintendo Switch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "●レイトン教授と蒸気の新世界"
-        },
-        {
-          "kind": "OTHER",
-          "text": "希望小売価格："
-        },
-        {
-          "kind": "OTHER",
-          "text": "7,920 円(税込)"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Nintendo Switch 2"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Nintendo Switch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "【Nintendo Switch 2／Nint…"
-        }
-      ],
-      "rawDetail": "商品情報 | レイトン教授と蒸気の新世界\nレイトンシリーズサイト\n日本語\nEnglish\nトップページ\nムービー\n商品情報\n商品情報\nパッケージ版\n（限定機種・日本のみ）\nダウンロード版\nNintendo Switch 2／Nintendo Switch\n●レイトン教授と蒸気の新世界\n希望小売価格：\n7,920 円(税込)\nNintendo Switch 2\nNintendo Switch\n【Nintendo Switch 2／Nint…",
-      "truncated": true
-    },
-    {
-      "id": "04f763d8e930b85b",
-      "timestamp": "2026-10-19T08:13:03Z",
-      "url": "https://www.inazuma.jp/victory-road/guideline/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "動画・静止画投稿に関するガイドライン | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 動画・静止画投稿に関するガイドライン | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.7.28更新）",
-          "newText": "（2026.10.19更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）\n✏️ （2026.~~7~~**10**.~~28~~**19**更新）",
-      "truncated": false
     }
   ]
 }
