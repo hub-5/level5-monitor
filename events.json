@@ -2,6 +2,27 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "528a7a56841eb15d",
+      "timestamp": "2026-12-15T09:43:35Z",
+      "url": "https://www.layton.jp/jouki/de/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton und die Neue Welt des Dampfes",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton und die Neue Welt des Dampfes",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.15.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images"
+        }
+      ],
+      "rawDetail": "➕ 12.15.2026\n➕ Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images",
+      "truncated": false
+    },
+    {
       "id": "24a6a469f7ce6e59",
       "timestamp": "2026-12-15T09:33:40Z",
       "url": "https://www.layton.jp/jouki/",
@@ -10650,51 +10671,6 @@
         }
       ],
       "rawDetail": "✏️ Product**s**\n➖ Announcement of Version 7.2.1 Release（Xbox Series X|S）\n➕ Announcement of Version 7.2.1 Release（Xbox Series X｜S）\n➕ 2026.10.17\n➕ The \"Online Tournament\" pages updated !\n➖ 2026.7.28\n➖ Announcement of Version 7.1.2 Release（Nintendo Switch 2 / Nintendo Switch）\n➖ 2026.7.28\n…y 55 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "70a892db32f6a946",
-      "timestamp": "2026-11-05T09:43:39Z",
-      "url": "https://www.inazuma.jp/victory-road/es/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Heroes' Victory Road",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Heroes' Victory Road",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "Announcement of Version 7.2.1 Release（Xbox Series X|S）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Announcement of Version 7.2.1 Release（Xbox Series X｜S）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.17"
-        },
-        {
-          "kind": "ADDED",
-          "text": "The \"Online Tournament\" pages updated !"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "2026.7.28"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "Announcement of Version 7.1.2 Release（Nintendo Switch 2 / Nintendo Switch）"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "2026.7.28"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "Announcement of Version 7.1.2 Release（PlayStation®5 / PlayStation®4 / Steam）"
-        }
-      ],
-      "rawDetail": "➖ Announcement of Version 7.2.1 Release（Xbox Series X|S）\n➕ Announcement of Version 7.2.1 Release（Xbox Series X｜S）\n➕ 2026.10.17\n➕ The \"Online Tournament\" pages updated !\n➖ 2026.7.28\n➖ Announcement of Version 7.1.2 Release（Nintendo Switch 2 / Nintendo Switch）\n➖ 2026.7.28\n➖ Announcement of Version 7.1.2 Release（PlayStation®5 / PlayStation®4 / Steam）\n…y 53 líneas más de diferencia.",
       "truncated": true
     }
   ]
