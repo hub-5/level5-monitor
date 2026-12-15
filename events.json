@@ -2,6 +2,198 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "24a6a469f7ce6e59",
+      "timestamp": "2026-12-15T09:33:40Z",
+      "url": "https://www.layton.jp/jouki/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.15"
+        },
+        {
+          "kind": "ADDED",
+          "text": "【配信ガイドライン 動画・静止画における配信可能区間の緩和に関するお知らせ】"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.15\n➕ 【配信ガイドライン 動画・静止画における配信可能区間の緩和に関するお知らせ】",
+      "truncated": false
+    },
+    {
+      "id": "1ca29c18af74e40e",
+      "timestamp": "2026-12-15T09:33:40Z",
+      "url": "https://www.layton.jp/jouki/en-gb/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton and the New World of Steam",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.15.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images"
+        }
+      ],
+      "rawDetail": "➕ 12.15.2026\n➕ Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images",
+      "truncated": false
+    },
+    {
+      "id": "ee64f2e1f145548d",
+      "timestamp": "2026-12-15T09:33:40Z",
+      "url": "https://www.layton.jp/jouki/en-us/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton and the New World of Steam",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.15.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images"
+        }
+      ],
+      "rawDetail": "➕ 12.15.2026\n➕ Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images",
+      "truncated": false
+    },
+    {
+      "id": "92833375b50e9ee7",
+      "timestamp": "2026-12-15T09:33:40Z",
+      "url": "https://www.layton.jp/jouki/es/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "El profesor Layton y el Nuevo Mundo a vapor",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): El profesor Layton y el Nuevo Mundo a vapor",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.15.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images"
+        }
+      ],
+      "rawDetail": "➕ 12.15.2026\n➕ Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images",
+      "truncated": false
+    },
+    {
+      "id": "d84f1b4e6b6a72fe",
+      "timestamp": "2026-12-15T09:33:40Z",
+      "url": "https://www.layton.jp/jouki/fr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professeur Layton et le Nouveau Monde à vapeur",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professeur Layton et le Nouveau Monde à vapeur",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.15.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images"
+        }
+      ],
+      "rawDetail": "➕ 12.15.2026\n➕ Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images",
+      "truncated": false
+    },
+    {
+      "id": "9286ae37f9ac6209",
+      "timestamp": "2026-12-15T09:33:40Z",
+      "url": "https://www.layton.jp/jouki/guideline/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "【動画・静止画における配信可能区間】の緩和について [2026/12/15(火)追記]"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026/12/17(木)に、以下の内容で【動画・静止画における配信可能区間】の更新を行います。"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ストーリー第2章「キングガンマン・ジョー」クリアまで"
+        },
+        {
+          "kind": "ADDED",
+          "text": "なお、【動画・静止画における配信可能区間】の範囲につきましては、今後段階的な緩和を行う予定です。"
+        },
+        {
+          "kind": "ADDED",
+          "text": "詳細は後日改めてお知らせいたします。"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "YouTubeにおける配信・投稿においては、【配信可能区間】であったとしても、Content IDの仕組みにより「著作権の申し立て」を行った旨のお知らせが届くことがあります。これは、当社の映像・楽曲の利用が確認されたことをお知らせするもので、著作権侵害を主張するものではありません。お客様のチャンネルに影響は及ぼしませんので、動画を削除したり、非公開にしたりする必要はございません。"
+        },
+        {
+          "kind": "ADDED",
+          "text": "YouTubeにおける配信・投稿においては、【配信可能区間】であったとしても、Content"
+        },
+        {
+          "kind": "ADDED",
+          "text": "IDの仕組みにより「著作権の申し立て」を行った旨のお知らせが届くことがあります。これは、当社の映像・楽曲の利用が確認されたことをお知らせするもので、著作権侵害を主張するものではありません。お客様のチャンネルに影響は及ぼしませんので、動画を削除したり、非公開にしたりする必要はございません。"
+        }
+      ],
+      "rawDetail": "➕ 【動画・静止画における配信可能区間】の緩和について [2026/12/15(火)追記]\n➕ 2026/12/17(木)に、以下の内容で【動画・静止画における配信可能区間】の更新を行います。\n➕ ストーリー第2章「キングガンマン・ジョー」クリアまで\n➕ なお、【動画・静止画における配信可能区間】の範囲につきましては、今後段階的な緩和を行う予定です。\n➕ 詳細は後日改めてお知らせいたします。\n➖ YouTubeにおける配信・投稿においては、【配信可能区間】であったとしても、Content IDの仕組みにより「著作権の申し立て」を行った旨のお知らせが届くことがあります。これは、当社の映像・楽曲の利用が確認されたことをお知らせするもので、著作権侵害を主張するものではありません。お客様のチャンネルに影響は及ぼしませんので、動画を削除したり、非公開にしたりする必要はございません。\n➕ YouTubeにおける配信・投稿においては、【配信可能区間】であったとしても、Content\n➕ IDの仕組みにより「著作権の申し立て」を行った旨のお知らせが届くことがあります。これは、当社の映像・楽曲の利用が確認されたことをお知らせするもので、著作権侵害を主張するものではありません。お客様のチャンネルに影響は及ぼしませんので、動画を削除したり、非公開にしたりする必要はございません。",
+      "truncated": false
+    },
+    {
+      "id": "b8ac8e1173fca057",
+      "timestamp": "2026-12-15T09:33:40Z",
+      "url": "https://www.layton.jp/jouki/it/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Il professor Layton e il Nuovo Mondo a vapore",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Il professor Layton e il Nuovo Mondo a vapore",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.15.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images"
+        }
+      ],
+      "rawDetail": "➕ 12.15.2026\n➕ Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images",
+      "truncated": false
+    },
+    {
+      "id": "57fef8211f00ca7e",
+      "timestamp": "2026-12-15T09:33:40Z",
+      "url": "https://www.layton.jp/jouki/kr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "레이튼 교수와 증기의 신세계",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 레이튼 교수와 증기의 신세계",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.15.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images"
+        }
+      ],
+      "rawDetail": "➕ 12.15.2026\n➕ Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images",
+      "truncated": false
+    },
+    {
       "id": "67ddde6e08736bc3",
       "timestamp": "2026-12-15T03:03:54Z",
       "url": "https://www.layton.jp/jouki/es/",
@@ -10504,322 +10696,6 @@
       ],
       "rawDetail": "➖ Announcement of Version 7.2.1 Release（Xbox Series X|S）\n➕ Announcement of Version 7.2.1 Release（Xbox Series X｜S）\n➕ 2026.10.17\n➕ The \"Online Tournament\" pages updated !\n➖ 2026.7.28\n➖ Announcement of Version 7.1.2 Release（Nintendo Switch 2 / Nintendo Switch）\n➖ 2026.7.28\n➖ Announcement of Version 7.1.2 Release（PlayStation®5 / PlayStation®4 / Steam）\n…y 53 líneas más de diferencia.",
       "truncated": true
-    },
-    {
-      "id": "4864ed12431cbf01",
-      "timestamp": "2026-11-05T09:43:39Z",
-      "url": "https://www.inazuma.jp/victory-road/fr/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Victory Road",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "Announcement of Version 7.2.1 Release（Xbox Series X|S）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Announcement of Version 7.2.1 Release（Xbox Series X｜S）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.17"
-        },
-        {
-          "kind": "ADDED",
-          "text": "The \"Online Tournament\" pages updated !"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "2026.7.28"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "Announcement of Version 7.1.2 Release（Nintendo Switch 2 / Nintendo Switch）"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "2026.7.28"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "Announcement of Version 7.1.2 Release（PlayStation®5 / PlayStation®4 / Steam）"
-        }
-      ],
-      "rawDetail": "➖ Announcement of Version 7.2.1 Release（Xbox Series X|S）\n➕ Announcement of Version 7.2.1 Release（Xbox Series X｜S）\n➕ 2026.10.17\n➕ The \"Online Tournament\" pages updated !\n➖ 2026.7.28\n➖ Announcement of Version 7.1.2 Release（Nintendo Switch 2 / Nintendo Switch）\n➖ 2026.7.28\n➖ Announcement of Version 7.1.2 Release（PlayStation®5 / PlayStation®4 / Steam）\n…y 53 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "df029982fb49585a",
-      "timestamp": "2026-11-04T11:53:10Z",
-      "url": "https://www.layton.jp/jouki/product/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "商品情報 | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 商品情報 | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "あみあみ"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Nintendo Switch 2版"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Nintendo Switch版"
-        },
-        {
-          "kind": "ADDED",
-          "text": "あみあみ"
-        },
-        {
-          "kind": "ADDED",
-          "text": "あみあみ限定特典"
-        },
-        {
-          "kind": "ADDED",
-          "text": "A2クリアシート"
-        }
-      ],
-      "rawDetail": "➕ あみあみ\n➕ Nintendo Switch 2版\n➕ Nintendo Switch版\n➕ あみあみ\n➕ あみあみ限定特典\n➕ A2クリアシート",
-      "truncated": false
-    },
-    {
-      "id": "507e06b5ca46143d",
-      "timestamp": "2026-11-04T08:53:34Z",
-      "url": "https://www.inazuma.jp/victory-road/de/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Helden der Siegesstraße",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Helden der Siegesstraße",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.7.28 [JST])",
-          "newText": "(Update Date: 2026.10.19 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.7.28 [JST])",
-          "newText": "(Update Date: 2026.10.19 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.7.28 [JST])",
-          "newText": "(Update Date: 2026.10.19 [JST])"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.19"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Announcement of Version 7.2.0 Release（Nintendo Switch 2 / Nintendo Switch）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.19"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Announcement of Version 7.2.1 Release（PlayStation®5 / PlayStation®4 / Steam）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.19"
-        }
-      ],
-      "rawDetail": "✏️ (Update Date: 2026.~~7~~**10**.~~28~~**19** [JST])\n✏️ (Update Date: 2026.~~7~~**10**.~~28~~**19** [JST])\n✏️ (Update Date: 2026.~~7~~**10**.~~28~~**19** [JST])\n➕ 2026.10.19\n➕ Announcement of Version 7.2.0 Release（Nintendo Switch 2 / Nintendo Switch）\n➕ 2026.10.19\n➕ Announcement of Version 7.2.1 Release（PlayStation®5 / PlayStation®4 / Steam）\n➕ 2026.10.19\n…y 7 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "eceab32796f65c4c",
-      "timestamp": "2026-11-04T08:53:34Z",
-      "url": "https://www.inazuma.jp/victory-road/en/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Victory Road",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.7.28 [JST])",
-          "newText": "(Update Date: 2026.10.19 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.7.28 [JST])",
-          "newText": "(Update Date: 2026.10.19 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.7.28 [JST])",
-          "newText": "(Update Date: 2026.10.19 [JST])"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.19"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Announcement of Version 7.2.0 Release（Nintendo Switch 2 / Nintendo Switch）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.19"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Announcement of Version 7.2.1 Release（PlayStation®5 / PlayStation®4 / Steam）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.19"
-        }
-      ],
-      "rawDetail": "✏️ (Update Date: 2026.~~7~~**10**.~~28~~**19** [JST])\n✏️ (Update Date: 2026.~~7~~**10**.~~28~~**19** [JST])\n✏️ (Update Date: 2026.~~7~~**10**.~~28~~**19** [JST])\n➕ 2026.10.19\n➕ Announcement of Version 7.2.0 Release（Nintendo Switch 2 / Nintendo Switch）\n➕ 2026.10.19\n➕ Announcement of Version 7.2.1 Release（PlayStation®5 / PlayStation®4 / Steam）\n➕ 2026.10.19\n…y 7 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "dfc77499ea116330",
-      "timestamp": "2026-11-04T08:53:34Z",
-      "url": "https://www.inazuma.jp/victory-road/es/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Heroes' Victory Road",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Heroes' Victory Road",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.7.28 [JST])",
-          "newText": "(Update Date: 2026.10.19 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.7.28 [JST])",
-          "newText": "(Update Date: 2026.10.19 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.7.28 [JST])",
-          "newText": "(Update Date: 2026.10.19 [JST])"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.19"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Announcement of Version 7.2.0 Release（Nintendo Switch 2 / Nintendo Switch）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.19"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Announcement of Version 7.2.1 Release（PlayStation®5 / PlayStation®4 / Steam）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.19"
-        }
-      ],
-      "rawDetail": "✏️ (Update Date: 2026.~~7~~**10**.~~28~~**19** [JST])\n✏️ (Update Date: 2026.~~7~~**10**.~~28~~**19** [JST])\n✏️ (Update Date: 2026.~~7~~**10**.~~28~~**19** [JST])\n➕ 2026.10.19\n➕ Announcement of Version 7.2.0 Release（Nintendo Switch 2 / Nintendo Switch）\n➕ 2026.10.19\n➕ Announcement of Version 7.2.1 Release（PlayStation®5 / PlayStation®4 / Steam）\n➕ 2026.10.19\n…y 7 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "38410e7d12f4de86",
-      "timestamp": "2026-11-04T08:53:34Z",
-      "url": "https://www.inazuma.jp/victory-road/fr/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Victory Road",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.7.28 [JST])",
-          "newText": "(Update Date: 2026.10.19 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.7.28 [JST])",
-          "newText": "(Update Date: 2026.10.19 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.7.28 [JST])",
-          "newText": "(Update Date: 2026.10.19 [JST])"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.19"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Announcement of Version 7.2.0 Release（Nintendo Switch 2 / Nintendo Switch）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.19"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Announcement of Version 7.2.1 Release（PlayStation®5 / PlayStation®4 / Steam）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.19"
-        }
-      ],
-      "rawDetail": "✏️ (Update Date: 2026.~~7~~**10**.~~28~~**19** [JST])\n✏️ (Update Date: 2026.~~7~~**10**.~~28~~**19** [JST])\n✏️ (Update Date: 2026.~~7~~**10**.~~28~~**19** [JST])\n➕ 2026.10.19\n➕ Announcement of Version 7.2.0 Release（Nintendo Switch 2 / Nintendo Switch）\n➕ 2026.10.19\n➕ Announcement of Version 7.2.1 Release（PlayStation®5 / PlayStation®4 / Steam）\n➕ 2026.10.19\n…y 7 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "dc1f8e164d0e046b",
-      "timestamp": "2026-10-23T05:23:36Z",
-      "url": "https://www.level5.co.jp/tgs2026/",
-      "franchise": "level5",
-      "type": "PAGE_CHANGED",
-      "title": "レベルファイブ 東京ゲームショウ2026 出展情報",
-      "summary": "Modificada en LEVEL-5 TGS2026: レベルファイブ 東京ゲームショウ2026 出展情報",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "メディア／インフルエンサー"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "試遊予約はこちら"
-        }
-      ],
-      "rawDetail": "➖ メディア／インフルエンサー\n➖ 試遊予約はこちら",
-      "truncated": false
-    },
-    {
-      "id": "fb11de04ff6a1c02",
-      "timestamp": "2026-10-23T05:23:36Z",
-      "url": "https://www.level5.co.jp/tgs2026/en/",
-      "franchise": "level5",
-      "type": "PAGE_CHANGED",
-      "title": "LEVEL5 TOKYO GAME SHOW 2026 Exhibition Information",
-      "summary": "Modificada en LEVEL-5 TGS2026: LEVEL5 TOKYO GAME SHOW 2026 Exhibition Information",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "Hands-On Demo Reservations"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "for Media & Influencers"
-        }
-      ],
-      "rawDetail": "➖ Hands-On Demo Reservations\n➖ for Media & Influencers",
-      "truncated": false
     }
   ]
 }
