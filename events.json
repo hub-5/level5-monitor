@@ -2,6 +2,683 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "50754826236a9dd9",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/about/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "島での楽しみ方 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): 島での楽しみ方 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "b17d4b7edb748c53",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/de/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "FANTASY LIFE i: Die Zeitdiebin",
+      "summary": "Modificada en Fantasy Life i (FLI): FANTASY LIFE i: Die Zeitdiebin",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.16"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Announcement of Version 2.2.3 (iOS) Release"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Update Date: 2026.9.8 [JST])",
+          "newText": "(Update Date: 2026.12.16 [JST])"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Update Date: 2026.9.8 [JST])",
+          "newText": "(Update Date: 2026.12.16 [JST])"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.16\n➕ Announcement of Version 2.2.3 (iOS) Release\n✏️ (Update Date: 2026.~~9~~**12**.~~8~~**16** [JST])\n✏️ (Update Date: 2026.~~9~~**12**.~~8~~**16** [JST])",
+      "truncated": false
+    },
+    {
+      "id": "7c4d2e1c7d312423",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/dlc1/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "ver.2.0 無料大型アップデート | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): ver.2.0 無料大型アップデート | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）\n✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "3316a7e8c666bbb0",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/en/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "FANTASY LIFE i: The Girl Who Steals Time",
+      "summary": "Modificada en Fantasy Life i (FLI): FANTASY LIFE i: The Girl Who Steals Time",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.16"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Announcement of Version 2.2.3 (iOS) Release"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Update Date: 2026.9.8 [JST])",
+          "newText": "(Update Date: 2026.12.16 [JST])"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Update Date: 2026.9.8 [JST])",
+          "newText": "(Update Date: 2026.12.16 [JST])"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.16\n➕ Announcement of Version 2.2.3 (iOS) Release\n✏️ (Update Date: 2026.~~9~~**12**.~~8~~**16** [JST])\n✏️ (Update Date: 2026.~~9~~**12**.~~8~~**16** [JST])",
+      "truncated": false
+    },
+    {
+      "id": "5ec0e72813f28e33",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/enq/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "購入者アンケート | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): 購入者アンケート | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "1d74c36d78238af3",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/es/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "FANTASY LIFE i: La pequeña ladrona del tiempo",
+      "summary": "Modificada en Fantasy Life i (FLI): FANTASY LIFE i: La pequeña ladrona del tiempo",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.16"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Announcement of Version 2.2.3 (iOS) Release"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Update Date: 2026.9.8 [JST])",
+          "newText": "(Update Date: 2026.12.16 [JST])"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Update Date: 2026.9.8 [JST])",
+          "newText": "(Update Date: 2026.12.16 [JST])"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.16\n➕ Announcement of Version 2.2.3 (iOS) Release\n✏️ (Update Date: 2026.~~9~~**12**.~~8~~**16** [JST])\n✏️ (Update Date: 2026.~~9~~**12**.~~8~~**16** [JST])",
+      "truncated": false
+    },
+    {
+      "id": "b8d2431c5a9fe719",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/eula/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "エンドユーザーライセンス契約書 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): エンドユーザーライセンス契約書 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "a9542598df0a016f",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/fr/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "FANTASY LIFE i : La voleuse de temps",
+      "summary": "Modificada en Fantasy Life i (FLI): FANTASY LIFE i : La voleuse de temps",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.16"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Announcement of Version 2.2.3 (iOS) Release"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Update Date: 2026.9.8 [JST])",
+          "newText": "(Update Date: 2026.12.16 [JST])"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Update Date: 2026.9.8 [JST])",
+          "newText": "(Update Date: 2026.12.16 [JST])"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.16\n➕ Announcement of Version 2.2.3 (iOS) Release\n✏️ (Update Date: 2026.~~9~~**12**.~~8~~**16** [JST])\n✏️ (Update Date: 2026.~~9~~**12**.~~8~~**16** [JST])",
+      "truncated": false
+    },
+    {
+      "id": "88ccbf2d86e318e7",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/guide/cross-save/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "クロスセーブを行う方法 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): クロスセーブを行う方法 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "a470ba88bcaa1b2f",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/guide/faq/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "よくあるご質問 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): よくあるご質問 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "09eae4c33c6b0875",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/guide/password/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "あいことば入力方法 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): あいことば入力方法 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "12c6de208fa5d6b3",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/guide/troubleshooting/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "トラブルシューティング | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): トラブルシューティング | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "43a5ad1c0f543276",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/guideline/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "動画・静止画投稿に関するガイドライン | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): 動画・静止画投稿に関するガイドライン | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "e56d58790c098726",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/ios-android/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "スマートフォンに登場！ | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): スマートフォンに登場！ | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "9699fd324cf38710",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/it/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "FANTASY LIFE i: La ragazza che ruba il tempo",
+      "summary": "Modificada en Fantasy Life i (FLI): FANTASY LIFE i: La ragazza che ruba il tempo",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.16"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Announcement of Version 2.2.3 (iOS) Release"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Update Date: 2026.9.8 [JST])",
+          "newText": "(Update Date: 2026.12.16 [JST])"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Update Date: 2026.9.8 [JST])",
+          "newText": "(Update Date: 2026.12.16 [JST])"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.16\n➕ Announcement of Version 2.2.3 (iOS) Release\n✏️ (Update Date: 2026.~~9~~**12**.~~8~~**16** [JST])\n✏️ (Update Date: 2026.~~9~~**12**.~~8~~**16** [JST])",
+      "truncated": false
+    },
+    {
+      "id": "52921c927ac5c1cc",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/kr/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "FANTASY LIFE i : 빙글빙글 용과 시간을 훔치는 소녀",
+      "summary": "Modificada en Fantasy Life i (FLI): FANTASY LIFE i : 빙글빙글 용과 시간을 훔치는 소녀",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.16"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Announcement of Version 2.2.3 (iOS) Release"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Update Date: 2026.9.8 [JST])",
+          "newText": "(Update Date: 2026.12.16 [JST])"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Update Date: 2026.9.8 [JST])",
+          "newText": "(Update Date: 2026.12.16 [JST])"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.16\n➕ Announcement of Version 2.2.3 (iOS) Release\n✏️ (Update Date: 2026.~~9~~**12**.~~8~~**16** [JST])\n✏️ (Update Date: 2026.~~9~~**12**.~~8~~**16** [JST])",
+      "truncated": false
+    },
+    {
+      "id": "180887fd71fd8fc2",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/life-song/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "著名イラストレーター描き下ろし ライフイラスト | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): 著名イラストレーター描き下ろし ライフイラスト | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "210bd0db7997da0b",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/life/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "14のライフ | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): 14のライフ | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "95404d20e8b828a8",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "パッチノート | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): パッチノート | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.16 [JST]"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ver.2.2.3配信のお知らせ"
+        },
+        {
+          "kind": "ADDED",
+          "text": "iOS"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.16 [JST]\n➕ ver.2.2.3配信のお知らせ\n➕ iOS\n✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "ca4318dba86f87d6",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/ver_1_1_0/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.16 [JST]"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ver.2.2.3配信のお知らせ"
+        },
+        {
+          "kind": "ADDED",
+          "text": "iOS"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.16 [JST]\n➕ ver.2.2.3配信のお知らせ\n➕ iOS\n✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "2c7cf72112d917de",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/ver_1_1_1/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.16 [JST]"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ver.2.2.3配信のお知らせ"
+        },
+        {
+          "kind": "ADDED",
+          "text": "iOS"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.16 [JST]\n➕ ver.2.2.3配信のお知らせ\n➕ iOS\n✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "9b94baf42bf8fe01",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/ver_1_1_2/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.16 [JST]"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ver.2.2.3配信のお知らせ"
+        },
+        {
+          "kind": "ADDED",
+          "text": "iOS"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.16 [JST]\n➕ ver.2.2.3配信のお知らせ\n➕ iOS\n✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "4a55ce4d63a1a819",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/ver_1_1_3/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.16 [JST]"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ver.2.2.3配信のお知らせ"
+        },
+        {
+          "kind": "ADDED",
+          "text": "iOS"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.16 [JST]\n➕ ver.2.2.3配信のお知らせ\n➕ iOS\n✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "e3c72da799515ceb",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/ver_1_1_4/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.16 [JST]"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ver.2.2.3配信のお知らせ"
+        },
+        {
+          "kind": "ADDED",
+          "text": "iOS"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.16 [JST]\n➕ ver.2.2.3配信のお知らせ\n➕ iOS\n✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "9bd7ffed5b8510d8",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/ver_1_2_1/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.16 [JST]"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ver.2.2.3配信のお知らせ"
+        },
+        {
+          "kind": "ADDED",
+          "text": "iOS"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.16 [JST]\n➕ ver.2.2.3配信のお知らせ\n➕ iOS\n✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "46944fd4a1e09bc5",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/ver_1_3_0/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.16 [JST]"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ver.2.2.3配信のお知らせ"
+        },
+        {
+          "kind": "ADDED",
+          "text": "iOS"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.16 [JST]\n➕ ver.2.2.3配信のお知らせ\n➕ iOS\n✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "ac2e3a7190cc1103",
+      "timestamp": "2026-12-16T06:33:35Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/ver_1_3_1/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.16 [JST]"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ver.2.2.3配信のお知らせ"
+        },
+        {
+          "kind": "ADDED",
+          "text": "iOS"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.16 [JST]\n➕ ver.2.2.3配信のお知らせ\n➕ iOS\n✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
       "id": "528a7a56841eb15d",
       "timestamp": "2026-12-15T09:43:35Z",
       "url": "https://www.layton.jp/jouki/de/",
@@ -9601,1076 +10278,6 @@
         }
       ],
       "rawDetail": "Professor Layton und die Neue Welt des Dampfes\nWebsite zur Layton-Serie\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nHol dir deine kostenlosen Hintergrundbilder!\nLade die Hintergrundbilder un…",
-      "truncated": true
-    },
-    {
-      "id": "0d368bf723a4d9d7",
-      "timestamp": "2026-11-12T10:33:17Z",
-      "url": "https://www.layton.jp/jouki/en-gb/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "Professor Layton and the New World of Steam",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "Professor Layton and the New World of Steam"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Layton Series Website"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English US"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English UK"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Français"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Italiano"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Español"
-        },
-        {
-          "kind": "OTHER",
-          "text": "繁體中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "简体中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "한국어"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Get your free wallpapers!"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Download the wallpapers below and give your background…"
-        }
-      ],
-      "rawDetail": "Professor Layton and the New World of Steam\nLayton Series Website\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nGet your free wallpapers!\nDownload the wallpapers below and give your background…",
-      "truncated": true
-    },
-    {
-      "id": "b878b7d798d8d76d",
-      "timestamp": "2026-11-12T10:33:17Z",
-      "url": "https://www.layton.jp/jouki/en-us/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "Professor Layton and the New World of Steam",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "Professor Layton and the New World of Steam"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Layton Series Website"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English US"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English UK"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Français"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Italiano"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Español"
-        },
-        {
-          "kind": "OTHER",
-          "text": "繁體中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "简体中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "한국어"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Get your free wallpapers!"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Download the wallpapers below and give your background…"
-        }
-      ],
-      "rawDetail": "Professor Layton and the New World of Steam\nLayton Series Website\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nGet your free wallpapers!\nDownload the wallpapers below and give your background…",
-      "truncated": true
-    },
-    {
-      "id": "8921cd67c60f200d",
-      "timestamp": "2026-11-12T10:33:17Z",
-      "url": "https://www.layton.jp/jouki/es/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "El profesor Layton y el Nuevo Mundo a vapor",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): El profesor Layton y el Nuevo Mundo a vapor",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "El profesor Layton y el Nuevo Mundo a vapor"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Sitio web de la saga del profesor Layton"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English US"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English UK"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Français"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Italiano"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Español"
-        },
-        {
-          "kind": "OTHER",
-          "text": "繁體中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "简体中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "한국어"
-        },
-        {
-          "kind": "OTHER",
-          "text": "¡Consigue fondos de pantalla gratis!"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Descárgalos y dale un ai…"
-        }
-      ],
-      "rawDetail": "El profesor Layton y el Nuevo Mundo a vapor\nSitio web de la saga del profesor Layton\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\n¡Consigue fondos de pantalla gratis!\nDescárgalos y dale un ai…",
-      "truncated": true
-    },
-    {
-      "id": "ec05dc465e2abdc0",
-      "timestamp": "2026-11-12T10:33:17Z",
-      "url": "https://www.layton.jp/jouki/fr/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "Professeur Layton et le Nouveau Monde à vapeur",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): Professeur Layton et le Nouveau Monde à vapeur",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "Professeur Layton et le Nouveau Monde à vapeur"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Site de la série du Professeur Layton"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English US"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English UK"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Français"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Italiano"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Español"
-        },
-        {
-          "kind": "OTHER",
-          "text": "繁體中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "简体中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "한국어"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Voici des fonds d'écran gratuits en cadeau !"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Téléchargez les…"
-        }
-      ],
-      "rawDetail": "Professeur Layton et le Nouveau Monde à vapeur\nSite de la série du Professeur Layton\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nVoici des fonds d'écran gratuits en cadeau !\nTéléchargez les…",
-      "truncated": true
-    },
-    {
-      "id": "4c56bf761196360d",
-      "timestamp": "2026-11-12T10:33:17Z",
-      "url": "https://www.layton.jp/jouki/it/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "Il professor Layton e il Nuovo Mondo a vapore",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): Il professor Layton e il Nuovo Mondo a vapore",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "Il professor Layton e il Nuovo Mondo a vapore"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Sito web della serie Layton"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English US"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English UK"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Français"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Italiano"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Español"
-        },
-        {
-          "kind": "OTHER",
-          "text": "繁體中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "简体中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "한국어"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Ottieni degli sfondi gratuiti!"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Scarica gli sfondi qui sotto e dai al tuo…"
-        }
-      ],
-      "rawDetail": "Il professor Layton e il Nuovo Mondo a vapore\nSito web della serie Layton\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nOttieni degli sfondi gratuiti!\nScarica gli sfondi qui sotto e dai al tuo…",
-      "truncated": true
-    },
-    {
-      "id": "fb9ba5a6b8ff4805",
-      "timestamp": "2026-11-12T10:33:17Z",
-      "url": "https://www.layton.jp/jouki/kr/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "레이튼 교수와 증기의 신세계",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): 레이튼 교수와 증기의 신세계",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "레이튼 교수와 증기의 신세계"
-        },
-        {
-          "kind": "OTHER",
-          "text": "레이튼 시리즈 공식 사이트"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English US"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English UK"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Français"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Italiano"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Español"
-        },
-        {
-          "kind": "OTHER",
-          "text": "繁體中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "简体中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "한국어"
-        },
-        {
-          "kind": "OTHER",
-          "text": "특별한 배경화면 증정!"
-        },
-        {
-          "kind": "OTHER",
-          "text": "아래에서 배경화면 이미지를 다운로드할 수 있습니다."
-        },
-        {
-          "kind": "OTHER",
-          "text": "PC 버전: 1920×1080"
-        },
-        {
-          "kind": "OTHER",
-          "text": "모바일 버전: 1284×2778"
-        },
-        {
-          "kind": "OTHER",
-          "text": "모바일 버전: 1242×2208"
-        },
-        {
-          "kind": "OTHER",
-          "text": "태블릿 버전: 2048×2732"
-        },
-        {
-          "kind": "OTHER",
-          "text": "PC…"
-        }
-      ],
-      "rawDetail": "레이튼 교수와 증기의 신세계\n레이튼 시리즈 공식 사이트\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\n특별한 배경화면 증정!\n아래에서 배경화면 이미지를 다운로드할 수 있습니다.\nPC 버전: 1920×1080\n모바일 버전: 1284×2778\n모바일 버전: 1242×2208\n태블릿 버전: 2048×2732\nPC…",
-      "truncated": true
-    },
-    {
-      "id": "465eb69bf451e9a1",
-      "timestamp": "2026-11-12T01:13:28Z",
-      "url": "https://store.steampowered.com/app/3384600/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "Professor Layton and the New World of Steam",
-      "summary": "Nueva página en Steam (PLNWOS): Professor Layton and the New World of Steam",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "🎮 ¡La ficha de Steam ya es pública!"
-        },
-        {
-          "kind": "OTHER",
-          "text": "📅 Lanzamiento: 9 Dec, 2026"
-        }
-      ],
-      "rawDetail": "🎮 ¡La ficha de Steam ya es pública!\n📅 Lanzamiento: 9 Dec, 2026",
-      "truncated": false
-    },
-    {
-      "id": "30b8c9ebd93942fd",
-      "timestamp": "2026-11-11T08:13:02Z",
-      "url": "https://www.inazuma.jp/victory-road/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.11.11"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ver.7.2.2配信のお知らせ（Nintendo Switch 2／Nintendo Switch）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.11.11"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ver.7.2.2配信のお知らせ（PlayStation®5／PlayStation®4／Steam）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.11.11"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n➕ 2026.11.11\n➕ ver.7.2.2配信のお知らせ（Nintendo Switch 2／Nintendo Switch）\n➕ 2026.11.11\n➕ ver.7.2.2配信のお知らせ（PlayStation®5／PlayStation®4／Steam）\n➕ 2026.11.11\n…y 13 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "015089250cb64681",
-      "timestamp": "2026-11-11T08:13:02Z",
-      "url": "https://www.inazuma.jp/victory-road/best-shot/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "結果発表 | 感動共有! #イナズマベストショットキャンペーン | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 結果発表 | 感動共有! #イナズマベストショットキャンペーン | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）",
-      "truncated": false
-    },
-    {
-      "id": "0c815d74eb19fda1",
-      "timestamp": "2026-11-11T08:13:02Z",
-      "url": "https://www.inazuma.jp/victory-road/character/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）",
-      "truncated": false
-    },
-    {
-      "id": "736f4a5ab3b4db4c",
-      "timestamp": "2026-11-11T08:13:02Z",
-      "url": "https://www.inazuma.jp/victory-road/character/chronicle/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "クロニクル | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): クロニクル | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）",
-      "truncated": false
-    },
-    {
-      "id": "b2e5a5765a399239",
-      "timestamp": "2026-11-11T08:13:02Z",
-      "url": "https://www.inazuma.jp/victory-road/character/hokuyo/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "北陽学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 北陽学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）",
-      "truncated": false
-    },
-    {
-      "id": "cb07b66d939ed411",
-      "timestamp": "2026-11-11T08:13:02Z",
-      "url": "https://www.inazuma.jp/victory-road/character/nagumohara-select/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "南雲原中 セレクトキャラ | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 南雲原中 セレクトキャラ | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）",
-      "truncated": false
-    },
-    {
-      "id": "9f21779692017fca",
-      "timestamp": "2026-11-11T08:13:02Z",
-      "url": "https://www.inazuma.jp/victory-road/character/nagumohara/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "南雲原中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 南雲原中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）",
-      "truncated": false
-    },
-    {
-      "id": "6da1b0624aa07e04",
-      "timestamp": "2026-11-11T08:13:02Z",
-      "url": "https://www.inazuma.jp/victory-road/character/nishinomiya/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "西ノ宮中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 西ノ宮中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）",
-      "truncated": false
-    },
-    {
-      "id": "ef1414e3cd201d64",
-      "timestamp": "2026-11-11T08:13:02Z",
-      "url": "https://www.inazuma.jp/victory-road/character/raimon/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "雷門中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 雷門中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）",
-      "truncated": false
-    },
-    {
-      "id": "e257abc60c96c097",
-      "timestamp": "2026-11-11T08:13:02Z",
-      "url": "https://www.inazuma.jp/victory-road/character/teikoku/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "帝国学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 帝国学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）",
-      "truncated": false
-    },
-    {
-      "id": "9be8c3010f43576d",
-      "timestamp": "2026-11-11T08:13:02Z",
-      "url": "https://www.inazuma.jp/victory-road/character/tofuikokukan/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "東風異国館 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 東風異国館 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）",
-      "truncated": false
-    },
-    {
-      "id": "3878d0a4c0c5abba",
-      "timestamp": "2026-11-11T08:13:02Z",
-      "url": "https://www.inazuma.jp/victory-road/chronicle/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "クロニクルモード | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): クロニクルモード | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）",
-      "truncated": false
-    },
-    {
-      "id": "00f598a842868be7",
-      "timestamp": "2026-11-11T08:13:02Z",
-      "url": "https://www.inazuma.jp/victory-road/competition/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "対戦 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 対戦 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）",
-      "truncated": false
-    },
-    {
-      "id": "e107da17780ed577",
-      "timestamp": "2026-11-11T08:13:02Z",
-      "url": "https://www.inazuma.jp/victory-road/eula/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "エンドユーザーライセンス契約書 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): エンドユーザーライセンス契約書 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）",
-      "truncated": false
-    },
-    {
-      "id": "75a3911617a1fa2d",
-      "timestamp": "2026-11-11T08:13:02Z",
-      "url": "https://www.inazuma.jp/victory-road/guide/cross-save/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "クロスセーブを行う方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): クロスセーブを行う方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）",
-      "truncated": false
-    },
-    {
-      "id": "d62cd1f9d792c40f",
-      "timestamp": "2026-11-11T08:13:02Z",
-      "url": "https://www.inazuma.jp/victory-road/guide/faq/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "よくあるご質問 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): よくあるご質問 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）",
-      "truncated": false
-    },
-    {
-      "id": "1645d336c5a8de9a",
-      "timestamp": "2026-11-11T08:13:02Z",
-      "url": "https://www.inazuma.jp/victory-road/guide/password/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "あいことば入力方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): あいことば入力方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）",
-      "truncated": false
-    },
-    {
-      "id": "67c7fdb9d66b7b4b",
-      "timestamp": "2026-11-11T08:13:02Z",
-      "url": "https://www.inazuma.jp/victory-road/guideline/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "動画・静止画投稿に関するガイドライン | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 動画・静止画投稿に関するガイドライン | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.10.19更新）",
-          "newText": "（2026.11.11更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）\n✏️ （2026.1~~0~~**1**.1~~9~~**1**更新）",
-      "truncated": false
-    },
-    {
-      "id": "88f5cfffbcc41410",
-      "timestamp": "2026-11-05T09:43:39Z",
-      "url": "https://www.inazuma.jp/victory-road/de/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Helden der Siegesstraße",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Helden der Siegesstraße",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "Announcement of Version 7.2.1 Release（Xbox Series X|S）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Announcement of Version 7.2.1 Release（Xbox Series X｜S）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.17"
-        },
-        {
-          "kind": "ADDED",
-          "text": "The \"Online Tournament\" pages updated !"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "2026.7.28"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "Announcement of Version 7.1.2 Release（Nintendo Switch 2 / Nintendo Switch）"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "2026.7.28"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "Announcement of Version 7.1.2 Release（PlayStation®5 / PlayStation®4 / Steam）"
-        }
-      ],
-      "rawDetail": "➖ Announcement of Version 7.2.1 Release（Xbox Series X|S）\n➕ Announcement of Version 7.2.1 Release（Xbox Series X｜S）\n➕ 2026.10.17\n➕ The \"Online Tournament\" pages updated !\n➖ 2026.7.28\n➖ Announcement of Version 7.1.2 Release（Nintendo Switch 2 / Nintendo Switch）\n➖ 2026.7.28\n➖ Announcement of Version 7.1.2 Release（PlayStation®5 / PlayStation®4 / Steam）\n…y 54 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "42d138f3148cd8ad",
-      "timestamp": "2026-11-05T09:43:39Z",
-      "url": "https://www.inazuma.jp/victory-road/en/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Victory Road",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "Product",
-          "newText": "Products"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "Announcement of Version 7.2.1 Release（Xbox Series X|S）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Announcement of Version 7.2.1 Release（Xbox Series X｜S）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.10.17"
-        },
-        {
-          "kind": "ADDED",
-          "text": "The \"Online Tournament\" pages updated !"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "2026.7.28"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "Announcement of Version 7.1.2 Release（Nintendo Switch 2 / Nintendo Switch）"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "2026.7.28"
-        }
-      ],
-      "rawDetail": "✏️ Product**s**\n➖ Announcement of Version 7.2.1 Release（Xbox Series X|S）\n➕ Announcement of Version 7.2.1 Release（Xbox Series X｜S）\n➕ 2026.10.17\n➕ The \"Online Tournament\" pages updated !\n➖ 2026.7.28\n➖ Announcement of Version 7.1.2 Release（Nintendo Switch 2 / Nintendo Switch）\n➖ 2026.7.28\n…y 55 líneas más de diferencia.",
       "truncated": true
     }
   ]
