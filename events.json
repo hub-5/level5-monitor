@@ -2,6 +2,55 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "ad2b97a7b4720b32",
+      "timestamp": "2026-12-16T06:43:25Z",
+      "url": "https://www.fantasylife.jp/fli/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.16"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ver.2.2.3（iOS）配信のお知らせ"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.16\n➕ ver.2.2.3（iOS）配信のお知らせ\n✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）\n✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
+      "id": "c31273c4a447d86b",
+      "timestamp": "2026-12-16T06:43:25Z",
+      "url": "https://www.fantasylife.jp/fli/movie/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "ムービー | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): ムービー | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.9.8更新）",
+          "newText": "アップデート情報（2026.12.16更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報（2026.~~9~~**12**.~~8~~**16**更新）",
+      "truncated": false
+    },
+    {
       "id": "50754826236a9dd9",
       "timestamp": "2026-12-16T06:33:35Z",
       "url": "https://www.fantasylife.jp/fli/about/",
@@ -10164,120 +10213,6 @@
         }
       ],
       "rawDetail": "➖ English\n➖ トップページに戻る\n➕ English US\n➕ English UK\n➕ Français\n➕ Italiano\n➕ Deutsch\n➕ Español\n…y 10 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "6c0959b28fa2e581",
-      "timestamp": "2026-11-12T10:33:17Z",
-      "url": "https://www.layton.jp/jouki/topics/261001/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "English"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "トップページに戻る"
-        },
-        {
-          "kind": "ADDED",
-          "text": "English US"
-        },
-        {
-          "kind": "ADDED",
-          "text": "English UK"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Français"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Italiano"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Español"
-        }
-      ],
-      "rawDetail": "➖ English\n➖ トップページに戻る\n➕ English US\n➕ English UK\n➕ Français\n➕ Italiano\n➕ Deutsch\n➕ Español\n…y 10 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "7a766c6ec7a52e25",
-      "timestamp": "2026-11-12T10:33:17Z",
-      "url": "https://www.layton.jp/jouki/de/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "Professor Layton und die Neue Welt des Dampfes",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): Professor Layton und die Neue Welt des Dampfes",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "Professor Layton und die Neue Welt des Dampfes"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Website zur Layton-Serie"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English US"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English UK"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Français"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Italiano"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Español"
-        },
-        {
-          "kind": "OTHER",
-          "text": "繁體中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "简体中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "한국어"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Hol dir deine kostenlosen Hintergrundbilder!"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Lade die Hintergrundbilder un…"
-        }
-      ],
-      "rawDetail": "Professor Layton und die Neue Welt des Dampfes\nWebsite zur Layton-Serie\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nHol dir deine kostenlosen Hintergrundbilder!\nLade die Hintergrundbilder un…",
       "truncated": true
     }
   ]
