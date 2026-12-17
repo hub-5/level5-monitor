@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "b4add7cd080a1468",
+      "timestamp": "2026-12-17T08:03:45Z",
+      "url": "https://www.layton.jp/jouki/premiere/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "レイトン教授と蒸気の新世界 完成披露会",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界 完成披露会",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "©LEVEL5 Inc.",
+          "newText": "©2026 LEVEL5 Inc."
+        }
+      ],
+      "rawDetail": "✏️ ©**2026 **LEVEL5 Inc.",
+      "truncated": false
+    },
+    {
       "id": "ad2b97a7b4720b32",
       "timestamp": "2026-12-16T06:43:25Z",
       "url": "https://www.fantasylife.jp/fli/",
@@ -10129,51 +10147,6 @@
       "id": "4c61216fb4986910",
       "timestamp": "2026-11-12T10:33:17Z",
       "url": "https://www.layton.jp/jouki/topics/240929/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "English"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "トップページに戻る"
-        },
-        {
-          "kind": "ADDED",
-          "text": "English US"
-        },
-        {
-          "kind": "ADDED",
-          "text": "English UK"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Français"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Italiano"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Español"
-        }
-      ],
-      "rawDetail": "➖ English\n➖ トップページに戻る\n➕ English US\n➕ English UK\n➕ Français\n➕ Italiano\n➕ Deutsch\n➕ Español\n…y 10 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "dd7601d3e8698831",
-      "timestamp": "2026-11-12T10:33:17Z",
-      "url": "https://www.layton.jp/jouki/topics/250925/",
       "franchise": "professor-layton",
       "type": "PAGE_CHANGED",
       "title": "トピックス | レイトン教授と蒸気の新世界",
