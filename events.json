@@ -2,6 +2,223 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "bf7a03a640db13fb",
+      "timestamp": "2026-12-17T13:53:34Z",
+      "url": "https://www.layton.jp/jouki/de/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton und die Neue Welt des Dampfes",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton und die Neue Welt des Dampfes",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.17.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Announcement of Version 1.0.2 Release (PlayStation®5 / Steam)"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Datum des Updates: 7.12.2026 [JST])",
+          "newText": "(Datum des Updates: 17.12.2026 [JST])"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Datum des Updates: 7.12.2026 [JST])",
+          "newText": "(Datum des Updates: 17.12.2026 [JST])"
+        }
+      ],
+      "rawDetail": "➕ 12.17.2026\n➕ Announcement of Version 1.0.2 Release (PlayStation®5 / Steam)\n✏️ (Datum des Updates: **1**7.12.2026 [JST])\n✏️ (Datum des Updates: **1**7.12.2026 [JST])",
+      "truncated": false
+    },
+    {
+      "id": "fe2713c70a06fcbe",
+      "timestamp": "2026-12-17T13:53:34Z",
+      "url": "https://www.layton.jp/jouki/en-gb/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton and the New World of Steam",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.17.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Announcement of Version 1.0.2 Release (PlayStation®5 / Steam)"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Update Date: 7.12.2026 [JST])",
+          "newText": "(Update Date: 17.12.2026 [JST])"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Update Date: 7.12.2026 [JST])",
+          "newText": "(Update Date: 17.12.2026 [JST])"
+        }
+      ],
+      "rawDetail": "➕ 12.17.2026\n➕ Announcement of Version 1.0.2 Release (PlayStation®5 / Steam)\n✏️ (Update Date: **1**7.12.2026 [JST])\n✏️ (Update Date: **1**7.12.2026 [JST])",
+      "truncated": false
+    },
+    {
+      "id": "b8734618216678f0",
+      "timestamp": "2026-12-17T13:53:34Z",
+      "url": "https://www.layton.jp/jouki/en-us/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton and the New World of Steam",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.17.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Announcement of Version 1.0.2 Release (PlayStation®5 / Steam)"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Update Date: 12.7.2026 [JST])",
+          "newText": "(Update Date: 12.17.2026 [JST])"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Update Date: 12.7.2026 [JST])",
+          "newText": "(Update Date: 12.17.2026 [JST])"
+        }
+      ],
+      "rawDetail": "➕ 12.17.2026\n➕ Announcement of Version 1.0.2 Release (PlayStation®5 / Steam)\n✏️ (Update Date: 12.**1**7.2026 [JST])\n✏️ (Update Date: 12.**1**7.2026 [JST])",
+      "truncated": false
+    },
+    {
+      "id": "57c3e350328d6e68",
+      "timestamp": "2026-12-17T13:53:34Z",
+      "url": "https://www.layton.jp/jouki/es/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "El profesor Layton y el Nuevo Mundo a vapor",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): El profesor Layton y el Nuevo Mundo a vapor",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.17.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Announcement of Version 1.0.2 Release (PlayStation®5 / Steam)"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Última actualización: 7.12.2026 [JST])",
+          "newText": "(Última actualización: 17.12.2026 [JST])"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Última actualización: 7.12.2026 [JST])",
+          "newText": "(Última actualización: 17.12.2026 [JST])"
+        }
+      ],
+      "rawDetail": "➕ 12.17.2026\n➕ Announcement of Version 1.0.2 Release (PlayStation®5 / Steam)\n✏️ (Última actualización: **1**7.12.2026 [JST])\n✏️ (Última actualización: **1**7.12.2026 [JST])",
+      "truncated": false
+    },
+    {
+      "id": "31dd1889021c24a6",
+      "timestamp": "2026-12-17T13:53:34Z",
+      "url": "https://www.layton.jp/jouki/fr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professeur Layton et le Nouveau Monde à vapeur",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professeur Layton et le Nouveau Monde à vapeur",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.17.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Announcement of Version 1.0.2 Release (PlayStation®5 / Steam)"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Dernière actualisation : 7/12/2026 [JST])",
+          "newText": "(Dernière actualisation : 17/12/2026 [JST])"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Dernière actualisation : 7/12/2026 [JST])",
+          "newText": "(Dernière actualisation : 17/12/2026 [JST])"
+        }
+      ],
+      "rawDetail": "➕ 12.17.2026\n➕ Announcement of Version 1.0.2 Release (PlayStation®5 / Steam)\n✏️ (Dernière actualisation : **1**7/12/2026 [JST])\n✏️ (Dernière actualisation : **1**7/12/2026 [JST])",
+      "truncated": false
+    },
+    {
+      "id": "ee62d060063b2878",
+      "timestamp": "2026-12-17T13:53:34Z",
+      "url": "https://www.layton.jp/jouki/it/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Il professor Layton e il Nuovo Mondo a vapore",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Il professor Layton e il Nuovo Mondo a vapore",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.17.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Announcement of Version 1.0.2 Release (PlayStation®5 / Steam)"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Data di aggiornamento: 7.12.2026 [JST])",
+          "newText": "(Data di aggiornamento: 17.12.2026 [JST])"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(Data di aggiornamento: 7.12.2026 [JST])",
+          "newText": "(Data di aggiornamento: 17.12.2026 [JST])"
+        }
+      ],
+      "rawDetail": "➕ 12.17.2026\n➕ Announcement of Version 1.0.2 Release (PlayStation®5 / Steam)\n✏️ (Data di aggiornamento: **1**7.12.2026 [JST])\n✏️ (Data di aggiornamento: **1**7.12.2026 [JST])",
+      "truncated": false
+    },
+    {
+      "id": "8f1391a195016c43",
+      "timestamp": "2026-12-17T13:53:34Z",
+      "url": "https://www.layton.jp/jouki/kr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "레이튼 교수와 증기의 신세계",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 레이튼 교수와 증기의 신세계",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "12.17.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Announcement of Version 1.0.2 Release (PlayStation®5 / Steam)"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(2026.12.7)",
+          "newText": "(2026.12.17)"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "(2026.12.7)",
+          "newText": "(2026.12.17)"
+        }
+      ],
+      "rawDetail": "➕ 12.17.2026\n➕ Announcement of Version 1.0.2 Release (PlayStation®5 / Steam)\n✏️ (2026.12.**1**7)\n✏️ (2026.12.**1**7)",
+      "truncated": false
+    },
+    {
       "id": "7ebf669f8ac9f14c",
       "timestamp": "2026-12-17T10:13:29Z",
       "url": "https://www.layton.jp/jouki/",
@@ -9665,147 +9882,6 @@
         }
       ],
       "rawDetail": "➕ Spielübersicht\n➕ Spielübersicht\n➖ Nintendo Switch 2 / Nintendo Switch\n➕ Nintendo Switch 2\n➕ Nintendo Switch",
-      "truncated": false
-    },
-    {
-      "id": "1239f5ee9dc4330e",
-      "timestamp": "2026-11-19T13:43:34Z",
-      "url": "https://www.layton.jp/jouki/de/topics/250925/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "NEWS",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): NEWS",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "Spielübersicht"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Spielübersicht"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "Nintendo Switch 2 / Nintendo Switch"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Nintendo Switch 2"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Nintendo Switch"
-        }
-      ],
-      "rawDetail": "➕ Spielübersicht\n➕ Spielübersicht\n➖ Nintendo Switch 2 / Nintendo Switch\n➕ Nintendo Switch 2\n➕ Nintendo Switch",
-      "truncated": false
-    },
-    {
-      "id": "d4ae8675ead15b06",
-      "timestamp": "2026-11-17T14:03:35Z",
-      "url": "https://www.layton.jp/jouki/de/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "Professor Layton und die Neue Welt des Dampfes",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton und die Neue Welt des Dampfes",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "Voraussichtlich 10. Dezember 2026",
-          "newText": "Voraussichtlich 10. Dezember 2026 (JST)"
-        }
-      ],
-      "rawDetail": "✏️ Voraussichtlich 10. Dezember 2026** (JST)**",
-      "truncated": false
-    },
-    {
-      "id": "9cdb8e312ea5aeab",
-      "timestamp": "2026-11-17T14:03:35Z",
-      "url": "https://www.layton.jp/jouki/en-gb/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "Professor Layton and the New World of Steam",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "Scheduled for release on 10 December 2026",
-          "newText": "Scheduled for release on 10 December 2026 (JST)"
-        }
-      ],
-      "rawDetail": "✏️ Scheduled for release on 10 December 2026** (JST)**",
-      "truncated": false
-    },
-    {
-      "id": "3a424f3b4bfebf75",
-      "timestamp": "2026-11-17T14:03:35Z",
-      "url": "https://www.layton.jp/jouki/en-us/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "Professor Layton and the New World of Steam",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "Scheduled for release on December 10, 2026",
-          "newText": "Scheduled for release on December 10, 2026 (JST)"
-        }
-      ],
-      "rawDetail": "✏️ Scheduled for release on December 10, 2026** (JST)**",
-      "truncated": false
-    },
-    {
-      "id": "6701ada2bce49709",
-      "timestamp": "2026-11-17T14:03:35Z",
-      "url": "https://www.layton.jp/jouki/es/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "El profesor Layton y el Nuevo Mundo a vapor",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): El profesor Layton y el Nuevo Mundo a vapor",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "Lanzamiento previsto el 10 de diciembre de 2026",
-          "newText": "Lanzamiento previsto el 10 de diciembre de 2026 (JST)"
-        }
-      ],
-      "rawDetail": "✏️ Lanzamiento previsto el 10 de diciembre de 2026** (JST)**",
-      "truncated": false
-    },
-    {
-      "id": "0c5d24e00cea8c7d",
-      "timestamp": "2026-11-17T14:03:35Z",
-      "url": "https://www.layton.jp/jouki/fr/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "Professeur Layton et le Nouveau Monde à vapeur",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professeur Layton et le Nouveau Monde à vapeur",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "Sortie prévue le 10 décembre 2026",
-          "newText": "Sortie prévue le 10 décembre 2026 (JST)"
-        }
-      ],
-      "rawDetail": "✏️ Sortie prévue le 10 décembre 2026** (JST)**",
-      "truncated": false
-    },
-    {
-      "id": "4a569ea116e12d6b",
-      "timestamp": "2026-11-17T14:03:35Z",
-      "url": "https://www.layton.jp/jouki/it/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "Il professor Layton e il Nuovo Mondo a vapore",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Il professor Layton e il Nuovo Mondo a vapore",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "Uscita prevista per il 10 dicembre 2026",
-          "newText": "Uscita prevista per il 10 dicembre 2026 (JST)"
-        }
-      ],
-      "rawDetail": "✏️ Uscita prevista per il 10 dicembre 2026** (JST)**",
       "truncated": false
     }
   ]
