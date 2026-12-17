@@ -2,6 +2,776 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "7ebf669f8ac9f14c",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "2026.12.15",
+          "newText": "2026.12.15（2026.12.17 追記）"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.17"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ver.1.0.2配信のお知らせ(PlayStation®5／Steam)"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.17"
+        },
+        {
+          "kind": "ADDED",
+          "text": "「動画・静止画・攻略情報等の投稿および掲載に関するガイドライン」 の内容を更新しました。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報 （2026.12.7更新）",
+          "newText": "アップデート情報 （2026.12.17更新）"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報 （2026.12.7更新）",
+          "newText": "アップデート情報 （2026.12.17更新）"
+        }
+      ],
+      "rawDetail": "✏️ 2026.12.15**（2026.12.17 追記）**\n➕ 2026.12.17\n➕ ver.1.0.2配信のお知らせ(PlayStation®5／Steam)\n➕ 2026.12.17\n➕ 「動画・静止画・攻略情報等の投稿および掲載に関するガイドライン」 の内容を更新しました。\n✏️ アップデート情報 （2026.12.**1**7更新）\n✏️ アップデート情報 （2026.12.**1**7更新）",
+      "truncated": false
+    },
+    {
+      "id": "791f57b4b1b9a6cc",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/de/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton und die Neue Welt des Dampfes",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton und die Neue Welt des Dampfes",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "12.15.2026"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images"
+        },
+        {
+          "kind": "ADDED",
+          "text": "12.15.2026 (Updated 12.17.2026)"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding the Expansion of"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Allowed Gameplay Segments for Videos and Images"
+        },
+        {
+          "kind": "ADDED",
+          "text": "17.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Aktualisierte Richtlinien zur Veröffentlichung von Videos, Bildern, Spieltipps, Komplettlösungen und weiteren Inhalten ."
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "Neueste Infos zu Charakteren , Sprecherbesetzung und Titelsong !",
+          "newText": "Neueste Infos zu Charakteren , Sprecherbesetzung und Titelsong Charakteren , Sprecherbesetzung und Titelsong !"
+        }
+      ],
+      "rawDetail": "➖ 12.15.2026\n➖ Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images\n➕ 12.15.2026 (Updated 12.17.2026)\n➕ Notice Regarding the Expansion of\n➕ Allowed Gameplay Segments for Videos and Images\n➕ 17.12.2026\n➕ Aktualisierte Richtlinien zur Veröffentlichung von Videos, Bildern, Spieltipps, Komplettlösungen und weiteren Inhalten .\n✏️ Neueste Infos zu Charakteren , Sprecherbesetzung und Titelsong **Charakteren , Sprecherbesetzung und Titelsong **!",
+      "truncated": false
+    },
+    {
+      "id": "948bbc773bdf231c",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/en-gb/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton and the New World of Steam",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "12.15.2026"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images"
+        },
+        {
+          "kind": "ADDED",
+          "text": "12.15.2026 (Updated 12.17.2026)"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding the Expansion of"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Allowed Gameplay Segments for Videos and Images"
+        },
+        {
+          "kind": "ADDED",
+          "text": "17.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Guidelines for Posting Videos, Images, Gameplay Tips, Walkthroughs, and Other Content Updated."
+        }
+      ],
+      "rawDetail": "➖ 12.15.2026\n➖ Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images\n➕ 12.15.2026 (Updated 12.17.2026)\n➕ Notice Regarding the Expansion of\n➕ Allowed Gameplay Segments for Videos and Images\n➕ 17.12.2026\n➕ Guidelines for Posting Videos, Images, Gameplay Tips, Walkthroughs, and Other Content Updated.",
+      "truncated": false
+    },
+    {
+      "id": "61bec21c5258e33d",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/en-us/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professor Layton and the New World of Steam",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "12.15.2026"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images"
+        },
+        {
+          "kind": "ADDED",
+          "text": "12.15.2026 (Updated 12.17.2026)"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding the Expansion of"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Allowed Gameplay Segments for Videos and Images"
+        },
+        {
+          "kind": "ADDED",
+          "text": "12.17.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Guidelines for Posting Videos, Images, Gameplay Tips, Walkthroughs, and Other Content Updated."
+        }
+      ],
+      "rawDetail": "➖ 12.15.2026\n➖ Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images\n➕ 12.15.2026 (Updated 12.17.2026)\n➕ Notice Regarding the Expansion of\n➕ Allowed Gameplay Segments for Videos and Images\n➕ 12.17.2026\n➕ Guidelines for Posting Videos, Images, Gameplay Tips, Walkthroughs, and Other Content Updated.",
+      "truncated": false
+    },
+    {
+      "id": "dc2a9a639dc9ea58",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/enq/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "購入者アンケート | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 購入者アンケート | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報 （2026.12.7更新）",
+          "newText": "アップデート情報 （2026.12.17更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報 （2026.12.**1**7更新）",
+      "truncated": false
+    },
+    {
+      "id": "647d078453624663",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/es/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "El profesor Layton y el Nuevo Mundo a vapor",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): El profesor Layton y el Nuevo Mundo a vapor",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "12.15.2026"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images"
+        },
+        {
+          "kind": "ADDED",
+          "text": "12.15.2026 (Updated 12.17.2026)"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding the Expansion of"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Allowed Gameplay Segments for Videos and Images"
+        },
+        {
+          "kind": "ADDED",
+          "text": "17.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Se ha actualizado la guía de publicación de imágenes, vídeos, consejos de juego, guías y otros contenidos ."
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "¡Ya está disponible el tráiler (versión LEVEL5 VISION 2026) y la entrevista con el reparto japonés !",
+          "newText": "¡Ya está disponible el tráiler (versión LEVEL5 VISION 2026) y la entrevista con el reparto japonés ponible el tráiler (versión LEVEL5 VISION 2026) y la entrevista con el reparto japonés !"
+        }
+      ],
+      "rawDetail": "➖ 12.15.2026\n➖ Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images\n➕ 12.15.2026 (Updated 12.17.2026)\n➕ Notice Regarding the Expansion of\n➕ Allowed Gameplay Segments for Videos and Images\n➕ 17.12.2026\n➕ Se ha actualizado la guía de publicación de imágenes, vídeos, consejos de juego, guías y otros contenidos .\n✏️ ¡Ya está disponible el tráiler (versión LEVEL5 VISION 2026) y la entrevista con el reparto japonés **ponible el tráiler (versión LEVEL5 VISION 2026) y la entrevista con el reparto japonés **!\n…y 2 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
+      "id": "bdde5e2ab68785c8",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/eula/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "エンドユーザーライセンス契約書 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): エンドユーザーライセンス契約書 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報 （2026.12.7更新）",
+          "newText": "アップデート情報 （2026.12.17更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報 （2026.12.**1**7更新）",
+      "truncated": false
+    },
+    {
+      "id": "2a375304cb633af3",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/fr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professeur Layton et le Nouveau Monde à vapeur",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professeur Layton et le Nouveau Monde à vapeur",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "12.15.2026"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images"
+        },
+        {
+          "kind": "ADDED",
+          "text": "12.15.2026 (Updated 12.17.2026)"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding the Expansion of"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Allowed Gameplay Segments for Videos and Images"
+        },
+        {
+          "kind": "ADDED",
+          "text": "17/12/2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Consignes relatives à la diffusion de vidéos, d'images, d'astuces de jeu, de guides ou autres types de contenus mises à jour."
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "Plus d'informations sur les personnages , leurs voix et le thème musical !",
+          "newText": "Plus d'informations sur les personnages , leurs voix et le thème musical les personnages , leurs voix et le thème musical !"
+        }
+      ],
+      "rawDetail": "➖ 12.15.2026\n➖ Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images\n➕ 12.15.2026 (Updated 12.17.2026)\n➕ Notice Regarding the Expansion of\n➕ Allowed Gameplay Segments for Videos and Images\n➕ 17/12/2026\n➕ Consignes relatives à la diffusion de vidéos, d'images, d'astuces de jeu, de guides ou autres types de contenus mises à jour.\n✏️ Plus d'informations sur les personnages , leurs voix et le thème musical **les personnages , leurs voix et le thème musical **!",
+      "truncated": false
+    },
+    {
+      "id": "3fa6e189322918d9",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/game/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "ゲーム概要 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ゲーム概要 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報 （2026.12.7更新）",
+          "newText": "アップデート情報 （2026.12.17更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報 （2026.12.**1**7更新）",
+      "truncated": false
+    },
+    {
+      "id": "8ab7210d61823b4e",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/guide/cross-save/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "クロスセーブを行う方法 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): クロスセーブを行う方法 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報 （2026.12.7更新）",
+          "newText": "アップデート情報 （2026.12.17更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報 （2026.12.**1**7更新）",
+      "truncated": false
+    },
+    {
+      "id": "ceda22763f359988",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/guide/faq/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "よくあるご質問 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): よくあるご質問 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報 （2026.12.7更新）",
+          "newText": "アップデート情報 （2026.12.17更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報 （2026.12.**1**7更新）",
+      "truncated": false
+    },
+    {
+      "id": "a86c6607595eb9f8",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/guideline/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "一人でも多くのお客様に最大限お楽しみいただけるよう、本作の動画・静止画等の配信可能区間は「ストーリー第1章クリアまで」の範囲とさせていただきます。",
+          "newText": "一人でも多くのお客様に最大限お楽しみいただけるよう、本作の動画・静止画等の配信可能区間は「ストーリー第2章クリアまで」の範囲とさせていただきます。"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "ストーリー第1章「進歩に取り憑かれた町」クリアまで"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "「レストラン『ミナモー』へ向かおう」で、運河レストラン『ミナモー』に移動し、"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "ナゾ10「不審者は誰だ？」クリア後に「ルークが置かれた状況」の推理を進展させると、"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "第2章以降のストーリーの予告映像「これからの『蒸気の新世界』」が流れます。"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "こちらの映像が終了し、セーブ画面が表示されると第1章クリアとなります。"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "クリア後のストーリー第2章からは【配信可能区間】外となりますので、"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "以降の動画・静止画等は投稿いただけません。"
+        }
+      ],
+      "rawDetail": "✏️ 一人でも多くのお客様に最大限お楽しみいただけるよう、本作の動画・静止画等の配信可能区間は「ストーリー第~~1~~**2**章クリアまで」の範囲とさせていただきます。\n➖ ストーリー第1章「進歩に取り憑かれた町」クリアまで\n➖ 「レストラン『ミナモー』へ向かおう」で、運河レストラン『ミナモー』に移動し、\n➖ ナゾ10「不審者は誰だ？」クリア後に「ルークが置かれた状況」の推理を進展させると、\n➖ 第2章以降のストーリーの予告映像「これからの『蒸気の新世界』」が流れます。\n➖ こちらの映像が終了し、セーブ画面が表示されると第1章クリアとなります。\n➖ クリア後のストーリー第2章からは【配信可能区間】外となりますので、\n➖ 以降の動画・静止画等は投稿いただけません。\n…y 9 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
+      "id": "db13869e90ad96c6",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/history/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "「レイトン教授」シリーズ作品紹介 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 「レイトン教授」シリーズ作品紹介 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報 （2026.12.7更新）",
+          "newText": "アップデート情報 （2026.12.17更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報 （2026.12.**1**7更新）",
+      "truncated": false
+    },
+    {
+      "id": "cb60ceaeded3b224",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/it/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Il professor Layton e il Nuovo Mondo a vapore",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Il professor Layton e il Nuovo Mondo a vapore",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "12.15.2026"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images"
+        },
+        {
+          "kind": "ADDED",
+          "text": "12.15.2026 (Updated 12.17.2026)"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding the Expansion of"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Allowed Gameplay Segments for Videos and Images"
+        },
+        {
+          "kind": "ADDED",
+          "text": "17.12.2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Aggiornamento delle Regole per la condivisione di video, immagini, consigli di gioco, guide e altri contenuti."
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "Le ultime notizie sui personaggi , sul cast e sul tema musicale principale !",
+          "newText": "Le ultime notizie sui personaggi , sul cast e sul tema musicale principale sui personaggi , sul cast e sul tema musicale principale !"
+        }
+      ],
+      "rawDetail": "➖ 12.15.2026\n➖ Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images\n➕ 12.15.2026 (Updated 12.17.2026)\n➕ Notice Regarding the Expansion of\n➕ Allowed Gameplay Segments for Videos and Images\n➕ 17.12.2026\n➕ Aggiornamento delle Regole per la condivisione di video, immagini, consigli di gioco, guide e altri contenuti.\n✏️ Le ultime notizie sui personaggi , sul cast e sul tema musicale principale **sui personaggi , sul cast e sul tema musicale principale **!",
+      "truncated": false
+    },
+    {
+      "id": "925a32439434c9cd",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/kr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "레이튼 교수와 증기의 신세계",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 레이튼 교수와 증기의 신세계",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "12.15.2026"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images"
+        },
+        {
+          "kind": "ADDED",
+          "text": "12.15.2026 (Updated 12.17.2026)"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Notice Regarding the Expansion of"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Allowed Gameplay Segments for Videos and Images"
+        },
+        {
+          "kind": "ADDED",
+          "text": "2026.12.17"
+        },
+        {
+          "kind": "ADDED",
+          "text": "「동영상, 이미지, 공략 정보 등의 게시·게재 가이드라인」 내용이 변경되었습니다."
+        },
+        {
+          "kind": "REMOVED",
+          "text": "레이튼과 루크의 만남을 그린 최신 영상 공개!"
+        }
+      ],
+      "rawDetail": "➖ 12.15.2026\n➖ Notice Regarding the Expansion of Allowed Gameplay Segments for Videos and Images\n➕ 12.15.2026 (Updated 12.17.2026)\n➕ Notice Regarding the Expansion of\n➕ Allowed Gameplay Segments for Videos and Images\n➕ 2026.12.17\n➕ 「동영상, 이미지, 공략 정보 등의 게시·게재 가이드라인」 내용이 변경되었습니다.\n➖ 레이튼과 루크의 만남을 그린 최신 영상 공개!\n…y 1 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
+      "id": "54638918d3fa00ff",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/movie/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "ムービー | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ムービー | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報 （2026.12.7更新）",
+          "newText": "アップデート情報 （2026.12.17更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報 （2026.12.**1**7更新）",
+      "truncated": false
+    },
+    {
+      "id": "bcc30cc45f1bc17a",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/patchnote/261207/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "日刊ナゾ通信に関する機能の更新について | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 日刊ナゾ通信に関する機能の更新について | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.17 [JST]"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ver.1.0.2配信のお知らせ"
+        },
+        {
+          "kind": "ADDED",
+          "text": "PlayStation®5"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Steam"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報 （2026.12.7更新）",
+          "newText": "アップデート情報 （2026.12.17更新）"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.17 [JST]\n➕ ver.1.0.2配信のお知らせ\n➕ PlayStation®5\n➕ Steam\n✏️ アップデート情報 （2026.12.**1**7更新）",
+      "truncated": false
+    },
+    {
+      "id": "19cbfffe6d688aa9",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/product/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "商品情報 | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 商品情報 | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報 （2026.12.7更新）",
+          "newText": "アップデート情報 （2026.12.17更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報 （2026.12.**1**7更新）",
+      "truncated": false
+    },
+    {
+      "id": "f65548edbe8b93b3",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/streamer-kit/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "ストリーマーキット | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ストリーマーキット | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報 （2026.12.7更新）",
+          "newText": "アップデート情報 （2026.12.17更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報 （2026.12.**1**7更新）",
+      "truncated": false
+    },
+    {
+      "id": "5656c1f45dcc7f7a",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/topics/240929/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報 （2026.12.7更新）",
+          "newText": "アップデート情報 （2026.12.17更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報 （2026.12.**1**7更新）",
+      "truncated": false
+    },
+    {
+      "id": "c2bfdecd0e15a5ef",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/topics/250925/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報 （2026.12.7更新）",
+          "newText": "アップデート情報 （2026.12.17更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報 （2026.12.**1**7更新）",
+      "truncated": false
+    },
+    {
+      "id": "fe17b721de01d2e8",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/topics/261001/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報 （2026.12.7更新）",
+          "newText": "アップデート情報 （2026.12.17更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報 （2026.12.**1**7更新）",
+      "truncated": false
+    },
+    {
+      "id": "56ffdf43d95b2fb4",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/topics/261009/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報 （2026.12.7更新）",
+          "newText": "アップデート情報 （2026.12.17更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報 （2026.12.**1**7更新）",
+      "truncated": false
+    },
+    {
+      "id": "09090905d13edce3",
+      "timestamp": "2026-12-17T10:13:29Z",
+      "url": "https://www.layton.jp/jouki/patchnote/ver_1_0_2/",
+      "franchise": "professor-layton",
+      "type": "PAGE_NEW",
+      "title": "ver.1.0.2配信のお知らせ | レイトン教授と蒸気の新世界",
+      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): ver.1.0.2配信のお知らせ | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "OTHER",
+          "text": "ver.1.0.2配信のお知らせ | レイトン教授と蒸気の新世界"
+        },
+        {
+          "kind": "OTHER",
+          "text": "レイトンシリーズサイト"
+        },
+        {
+          "kind": "OTHER",
+          "text": "日本語"
+        },
+        {
+          "kind": "OTHER",
+          "text": "English US"
+        },
+        {
+          "kind": "OTHER",
+          "text": "English UK"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Français"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Italiano"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Deutsch"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Español"
+        },
+        {
+          "kind": "OTHER",
+          "text": "繁體中文"
+        },
+        {
+          "kind": "OTHER",
+          "text": "简体中文"
+        },
+        {
+          "kind": "OTHER",
+          "text": "한국어"
+        },
+        {
+          "kind": "OTHER",
+          "text": "トップページ"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ゲーム概要"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ムービー"
+        },
+        {
+          "kind": "OTHER",
+          "text": "商品情報"
+        },
+        {
+          "kind": "OTHER",
+          "text": "アップデート情報"
+        },
+        {
+          "kind": "OTHER",
+          "text": "PlayStation®5"
+        },
+        {
+          "kind": "OTHER",
+          "text": "Steam"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ver.1.0.2配信のお知らせ"
+        },
+        {
+          "kind": "OTHER",
+          "text": "更新日：2026.12.17 [JST]"
+        },
+        {
+          "kind": "OTHER",
+          "text": "12月17日（木）より…"
+        }
+      ],
+      "rawDetail": "ver.1.0.2配信のお知らせ | レイトン教授と蒸気の新世界\nレイトンシリーズサイト\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nトップページ\nゲーム概要\nムービー\n商品情報\nアップデート情報\nPlayStation®5\nSteam\nver.1.0.2配信のお知らせ\n更新日：2026.12.17 [JST]\n12月17日（木）より…",
+      "truncated": true
+    },
+    {
       "id": "b4add7cd080a1468",
       "timestamp": "2026-12-17T08:03:45Z",
       "url": "https://www.layton.jp/jouki/premiere/",
@@ -9037,1156 +9807,6 @@
       ],
       "rawDetail": "✏️ Uscita prevista per il 10 dicembre 2026** (JST)**",
       "truncated": false
-    },
-    {
-      "id": "fd852b8d89818ef7",
-      "timestamp": "2026-11-17T14:03:35Z",
-      "url": "https://www.layton.jp/jouki/kr/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "레이튼 교수와 증기의 신세계",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 레이튼 교수와 증기의 신세계",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "2026년 12월 10일(목) 출시 예정",
-          "newText": "2026년 12월 10일(목) 출시 예정（JST）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "KRW 83,386",
-          "newText": "KRW 83,390"
-        }
-      ],
-      "rawDetail": "✏️ 2026년 12월 10일(목) 출시 예정**（JST）**\n✏️ KRW 83,3~~86~~**90**",
-      "truncated": false
-    },
-    {
-      "id": "93e319d11e059f01",
-      "timestamp": "2026-11-17T14:03:35Z",
-      "url": "https://www.layton.jp/jouki/zh-cn/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "雷顿教授与蒸汽新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 雷顿教授与蒸汽新世界",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "预定于2026年12月10日发售",
-          "newText": "预定于2026年12月10日发售（日本时间）"
-        }
-      ],
-      "rawDetail": "✏️ 预定于2026年12月10日发售**（日本时间）**",
-      "truncated": false
-    },
-    {
-      "id": "6402b9a473fd8fc8",
-      "timestamp": "2026-11-17T14:03:35Z",
-      "url": "https://www.layton.jp/jouki/zh-tw/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "雷頓教授與蒸氣新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 雷頓教授與蒸氣新世界",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "預定於2026年12月10日發售",
-          "newText": "預定於2026年12月10日發售（日本時間）"
-        }
-      ],
-      "rawDetail": "✏️ 預定於2026年12月10日發售**（日本時間）**",
-      "truncated": false
-    },
-    {
-      "id": "674968a4d5e6d704",
-      "timestamp": "2026-11-17T14:03:35Z",
-      "url": "https://www.layton.jp/jouki/de/movie/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "Trailer",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Trailer",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "Voraussichtlich 10. Dezember 2026",
-          "newText": "Voraussichtlich 10. Dezember 2026 (JST)"
-        }
-      ],
-      "rawDetail": "✏️ Voraussichtlich 10. Dezember 2026** (JST)**",
-      "truncated": false
-    },
-    {
-      "id": "3f1044fa80c57386",
-      "timestamp": "2026-11-17T14:03:35Z",
-      "url": "https://www.layton.jp/jouki/de/product/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "Produktinfos",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Produktinfos",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "Voraussichtlich 10. Dezember 2026",
-          "newText": "Voraussichtlich 10. Dezember 2026 (JST)"
-        }
-      ],
-      "rawDetail": "✏️ Voraussichtlich 10. Dezember 2026** (JST)**",
-      "truncated": false
-    },
-    {
-      "id": "1a6d118309d045a4",
-      "timestamp": "2026-11-17T14:03:35Z",
-      "url": "https://www.layton.jp/jouki/de/topics/240929/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "NEWS",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): NEWS",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "Voraussichtlich 10. Dezember 2026",
-          "newText": "Voraussichtlich 10. Dezember 2026 (JST)"
-        }
-      ],
-      "rawDetail": "✏️ Voraussichtlich 10. Dezember 2026** (JST)**",
-      "truncated": false
-    },
-    {
-      "id": "a9451fee2b8c6c69",
-      "timestamp": "2026-11-17T14:03:35Z",
-      "url": "https://www.layton.jp/jouki/de/topics/250925/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "NEWS",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): NEWS",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "Voraussichtlich 10. Dezember 2026",
-          "newText": "Voraussichtlich 10. Dezember 2026 (JST)"
-        }
-      ],
-      "rawDetail": "✏️ Voraussichtlich 10. Dezember 2026** (JST)**",
-      "truncated": false
-    },
-    {
-      "id": "9017d81a5304f1e9",
-      "timestamp": "2026-11-17T05:03:37Z",
-      "url": "https://www.inazuma.jp/victory-road/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "2026.11.17"
-        },
-        {
-          "kind": "ADDED",
-          "text": "iOS／Android対応『イナズマイレブン クロス』本作初のコラボイベント開催 「英雄たちのヴィクトリーロード」のキャラクターが登場！"
-        }
-      ],
-      "rawDetail": "➕ 2026.11.17\n➕ iOS／Android対応『イナズマイレブン クロス』本作初のコラボイベント開催 「英雄たちのヴィクトリーロード」のキャラクターが登場！",
-      "truncated": false
-    },
-    {
-      "id": "c6b5b7db1853071c",
-      "timestamp": "2026-11-16T07:33:43Z",
-      "url": "https://www.inazuma.jp/victory-road/de/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Helden der Siegesstraße",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Helden der Siegesstraße",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.10.19 [JST])",
-          "newText": "(Update Date: 2026.11.11 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.10.19 [JST])",
-          "newText": "(Update Date: 2026.11.11 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.10.19 [JST])",
-          "newText": "(Update Date: 2026.11.11 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "2026.10.19",
-          "newText": "2026.11.11"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "Announcement of Version 7.2.0 Release（Nintendo Switch 2 / Nintendo Switch）",
-          "newText": "Announcement of Version 7.2.2 Release（Nintendo Switch 2 / Nintendo Switch）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "2026.10.19",
-          "newText": "2026.11.11"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "Announcement of Version 7.2.1 Release（PlayStation®5 / PlayStation®4 / Steam）",
-          "newText": "Announcement of Version 7.2.2 Release（PlayStation®5 / PlayStation®4 / Steam）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "2026.10.19",
-          "newText": "2026.11.11"
-        }
-      ],
-      "rawDetail": "✏️ (Update Date: 2026.1~~0~~**1**.1~~9~~**1** [JST])\n✏️ (Update Date: 2026.1~~0~~**1**.1~~9~~**1** [JST])\n✏️ (Update Date: 2026.1~~0~~**1**.1~~9~~**1** [JST])\n✏️ 2026.1~~0~~**1**.1~~9~~**1**\n✏️ Announcement of Version 7.2.~~0~~**2** Release（Nintendo Switch 2 / Nintendo Switch）\n✏️ 2026.1~~0~~**1**.1~~9~~**1**\n✏️ Announcement of Version 7.2.~~1~~**2** Release（PlayStation®5 / PlayStation®4 / Steam）\n✏️ 2026.1~~0~~**1**.1~~9~~**1**\n…y 7 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "c0b939c4e37f9dc7",
-      "timestamp": "2026-11-16T07:33:43Z",
-      "url": "https://www.inazuma.jp/victory-road/en/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Victory Road",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.10.19 [JST])",
-          "newText": "(Update Date: 2026.11.11 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.10.19 [JST])",
-          "newText": "(Update Date: 2026.11.11 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.10.19 [JST])",
-          "newText": "(Update Date: 2026.11.11 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "2026.10.19",
-          "newText": "2026.11.11"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "Announcement of Version 7.2.0 Release（Nintendo Switch 2 / Nintendo Switch）",
-          "newText": "Announcement of Version 7.2.2 Release（Nintendo Switch 2 / Nintendo Switch）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "2026.10.19",
-          "newText": "2026.11.11"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "Announcement of Version 7.2.1 Release（PlayStation®5 / PlayStation®4 / Steam）",
-          "newText": "Announcement of Version 7.2.2 Release（PlayStation®5 / PlayStation®4 / Steam）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "2026.10.19",
-          "newText": "2026.11.11"
-        }
-      ],
-      "rawDetail": "✏️ (Update Date: 2026.1~~0~~**1**.1~~9~~**1** [JST])\n✏️ (Update Date: 2026.1~~0~~**1**.1~~9~~**1** [JST])\n✏️ (Update Date: 2026.1~~0~~**1**.1~~9~~**1** [JST])\n✏️ 2026.1~~0~~**1**.1~~9~~**1**\n✏️ Announcement of Version 7.2.~~0~~**2** Release（Nintendo Switch 2 / Nintendo Switch）\n✏️ 2026.1~~0~~**1**.1~~9~~**1**\n✏️ Announcement of Version 7.2.~~1~~**2** Release（PlayStation®5 / PlayStation®4 / Steam）\n✏️ 2026.1~~0~~**1**.1~~9~~**1**\n…y 7 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "99eb0eca0739535a",
-      "timestamp": "2026-11-16T07:33:43Z",
-      "url": "https://www.inazuma.jp/victory-road/es/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Heroes' Victory Road",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Heroes' Victory Road",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.10.19 [JST])",
-          "newText": "(Update Date: 2026.11.11 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.10.19 [JST])",
-          "newText": "(Update Date: 2026.11.11 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.10.19 [JST])",
-          "newText": "(Update Date: 2026.11.11 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "2026.10.19",
-          "newText": "2026.11.11"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "Announcement of Version 7.2.0 Release（Nintendo Switch 2 / Nintendo Switch）",
-          "newText": "Announcement of Version 7.2.2 Release（Nintendo Switch 2 / Nintendo Switch）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "2026.10.19",
-          "newText": "2026.11.11"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "Announcement of Version 7.2.1 Release（PlayStation®5 / PlayStation®4 / Steam）",
-          "newText": "Announcement of Version 7.2.2 Release（PlayStation®5 / PlayStation®4 / Steam）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "2026.10.19",
-          "newText": "2026.11.11"
-        }
-      ],
-      "rawDetail": "✏️ (Update Date: 2026.1~~0~~**1**.1~~9~~**1** [JST])\n✏️ (Update Date: 2026.1~~0~~**1**.1~~9~~**1** [JST])\n✏️ (Update Date: 2026.1~~0~~**1**.1~~9~~**1** [JST])\n✏️ 2026.1~~0~~**1**.1~~9~~**1**\n✏️ Announcement of Version 7.2.~~0~~**2** Release（Nintendo Switch 2 / Nintendo Switch）\n✏️ 2026.1~~0~~**1**.1~~9~~**1**\n✏️ Announcement of Version 7.2.~~1~~**2** Release（PlayStation®5 / PlayStation®4 / Steam）\n✏️ 2026.1~~0~~**1**.1~~9~~**1**\n…y 7 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "a80b7d677a362369",
-      "timestamp": "2026-11-16T07:33:43Z",
-      "url": "https://www.inazuma.jp/victory-road/fr/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "INAZUMA ELEVEN: Victory Road",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.10.19 [JST])",
-          "newText": "(Update Date: 2026.11.11 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.10.19 [JST])",
-          "newText": "(Update Date: 2026.11.11 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "(Update Date: 2026.10.19 [JST])",
-          "newText": "(Update Date: 2026.11.11 [JST])"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "2026.10.19",
-          "newText": "2026.11.11"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "Announcement of Version 7.2.0 Release（Nintendo Switch 2 / Nintendo Switch）",
-          "newText": "Announcement of Version 7.2.2 Release（Nintendo Switch 2 / Nintendo Switch）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "2026.10.19",
-          "newText": "2026.11.11"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "Announcement of Version 7.2.1 Release（PlayStation®5 / PlayStation®4 / Steam）",
-          "newText": "Announcement of Version 7.2.2 Release（PlayStation®5 / PlayStation®4 / Steam）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "2026.10.19",
-          "newText": "2026.11.11"
-        }
-      ],
-      "rawDetail": "✏️ (Update Date: 2026.1~~0~~**1**.1~~9~~**1** [JST])\n✏️ (Update Date: 2026.1~~0~~**1**.1~~9~~**1** [JST])\n✏️ (Update Date: 2026.1~~0~~**1**.1~~9~~**1** [JST])\n✏️ 2026.1~~0~~**1**.1~~9~~**1**\n✏️ Announcement of Version 7.2.~~0~~**2** Release（Nintendo Switch 2 / Nintendo Switch）\n✏️ 2026.1~~0~~**1**.1~~9~~**1**\n✏️ Announcement of Version 7.2.~~1~~**2** Release（PlayStation®5 / PlayStation®4 / Steam）\n✏️ 2026.1~~0~~**1**.1~~9~~**1**\n…y 7 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "d3a56e230b295273",
-      "timestamp": "2026-11-16T01:43:18Z",
-      "url": "https://www.layton.jp/jouki/product/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "商品情報 | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 商品情報 | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "※Nntendo Switch 2でNintendo Switch版をプレイする場合は、Nintendo Switch版に準拠した機能や性能となります。",
-          "newText": "※Nintendo Switch 2でNintendo Switch版をプレイする場合は、Nintendo Switch版に準拠した機能や性能となります。"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "※Nntendo Switch 2でNintendo Switch版をプレイする場合は、Nintendo Switch版に準拠した機能や性能となります。",
-          "newText": "※Nintendo Switch 2でNintendo Switch版をプレイする場合は、Nintendo Switch版に準拠した機能や性能となります。"
-        }
-      ],
-      "rawDetail": "✏️ ※N**i**ntendo Switch 2でNintendo Switch版をプレイする場合は、Nintendo Switch版に準拠した機能や性能となります。\n✏️ ※N**i**ntendo Switch 2でNintendo Switch版をプレイする場合は、Nintendo Switch版に準拠した機能や性能となります。",
-      "truncated": false
-    },
-    {
-      "id": "005072720f3ee037",
-      "timestamp": "2026-11-12T10:43:00Z",
-      "url": "https://www.layton.jp/jouki/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "English"
-        },
-        {
-          "kind": "ADDED",
-          "text": "English US"
-        },
-        {
-          "kind": "ADDED",
-          "text": "English UK"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Français"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Italiano"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Español"
-        },
-        {
-          "kind": "ADDED",
-          "text": "繁體中文"
-        }
-      ],
-      "rawDetail": "➖ English\n➕ English US\n➕ English UK\n➕ Français\n➕ Italiano\n➕ Deutsch\n➕ Español\n➕ 繁體中文\n…y 9 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "d3e88e43cfff760c",
-      "timestamp": "2026-11-12T10:43:00Z",
-      "url": "https://www.layton.jp/jouki/product/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "商品情報 | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 商品情報 | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "English"
-        },
-        {
-          "kind": "ADDED",
-          "text": "English US"
-        },
-        {
-          "kind": "ADDED",
-          "text": "English UK"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Français"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Italiano"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Español"
-        },
-        {
-          "kind": "ADDED",
-          "text": "繁體中文"
-        }
-      ],
-      "rawDetail": "➖ English\n➕ English US\n➕ English UK\n➕ Français\n➕ Italiano\n➕ Deutsch\n➕ Español\n➕ 繁體中文\n…y 60 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "47c3f665bc148922",
-      "timestamp": "2026-11-12T10:43:00Z",
-      "url": "https://www.layton.jp/jouki/topics/261009/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "English"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "トップページに戻る"
-        },
-        {
-          "kind": "ADDED",
-          "text": "English US"
-        },
-        {
-          "kind": "ADDED",
-          "text": "English UK"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Français"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Italiano"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Español"
-        }
-      ],
-      "rawDetail": "➖ English\n➖ トップページに戻る\n➕ English US\n➕ English UK\n➕ Français\n➕ Italiano\n➕ Deutsch\n➕ Español\n…y 10 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "86f52bb0f57bfdb3",
-      "timestamp": "2026-11-12T10:43:00Z",
-      "url": "https://www.layton.jp/jouki/zh-cn/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "雷顿教授与蒸汽新世界",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): 雷顿教授与蒸汽新世界",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "雷顿教授与蒸汽新世界"
-        },
-        {
-          "kind": "OTHER",
-          "text": "雷顿系列官方网站"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English US"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English UK"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Français"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Italiano"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Español"
-        },
-        {
-          "kind": "OTHER",
-          "text": "繁體中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "简体中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "한국어"
-        },
-        {
-          "kind": "OTHER",
-          "text": "精美壁纸现已开放下载！"
-        },
-        {
-          "kind": "OTHER",
-          "text": "挑选喜欢的图片，装点你的屏幕吧！"
-        },
-        {
-          "kind": "OTHER",
-          "text": "电脑版：1920 × 1080"
-        },
-        {
-          "kind": "OTHER",
-          "text": "手机版：1284 × 2778"
-        },
-        {
-          "kind": "OTHER",
-          "text": "手机版：1242 × 2208"
-        },
-        {
-          "kind": "OTHER",
-          "text": "平板版：2048 × 2732"
-        },
-        {
-          "kind": "OTHER",
-          "text": "电脑版：1920 × 1080"
-        },
-        {
-          "kind": "OTHER",
-          "text": "手机版：1284 × 2778"
-        },
-        {
-          "kind": "OTHER",
-          "text": "手…"
-        }
-      ],
-      "rawDetail": "雷顿教授与蒸汽新世界\n雷顿系列官方网站\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\n精美壁纸现已开放下载！\n挑选喜欢的图片，装点你的屏幕吧！\n电脑版：1920 × 1080\n手机版：1284 × 2778\n手机版：1242 × 2208\n平板版：2048 × 2732\n电脑版：1920 × 1080\n手机版：1284 × 2778\n手…",
-      "truncated": true
-    },
-    {
-      "id": "9e19a549dc09775d",
-      "timestamp": "2026-11-12T10:43:00Z",
-      "url": "https://www.layton.jp/jouki/zh-tw/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "雷頓教授與蒸氣新世界",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): 雷頓教授與蒸氣新世界",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "雷頓教授與蒸氣新世界"
-        },
-        {
-          "kind": "OTHER",
-          "text": "雷頓系列官方網站"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English US"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English UK"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Français"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Italiano"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Español"
-        },
-        {
-          "kind": "OTHER",
-          "text": "繁體中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "简体中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "한국어"
-        },
-        {
-          "kind": "OTHER",
-          "text": "精美桌布現正開放下載！"
-        },
-        {
-          "kind": "OTHER",
-          "text": "挑選喜歡的圖片，為你的螢幕增添新風貌吧！"
-        },
-        {
-          "kind": "OTHER",
-          "text": "電腦用：1920 × 1080"
-        },
-        {
-          "kind": "OTHER",
-          "text": "手機用：1284 × 2778"
-        },
-        {
-          "kind": "OTHER",
-          "text": "手機用：1242 × 2208"
-        },
-        {
-          "kind": "OTHER",
-          "text": "平板用：2048 × 2732"
-        },
-        {
-          "kind": "OTHER",
-          "text": "電腦用：1920 × 1080"
-        },
-        {
-          "kind": "OTHER",
-          "text": "手機用：1284 × 27…"
-        }
-      ],
-      "rawDetail": "雷頓教授與蒸氣新世界\n雷頓系列官方網站\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\n精美桌布現正開放下載！\n挑選喜歡的圖片，為你的螢幕增添新風貌吧！\n電腦用：1920 × 1080\n手機用：1284 × 2778\n手機用：1242 × 2208\n平板用：2048 × 2732\n電腦用：1920 × 1080\n手機用：1284 × 27…",
-      "truncated": true
-    },
-    {
-      "id": "6b4f7ac83511598d",
-      "timestamp": "2026-11-12T10:43:00Z",
-      "url": "https://www.layton.jp/jouki/de/movie/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "Trailer",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): Trailer",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "Trailer"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Website zur Layton-Serie"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English US"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English UK"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Français"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Italiano"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Español"
-        },
-        {
-          "kind": "OTHER",
-          "text": "繁體中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "简体中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "한국어"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Startseite"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Trailer"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Produktinfos"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Trailer"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Trailer (LEVEL5 VISION 2026 II Ver.)"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Das Making-of des Titelsongs „Die Ne…"
-        }
-      ],
-      "rawDetail": "Trailer\nWebsite zur Layton-Serie\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nStartseite\nTrailer\nProduktinfos\nTrailer\nTrailer (LEVEL5 VISION 2026 II Ver.)\nDas Making-of des Titelsongs „Die Ne…",
-      "truncated": true
-    },
-    {
-      "id": "fc8cc53ebb76bd89",
-      "timestamp": "2026-11-12T10:43:00Z",
-      "url": "https://www.layton.jp/jouki/de/product/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "Produktinfos",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): Produktinfos",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "Produktinfos"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Website zur Layton-Serie"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English US"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English UK"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Français"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Italiano"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Español"
-        },
-        {
-          "kind": "OTHER",
-          "text": "繁體中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "简体中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "한국어"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Startseite"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Trailer"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Produktinfos"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Produktinfos"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Digitale Version"
-        },
-        {
-          "kind": "OTHER",
-          "text": "● Professor Layton und die Neue Welt des Dampf…"
-        }
-      ],
-      "rawDetail": "Produktinfos\nWebsite zur Layton-Serie\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nStartseite\nTrailer\nProduktinfos\nProduktinfos\nDigitale Version\n● Professor Layton und die Neue Welt des Dampf…",
-      "truncated": true
-    },
-    {
-      "id": "882338acdc978d69",
-      "timestamp": "2026-11-12T10:43:00Z",
-      "url": "https://www.layton.jp/jouki/de/topics/240929/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "NEWS",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): NEWS",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "NEWS"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Website zur Layton-Serie"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English US"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English UK"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Français"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Italiano"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Español"
-        },
-        {
-          "kind": "OTHER",
-          "text": "繁體中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "简体中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "한국어"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Startseite"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Trailer"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Produktinfos"
-        },
-        {
-          "kind": "OTHER",
-          "text": "NEWS"
-        },
-        {
-          "kind": "OTHER",
-          "text": "“Professor Layton and the New World of Steam”"
-        },
-        {
-          "kind": "OTHER",
-          "text": "For the Nintendo Switch™"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Has won…"
-        }
-      ],
-      "rawDetail": "NEWS\nWebsite zur Layton-Serie\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nStartseite\nTrailer\nProduktinfos\nNEWS\n“Professor Layton and the New World of Steam”\nFor the Nintendo Switch™\nHas won…",
-      "truncated": true
-    },
-    {
-      "id": "7d8b085d12e23281",
-      "timestamp": "2026-11-12T10:43:00Z",
-      "url": "https://www.layton.jp/jouki/de/topics/250925/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "NEWS",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): NEWS",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "NEWS"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Website zur Layton-Serie"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English US"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English UK"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Français"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Italiano"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Español"
-        },
-        {
-          "kind": "OTHER",
-          "text": "繁體中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "简体中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "한국어"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Startseite"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Trailer"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Produktinfos"
-        },
-        {
-          "kind": "OTHER",
-          "text": "NEWS"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Notice of Release Date Change for"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Professor Layton and the New World of Steam"
-        },
-        {
-          "kind": "OTHER",
-          "text": "f…"
-        }
-      ],
-      "rawDetail": "NEWS\nWebsite zur Layton-Serie\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nStartseite\nTrailer\nProduktinfos\nNEWS\nNotice of Release Date Change for\nProfessor Layton and the New World of Steam\nf…",
-      "truncated": true
-    },
-    {
-      "id": "4b3c0bd3965504b6",
-      "timestamp": "2026-11-12T10:33:17Z",
-      "url": "https://www.layton.jp/jouki/movie/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "ムービー | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ムービー | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "English"
-        },
-        {
-          "kind": "ADDED",
-          "text": "English US"
-        },
-        {
-          "kind": "ADDED",
-          "text": "English UK"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Français"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Italiano"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Español"
-        },
-        {
-          "kind": "ADDED",
-          "text": "繁體中文"
-        }
-      ],
-      "rawDetail": "➖ English\n➕ English US\n➕ English UK\n➕ Français\n➕ Italiano\n➕ Deutsch\n➕ Español\n➕ 繁體中文\n…y 2 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "4c61216fb4986910",
-      "timestamp": "2026-11-12T10:33:17Z",
-      "url": "https://www.layton.jp/jouki/topics/240929/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "English"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "トップページに戻る"
-        },
-        {
-          "kind": "ADDED",
-          "text": "English US"
-        },
-        {
-          "kind": "ADDED",
-          "text": "English UK"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Français"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Italiano"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Español"
-        }
-      ],
-      "rawDetail": "➖ English\n➖ トップページに戻る\n➕ English US\n➕ English UK\n➕ Français\n➕ Italiano\n➕ Deutsch\n➕ Español\n…y 10 líneas más de diferencia.",
-      "truncated": true
     }
   ]
 }
