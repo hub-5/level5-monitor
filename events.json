@@ -2,6 +2,420 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "b73f34de8c769f59",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "1ecb94225088cb17",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/about/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "島での楽しみ方 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): 島での楽しみ方 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "9324612541666b4e",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/dlc1/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "ver.2.0 無料大型アップデート | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): ver.2.0 無料大型アップデート | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "3b5d7a0c86f5f3e6",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/enq/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "購入者アンケート | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): 購入者アンケート | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "4cb00c8c8a7b1d65",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/eula/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "エンドユーザーライセンス契約書 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): エンドユーザーライセンス契約書 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "f9919bcb97da778b",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/guide/cross-save/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "クロスセーブを行う方法 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): クロスセーブを行う方法 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "28815e0a3e7ded7b",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/guide/faq/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "よくあるご質問 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): よくあるご質問 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "a046374b28e312aa",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/guide/password/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "あいことば入力方法 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): あいことば入力方法 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "e3a248082ff7dc31",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/guide/troubleshooting/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "トラブルシューティング | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): トラブルシューティング | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "ad461f289c5bbc5a",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/guideline/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "動画・静止画投稿に関するガイドライン | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): 動画・静止画投稿に関するガイドライン | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "51b662df4424a50f",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/ios-android/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "スマートフォンに登場！ | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): スマートフォンに登場！ | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "ac8708fac31bc8e1",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/life-song/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "著名イラストレーター描き下ろし ライフイラスト | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): 著名イラストレーター描き下ろし ライフイラスト | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "f9331cc7ad9bc4bb",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/life/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "14のライフ | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): 14のライフ | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "902af8c1a895842b",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/movie/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "ムービー | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): ムービー | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "24d057da92a9f130",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "パッチノート | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): パッチノート | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "92b2f495f9bcc791",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/ver_1_1_0/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "5efe658d39bf013a",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/ver_1_1_1/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "044ff2f9cbdbef49",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/ver_1_1_2/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "e8e2c3a027c1f812",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/ver_1_1_3/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "58df56f355142f14",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/ver_1_1_4/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "651132a74dca7c13",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/ver_1_2_1/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "5c26031394008bbe",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/ver_1_3_0/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "64db95e711ef49cb",
+      "timestamp": "2026-12-18T03:43:21Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/ver_1_3_1/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): アップデート情報 | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2026 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※©2026 Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
       "id": "a8c434a0ba8d4f1e",
       "timestamp": "2026-12-18T03:33:24Z",
       "url": "https://www.fantasylife.jp/fli/patchnote/",
@@ -8596,665 +9010,6 @@
         }
       ],
       "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
-      "truncated": false
-    },
-    {
-      "id": "02176d9dbe95381b",
-      "timestamp": "2026-12-04T08:03:58Z",
-      "url": "https://www.inazuma.jp/victory-road/character/teikoku/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "帝国学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 帝国学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
-      "truncated": false
-    },
-    {
-      "id": "7777d70e7321a00a",
-      "timestamp": "2026-12-04T08:03:58Z",
-      "url": "https://www.inazuma.jp/victory-road/character/tofuikokukan/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "東風異国館 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 東風異国館 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
-      "truncated": false
-    },
-    {
-      "id": "57499420e9d511bf",
-      "timestamp": "2026-12-04T08:03:58Z",
-      "url": "https://www.inazuma.jp/victory-road/chronicle/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "クロニクルモード | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): クロニクルモード | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
-      "truncated": false
-    },
-    {
-      "id": "d47e5591a468290f",
-      "timestamp": "2026-12-04T08:03:58Z",
-      "url": "https://www.inazuma.jp/victory-road/eula/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "エンドユーザーライセンス契約書 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): エンドユーザーライセンス契約書 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
-      "truncated": false
-    },
-    {
-      "id": "c08e8664d0a26baf",
-      "timestamp": "2026-12-04T08:03:58Z",
-      "url": "https://www.inazuma.jp/victory-road/guide/cross-save/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "クロスセーブを行う方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): クロスセーブを行う方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
-      "truncated": false
-    },
-    {
-      "id": "6df65dcc08e2799e",
-      "timestamp": "2026-12-04T08:03:58Z",
-      "url": "https://www.inazuma.jp/victory-road/guide/faq/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "よくあるご質問 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): よくあるご質問 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
-      "truncated": false
-    },
-    {
-      "id": "b479bf07ddd524ee",
-      "timestamp": "2026-12-04T08:03:58Z",
-      "url": "https://www.inazuma.jp/victory-road/guide/password/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "あいことば入力方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): あいことば入力方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
-      "truncated": false
-    },
-    {
-      "id": "f6555914b2a5276d",
-      "timestamp": "2026-12-04T08:03:58Z",
-      "url": "https://www.inazuma.jp/victory-road/guideline/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "動画・静止画投稿に関するガイドライン | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 動画・静止画投稿に関するガイドライン | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
-      "truncated": false
-    },
-    {
-      "id": "fdf03781efc94ee3",
-      "timestamp": "2026-12-01T13:33:25Z",
-      "url": "https://www.layton.jp/jouki/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "2026.12.1"
-        },
-        {
-          "kind": "ADDED",
-          "text": "『レイトン教授と蒸気の新世界』完成披露会を開催、特別企画や次回作情報をお届け！"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.12.1"
-        },
-        {
-          "kind": "ADDED",
-          "text": "「ファイナルトレーラー」 を公開しました！"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ファイナルトレーラー"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "発売日決定PV"
-        },
-        {
-          "kind": "ADDED",
-          "text": "楽曲配信サイトはこちら"
-        }
-      ],
-      "rawDetail": "➕ 2026.12.1\n➕ 『レイトン教授と蒸気の新世界』完成披露会を開催、特別企画や次回作情報をお届け！\n➕ 2026.12.1\n➕ 「ファイナルトレーラー」 を公開しました！\n➕ ファイナルトレーラー\n➖ 発売日決定PV\n➕ 楽曲配信サイトはこちら",
-      "truncated": false
-    },
-    {
-      "id": "90c60cf388221b5c",
-      "timestamp": "2026-12-01T13:33:25Z",
-      "url": "https://www.layton.jp/jouki/fr/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "Professeur Layton et le Nouveau Monde à vapeur",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professeur Layton et le Nouveau Monde à vapeur",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "1/12/2026"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Trailer de lancement est désormais disponible !"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Trailer de lancement"
-        }
-      ],
-      "rawDetail": "➕ 1/12/2026\n➕ Trailer de lancement est désormais disponible !\n➕ Trailer de lancement",
-      "truncated": false
-    },
-    {
-      "id": "45d404aa85dc96a1",
-      "timestamp": "2026-12-01T13:33:25Z",
-      "url": "https://www.layton.jp/jouki/kr/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "레이튼 교수와 증기의 신세계",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 레이튼 교수와 증기의 신세계",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "2026.12.1"
-        },
-        {
-          "kind": "ADDED",
-          "text": "최종 트레일러 공개!"
-        },
-        {
-          "kind": "ADDED",
-          "text": "최종 트레일러"
-        }
-      ],
-      "rawDetail": "➕ 2026.12.1\n➕ 최종 트레일러 공개!\n➕ 최종 트레일러",
-      "truncated": false
-    },
-    {
-      "id": "cf744e9c42de4e23",
-      "timestamp": "2026-12-01T13:33:25Z",
-      "url": "https://www.layton.jp/jouki/movie/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "ムービー | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ムービー | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "ファイナルトレーラー"
-        }
-      ],
-      "rawDetail": "➕ ファイナルトレーラー",
-      "truncated": false
-    },
-    {
-      "id": "4edf4fa3882e0c99",
-      "timestamp": "2026-12-01T13:33:25Z",
-      "url": "https://www.layton.jp/jouki/premiere/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "レイトン教授と蒸気の新世界 完成披露会",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界 完成披露会",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "LEVEL5ch（YouTube）"
-        }
-      ],
-      "rawDetail": "➕ LEVEL5ch（YouTube）",
-      "truncated": false
-    },
-    {
-      "id": "487c884ee12752a0",
-      "timestamp": "2026-12-01T13:33:25Z",
-      "url": "https://www.layton.jp/jouki/product/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "商品情報 | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 商品情報 | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "※店舗で購入した初回版のダウンロード番号（チケット）を引き換えた方も対象になります。"
-        },
-        {
-          "kind": "ADDED",
-          "text": "※店舗で購入した初回版のダウンロード番号（チケット）を引き換えた方も対象になります。"
-        }
-      ],
-      "rawDetail": "➕ ※店舗で購入した初回版のダウンロード番号（チケット）を引き換えた方も対象になります。\n➕ ※店舗で購入した初回版のダウンロード番号（チケット）を引き換えた方も対象になります。",
-      "truncated": false
-    },
-    {
-      "id": "883fe164c29839ef",
-      "timestamp": "2026-12-01T13:33:25Z",
-      "url": "https://www.layton.jp/jouki/topics/261009/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "※ダウンロード版の予約開始は、後日ご案内します。"
-        },
-        {
-          "kind": "ADDED",
-          "text": "※店舗で購入した初回版のダウンロード番号（チケット）を引き換えた方も対象になります。"
-        }
-      ],
-      "rawDetail": "➖ ※ダウンロード版の予約開始は、後日ご案内します。\n➕ ※店舗で購入した初回版のダウンロード番号（チケット）を引き換えた方も対象になります。",
-      "truncated": false
-    },
-    {
-      "id": "eeee41d3fd5b7217",
-      "timestamp": "2026-12-01T13:33:25Z",
-      "url": "https://www.layton.jp/jouki/zh-tw/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "雷頓教授與蒸氣新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 雷頓教授與蒸氣新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "2026.12.1"
-        },
-        {
-          "kind": "ADDED",
-          "text": "發售前宣傳影片 現已公開！"
-        },
-        {
-          "kind": "ADDED",
-          "text": "發售前宣傳影片"
-        }
-      ],
-      "rawDetail": "➕ 2026.12.1\n➕ 發售前宣傳影片 現已公開！\n➕ 發售前宣傳影片",
-      "truncated": false
-    },
-    {
-      "id": "430bca8f2f7d6d5e",
-      "timestamp": "2026-12-01T13:33:25Z",
-      "url": "https://www.layton.jp/jouki/topics/261201/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "トピックス | レイトン教授と蒸気の新世界"
-        },
-        {
-          "kind": "OTHER",
-          "text": "レイトンシリーズサイト"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English US"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English UK"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Français"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Italiano"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Español"
-        },
-        {
-          "kind": "OTHER",
-          "text": "繁體中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "简体中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "한국어"
-        },
-        {
-          "kind": "OTHER",
-          "text": "トップページ"
-        },
-        {
-          "kind": "OTHER",
-          "text": "ゲーム概要"
-        },
-        {
-          "kind": "OTHER",
-          "text": "ムービー"
-        },
-        {
-          "kind": "OTHER",
-          "text": "商品情報"
-        },
-        {
-          "kind": "OTHER",
-          "text": "トピックス"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Nintendo Switch™ 2 ／Nintendo Switch™ ／PlayStation®5／Steam®"
-        },
-        {
-          "kind": "OTHER",
-          "text": "『レイトン教授と蒸気の新世界』"
-        },
-        {
-          "kind": "OTHER",
-          "text": "完成披露会を開催…"
-        }
-      ],
-      "rawDetail": "トピックス | レイトン教授と蒸気の新世界\nレイトンシリーズサイト\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nトップページ\nゲーム概要\nムービー\n商品情報\nトピックス\nNintendo Switch™ 2 ／Nintendo Switch™ ／PlayStation®5／Steam®\n『レイトン教授と蒸気の新世界』\n完成披露会を開催…",
-      "truncated": true
-    },
-    {
-      "id": "7ccfb163b5569f33",
-      "timestamp": "2026-12-01T13:23:36Z",
-      "url": "https://www.layton.jp/jouki/de/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "Professor Layton und die Neue Welt des Dampfes",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton und die Neue Welt des Dampfes",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "1.12.2026"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Launch-Trailer jetzt verfügbar!"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Launch-Trailer"
-        }
-      ],
-      "rawDetail": "➕ 1.12.2026\n➕ Launch-Trailer jetzt verfügbar!\n➕ Launch-Trailer",
-      "truncated": false
-    },
-    {
-      "id": "b206c2a993b8d9da",
-      "timestamp": "2026-12-01T13:23:36Z",
-      "url": "https://www.layton.jp/jouki/en-gb/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "Professor Layton and the New World of Steam",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "1.12.2026"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Launch Trailer Now Available!"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Launch Trailer"
-        }
-      ],
-      "rawDetail": "➕ 1.12.2026\n➕ Launch Trailer Now Available!\n➕ Launch Trailer",
-      "truncated": false
-    },
-    {
-      "id": "55e4d63783e6f85e",
-      "timestamp": "2026-12-01T13:23:36Z",
-      "url": "https://www.layton.jp/jouki/en-us/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "Professor Layton and the New World of Steam",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "12.1.2026"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Launch Trailer Now Available!"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Launch Trailer"
-        }
-      ],
-      "rawDetail": "➕ 12.1.2026\n➕ Launch Trailer Now Available!\n➕ Launch Trailer",
-      "truncated": false
-    },
-    {
-      "id": "12aa44d5057b982c",
-      "timestamp": "2026-12-01T13:23:36Z",
-      "url": "https://www.layton.jp/jouki/es/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "El profesor Layton y el Nuevo Mundo a vapor",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): El profesor Layton y el Nuevo Mundo a vapor",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "1.12.2026"
-        },
-        {
-          "kind": "ADDED",
-          "text": "¡Ya está disponible el Tráiler de lanzamiento !"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Tráiler de lanzamiento"
-        }
-      ],
-      "rawDetail": "➕ 1.12.2026\n➕ ¡Ya está disponible el Tráiler de lanzamiento !\n➕ Tráiler de lanzamiento",
-      "truncated": false
-    },
-    {
-      "id": "e27ba6011a7e815a",
-      "timestamp": "2026-12-01T13:23:36Z",
-      "url": "https://www.layton.jp/jouki/it/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "Il professor Layton e il Nuovo Mondo a vapore",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Il professor Layton e il Nuovo Mondo a vapore",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "1.12.2026"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Trailer di lancio ora disponibile!"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Trailer di lancio"
-        }
-      ],
-      "rawDetail": "➕ 1.12.2026\n➕ Trailer di lancio ora disponibile!\n➕ Trailer di lancio",
-      "truncated": false
-    },
-    {
-      "id": "5d155fea40bab1d3",
-      "timestamp": "2026-12-01T13:23:36Z",
-      "url": "https://www.layton.jp/jouki/zh-cn/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "雷顿教授与蒸汽新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 雷顿教授与蒸汽新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "2026.12.1"
-        },
-        {
-          "kind": "ADDED",
-          "text": "发售前宣传视频 现已公开！"
-        },
-        {
-          "kind": "ADDED",
-          "text": "发售前宣传视频"
-        }
-      ],
-      "rawDetail": "➕ 2026.12.1\n➕ 发售前宣传视频 现已公开！\n➕ 发售前宣传视频",
       "truncated": false
     }
   ]
