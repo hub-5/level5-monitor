@@ -2,6 +2,420 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "e70e5f67798a4775",
+      "timestamp": "2026-12-18T03:53:02Z",
+      "url": "https://www.inazuma.jp/victory-road/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※Nintendo Switchのロゴ・Nintendo Switchは任天堂の商標です。",
+          "newText": "※Nintendo Switchは任天堂の商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2025 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※~~Nintendo Switchのロゴ・~~Nintendo Switchは任天堂の商標です。\n✏️ ※©202~~5~~**6** Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "e9fb600cd7b4823a",
+      "timestamp": "2026-12-18T03:53:02Z",
+      "url": "https://www.inazuma.jp/victory-road/best-shot/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "結果発表 | 感動共有! #イナズマベストショットキャンペーン | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 結果発表 | 感動共有! #イナズマベストショットキャンペーン | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※Nintendo Switchのロゴ・Nintendo Switchは任天堂の商標です。",
+          "newText": "※Nintendo Switchは任天堂の商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2025 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※~~Nintendo Switchのロゴ・~~Nintendo Switchは任天堂の商標です。\n✏️ ※©202~~5~~**6** Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "71cedf3c166465ce",
+      "timestamp": "2026-12-18T03:53:02Z",
+      "url": "https://www.inazuma.jp/victory-road/character/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※Nintendo Switchのロゴ・Nintendo Switchは任天堂の商標です。",
+          "newText": "※Nintendo Switchは任天堂の商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2025 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※~~Nintendo Switchのロゴ・~~Nintendo Switchは任天堂の商標です。\n✏️ ※©202~~5~~**6** Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "e6216830fa9dbef3",
+      "timestamp": "2026-12-18T03:53:02Z",
+      "url": "https://www.inazuma.jp/victory-road/character/chronicle/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "クロニクル | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): クロニクル | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※Nintendo Switchのロゴ・Nintendo Switchは任天堂の商標です。",
+          "newText": "※Nintendo Switchは任天堂の商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2025 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※~~Nintendo Switchのロゴ・~~Nintendo Switchは任天堂の商標です。\n✏️ ※©202~~5~~**6** Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "8c38ea7c6f96b303",
+      "timestamp": "2026-12-18T03:53:02Z",
+      "url": "https://www.inazuma.jp/victory-road/character/hokuyo/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "北陽学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 北陽学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※Nintendo Switchのロゴ・Nintendo Switchは任天堂の商標です。",
+          "newText": "※Nintendo Switchは任天堂の商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2025 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※~~Nintendo Switchのロゴ・~~Nintendo Switchは任天堂の商標です。\n✏️ ※©202~~5~~**6** Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "eeed27d7cb32a6ec",
+      "timestamp": "2026-12-18T03:53:02Z",
+      "url": "https://www.inazuma.jp/victory-road/character/nagumohara-select/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "南雲原中 セレクトキャラ | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 南雲原中 セレクトキャラ | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※Nintendo Switchのロゴ・Nintendo Switchは任天堂の商標です。",
+          "newText": "※Nintendo Switchは任天堂の商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2025 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※~~Nintendo Switchのロゴ・~~Nintendo Switchは任天堂の商標です。\n✏️ ※©202~~5~~**6** Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "8408342d29120af5",
+      "timestamp": "2026-12-18T03:53:02Z",
+      "url": "https://www.inazuma.jp/victory-road/character/nagumohara/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "南雲原中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 南雲原中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※Nintendo Switchのロゴ・Nintendo Switchは任天堂の商標です。",
+          "newText": "※Nintendo Switchは任天堂の商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2025 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※~~Nintendo Switchのロゴ・~~Nintendo Switchは任天堂の商標です。\n✏️ ※©202~~5~~**6** Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "9076a7adfd4057d9",
+      "timestamp": "2026-12-18T03:53:02Z",
+      "url": "https://www.inazuma.jp/victory-road/character/nishinomiya/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "西ノ宮中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 西ノ宮中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※Nintendo Switchのロゴ・Nintendo Switchは任天堂の商標です。",
+          "newText": "※Nintendo Switchは任天堂の商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2025 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※~~Nintendo Switchのロゴ・~~Nintendo Switchは任天堂の商標です。\n✏️ ※©202~~5~~**6** Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "79e8c8369f163e7c",
+      "timestamp": "2026-12-18T03:53:02Z",
+      "url": "https://www.inazuma.jp/victory-road/character/raimon/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "雷門中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 雷門中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※Nintendo Switchのロゴ・Nintendo Switchは任天堂の商標です。",
+          "newText": "※Nintendo Switchは任天堂の商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2025 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※~~Nintendo Switchのロゴ・~~Nintendo Switchは任天堂の商標です。\n✏️ ※©202~~5~~**6** Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "9831a1d9daafc4d5",
+      "timestamp": "2026-12-18T03:53:02Z",
+      "url": "https://www.inazuma.jp/victory-road/character/teikoku/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "帝国学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 帝国学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※Nintendo Switchのロゴ・Nintendo Switchは任天堂の商標です。",
+          "newText": "※Nintendo Switchは任天堂の商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2025 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※~~Nintendo Switchのロゴ・~~Nintendo Switchは任天堂の商標です。\n✏️ ※©202~~5~~**6** Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "0e3717e1ef5810b4",
+      "timestamp": "2026-12-18T03:53:02Z",
+      "url": "https://www.inazuma.jp/victory-road/character/tofuikokukan/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "東風異国館 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 東風異国館 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※Nintendo Switchのロゴ・Nintendo Switchは任天堂の商標です。",
+          "newText": "※Nintendo Switchは任天堂の商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2025 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※~~Nintendo Switchのロゴ・~~Nintendo Switchは任天堂の商標です。\n✏️ ※©202~~5~~**6** Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "3b8ee030c462bc16",
+      "timestamp": "2026-12-18T03:53:02Z",
+      "url": "https://www.inazuma.jp/victory-road/chronicle/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "クロニクルモード | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): クロニクルモード | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※Nintendo Switchのロゴ・Nintendo Switchは任天堂の商標です。",
+          "newText": "※Nintendo Switchは任天堂の商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2025 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※~~Nintendo Switchのロゴ・~~Nintendo Switchは任天堂の商標です。\n✏️ ※©202~~5~~**6** Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "655083135b6dc915",
+      "timestamp": "2026-12-18T03:53:02Z",
+      "url": "https://www.inazuma.jp/victory-road/competition/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "対戦 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 対戦 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※Nintendo Switchのロゴ・Nintendo Switchは任天堂の商標です。",
+          "newText": "※Nintendo Switchは任天堂の商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2025 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※~~Nintendo Switchのロゴ・~~Nintendo Switchは任天堂の商標です。\n✏️ ※©202~~5~~**6** Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "bf95a50c5f8c72d4",
+      "timestamp": "2026-12-18T03:53:02Z",
+      "url": "https://www.inazuma.jp/victory-road/eula/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "エンドユーザーライセンス契約書 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): エンドユーザーライセンス契約書 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※Nintendo Switchのロゴ・Nintendo Switchは任天堂の商標です。",
+          "newText": "※Nintendo Switchは任天堂の商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2025 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※~~Nintendo Switchのロゴ・~~Nintendo Switchは任天堂の商標です。\n✏️ ※©202~~5~~**6** Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "9f381d5216c6e7dc",
+      "timestamp": "2026-12-18T03:53:02Z",
+      "url": "https://www.inazuma.jp/victory-road/guide/cross-save/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "クロスセーブを行う方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): クロスセーブを行う方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※Nintendo Switchのロゴ・Nintendo Switchは任天堂の商標です。",
+          "newText": "※Nintendo Switchは任天堂の商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2025 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※~~Nintendo Switchのロゴ・~~Nintendo Switchは任天堂の商標です。\n✏️ ※©202~~5~~**6** Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "39d9779a71331381",
+      "timestamp": "2026-12-18T03:53:02Z",
+      "url": "https://www.inazuma.jp/victory-road/guide/faq/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "よくあるご質問 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): よくあるご質問 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※Nintendo Switchのロゴ・Nintendo Switchは任天堂の商標です。",
+          "newText": "※Nintendo Switchは任天堂の商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2025 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※~~Nintendo Switchのロゴ・~~Nintendo Switchは任天堂の商標です。\n✏️ ※©202~~5~~**6** Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "5ce0c12ba369a518",
+      "timestamp": "2026-12-18T03:53:02Z",
+      "url": "https://www.inazuma.jp/victory-road/guide/password/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "あいことば入力方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): あいことば入力方法 | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※Nintendo Switchのロゴ・Nintendo Switchは任天堂の商標です。",
+          "newText": "※Nintendo Switchは任天堂の商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2025 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※~~Nintendo Switchのロゴ・~~Nintendo Switchは任天堂の商標です。\n✏️ ※©202~~5~~**6** Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
+      "id": "0c889f995b5fc6c7",
+      "timestamp": "2026-12-18T03:53:02Z",
+      "url": "https://www.inazuma.jp/victory-road/guideline/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "動画・静止画投稿に関するガイドライン | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 動画・静止画投稿に関するガイドライン | イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "※Nintendo Switchのロゴ・Nintendo Switchは任天堂の商標です。",
+          "newText": "※Nintendo Switchは任天堂の商標です。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "※©2025 Valve Corporation. Steam及びSteamロゴは、米国及びまたはその他の国のValve Corporationの商標及びまたは登録商標です。",
+          "newText": "※©2026 Valve Corporation. SteamおよびSteamロゴは、米国および／またはその他の国のValve Corporationの商標および／または登録商標です。"
+        }
+      ],
+      "rawDetail": "✏️ ※~~Nintendo Switchのロゴ・~~Nintendo Switchは任天堂の商標です。\n✏️ ※©202~~5~~**6** Valve Corporation. Steam~~及~~**およ**びSteamロゴは、米国~~及~~**およ**び**／**またはその他の国のValve Corporationの商標~~及~~**およ**び**／**または登録商標です。",
+      "truncated": false
+    },
+    {
       "id": "b73f34de8c769f59",
       "timestamp": "2026-12-18T03:43:21Z",
       "url": "https://www.fantasylife.jp/fli/",
@@ -8338,678 +8752,6 @@
         }
       ],
       "rawDetail": "➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット",
-      "truncated": false
-    },
-    {
-      "id": "daccc3bfcf97bf1a",
-      "timestamp": "2026-12-04T09:13:21Z",
-      "url": "https://www.layton.jp/jouki/topics/250925/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "動画・静止画・攻略情報等の"
-        },
-        {
-          "kind": "ADDED",
-          "text": "投稿および掲載に関するガイドライン"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ストリーマーキット"
-        }
-      ],
-      "rawDetail": "➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット",
-      "truncated": false
-    },
-    {
-      "id": "5f7dfa32707bd151",
-      "timestamp": "2026-12-04T09:13:21Z",
-      "url": "https://www.layton.jp/jouki/topics/261001/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "動画・静止画・攻略情報等の"
-        },
-        {
-          "kind": "ADDED",
-          "text": "投稿および掲載に関するガイドライン"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ストリーマーキット"
-        }
-      ],
-      "rawDetail": "➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット",
-      "truncated": false
-    },
-    {
-      "id": "08ffeff78b558c15",
-      "timestamp": "2026-12-04T09:13:21Z",
-      "url": "https://www.layton.jp/jouki/topics/261009/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "動画・静止画・攻略情報等の"
-        },
-        {
-          "kind": "ADDED",
-          "text": "投稿および掲載に関するガイドライン"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ストリーマーキット"
-        }
-      ],
-      "rawDetail": "➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット",
-      "truncated": false
-    },
-    {
-      "id": "fa67be58d6e7dca9",
-      "timestamp": "2026-12-04T09:13:21Z",
-      "url": "https://www.layton.jp/jouki/topics/261201/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "動画・静止画・攻略情報等の"
-        },
-        {
-          "kind": "ADDED",
-          "text": "投稿および掲載に関するガイドライン"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ストリーマーキット"
-        }
-      ],
-      "rawDetail": "➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット",
-      "truncated": false
-    },
-    {
-      "id": "38e6322e19cbdb4a",
-      "timestamp": "2026-12-04T09:13:21Z",
-      "url": "https://www.layton.jp/jouki/zh-cn/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "雷顿教授与蒸汽新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 雷顿教授与蒸汽新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "2026.12.4"
-        },
-        {
-          "kind": "ADDED",
-          "text": "视频、图片、攻略信息等内容的发布及上传细则 及 直播素材包 现已发布！"
-        },
-        {
-          "kind": "ADDED",
-          "text": "视频、图片、攻略信息等内容的"
-        },
-        {
-          "kind": "ADDED",
-          "text": "发布及上传细则"
-        },
-        {
-          "kind": "ADDED",
-          "text": "直播素材包"
-        },
-        {
-          "kind": "ADDED",
-          "text": "视频、图片、攻略信息等内容的"
-        },
-        {
-          "kind": "ADDED",
-          "text": "发布及上传细则"
-        },
-        {
-          "kind": "ADDED",
-          "text": "直播素材包"
-        }
-      ],
-      "rawDetail": "➕ 2026.12.4\n➕ 视频、图片、攻略信息等内容的发布及上传细则 及 直播素材包 现已发布！\n➕ 视频、图片、攻略信息等内容的\n➕ 发布及上传细则\n➕ 直播素材包\n➕ 视频、图片、攻略信息等内容的\n➕ 发布及上传细则\n➕ 直播素材包",
-      "truncated": false
-    },
-    {
-      "id": "ef84fc0bd5478103",
-      "timestamp": "2026-12-04T09:13:21Z",
-      "url": "https://www.layton.jp/jouki/zh-tw/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "雷頓教授與蒸氣新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 雷頓教授與蒸氣新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "2026.12.4"
-        },
-        {
-          "kind": "ADDED",
-          "text": "「 影片、圖像及遊戲攻略的發布與刊載準則 」、「 實況主素材包 」現已公開！"
-        },
-        {
-          "kind": "ADDED",
-          "text": "影片、圖像及遊戲攻略的"
-        },
-        {
-          "kind": "ADDED",
-          "text": "發布與刊載準則"
-        },
-        {
-          "kind": "ADDED",
-          "text": "實況主素材包"
-        },
-        {
-          "kind": "ADDED",
-          "text": "影片、圖像及遊戲攻略的"
-        },
-        {
-          "kind": "ADDED",
-          "text": "發布與刊載準則"
-        },
-        {
-          "kind": "ADDED",
-          "text": "實況主素材包"
-        }
-      ],
-      "rawDetail": "➕ 2026.12.4\n➕ 「 影片、圖像及遊戲攻略的發布與刊載準則 」、「 實況主素材包 」現已公開！\n➕ 影片、圖像及遊戲攻略的\n➕ 發布與刊載準則\n➕ 實況主素材包\n➕ 影片、圖像及遊戲攻略的\n➕ 發布與刊載準則\n➕ 實況主素材包",
-      "truncated": false
-    },
-    {
-      "id": "11affc804a5863ae",
-      "timestamp": "2026-12-04T09:13:21Z",
-      "url": "https://www.layton.jp/jouki/guideline/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): 動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界"
-        },
-        {
-          "kind": "OTHER",
-          "text": "レイトンシリーズサイト"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English US"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English UK"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Français"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Italiano"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Español"
-        },
-        {
-          "kind": "OTHER",
-          "text": "繁體中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "简体中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "한국어"
-        },
-        {
-          "kind": "OTHER",
-          "text": "トップページ"
-        },
-        {
-          "kind": "OTHER",
-          "text": "ゲーム概要"
-        },
-        {
-          "kind": "OTHER",
-          "text": "ムービー"
-        },
-        {
-          "kind": "OTHER",
-          "text": "商品情報"
-        },
-        {
-          "kind": "OTHER",
-          "text": "動画・静止画・攻略情報等の"
-        },
-        {
-          "kind": "OTHER",
-          "text": "投稿および掲載に関するガイドライン"
-        },
-        {
-          "kind": "OTHER",
-          "text": "動画・静止画・攻略情報等の投稿"
-        },
-        {
-          "kind": "OTHER",
-          "text": "および掲載について"
-        },
-        {
-          "kind": "OTHER",
-          "text": "『レイトン教…"
-        }
-      ],
-      "rawDetail": "動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界\nレイトンシリーズサイト\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nトップページ\nゲーム概要\nムービー\n商品情報\n動画・静止画・攻略情報等の\n投稿および掲載に関するガイドライン\n動画・静止画・攻略情報等の投稿\nおよび掲載について\n『レイトン教…",
-      "truncated": true
-    },
-    {
-      "id": "672a716888a66cd5",
-      "timestamp": "2026-12-04T09:13:21Z",
-      "url": "https://www.layton.jp/jouki/streamer-kit/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "ストリーマーキット | レイトン教授と蒸気の新世界",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): ストリーマーキット | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "ストリーマーキット | レイトン教授と蒸気の新世界"
-        },
-        {
-          "kind": "OTHER",
-          "text": "レイトンシリーズサイト"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English US"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English UK"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Français"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Italiano"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Español"
-        },
-        {
-          "kind": "OTHER",
-          "text": "繁體中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "简体中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "한국어"
-        },
-        {
-          "kind": "OTHER",
-          "text": "トップページ"
-        },
-        {
-          "kind": "OTHER",
-          "text": "ゲーム概要"
-        },
-        {
-          "kind": "OTHER",
-          "text": "ムービー"
-        },
-        {
-          "kind": "OTHER",
-          "text": "商品情報"
-        },
-        {
-          "kind": "OTHER",
-          "text": "ストリーマーキット"
-        },
-        {
-          "kind": "OTHER",
-          "text": "「レイトン教授と蒸気の新世界 ストリーマーキット」では、配信の際に使用できる「レイトン教授と蒸気の新世界」をモチーフにした様々な素材を公開しています。…"
-        }
-      ],
-      "rawDetail": "ストリーマーキット | レイトン教授と蒸気の新世界\nレイトンシリーズサイト\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nトップページ\nゲーム概要\nムービー\n商品情報\nストリーマーキット\n「レイトン教授と蒸気の新世界 ストリーマーキット」では、配信の際に使用できる「レイトン教授と蒸気の新世界」をモチーフにした様々な素材を公開しています。…",
-      "truncated": true
-    },
-    {
-      "id": "01184f3ea8c49913",
-      "timestamp": "2026-12-04T08:13:19Z",
-      "url": "https://www.inazuma.jp/victory-road/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.12.4"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ver.7.3.0配信のお知らせ（Nintendo Switch 2／Nintendo Switch）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.12.4"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ver.7.3.1配信のお知らせ（PlayStation®5／PlayStation®4／Steam）"
-        },
-        {
-          "kind": "ADDED",
-          "text": "2026.12.4"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n➕ 2026.12.4\n➕ ver.7.3.0配信のお知らせ（Nintendo Switch 2／Nintendo Switch）\n➕ 2026.12.4\n➕ ver.7.3.1配信のお知らせ（PlayStation®5／PlayStation®4／Steam）\n➕ 2026.12.4\n…y 13 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "a2e9ae99f3f1372b",
-      "timestamp": "2026-12-04T08:13:19Z",
-      "url": "https://www.inazuma.jp/victory-road/competition/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "対戦 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 対戦 | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
-      "truncated": false
-    },
-    {
-      "id": "d8d56c9c692c730e",
-      "timestamp": "2026-12-04T08:03:58Z",
-      "url": "https://www.inazuma.jp/victory-road/best-shot/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "結果発表 | 感動共有! #イナズマベストショットキャンペーン | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 結果発表 | 感動共有! #イナズマベストショットキャンペーン | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
-      "truncated": false
-    },
-    {
-      "id": "0557af84b3e1e0c7",
-      "timestamp": "2026-12-04T08:03:58Z",
-      "url": "https://www.inazuma.jp/victory-road/character/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
-      "truncated": false
-    },
-    {
-      "id": "8e8e1e46c5400a6c",
-      "timestamp": "2026-12-04T08:03:58Z",
-      "url": "https://www.inazuma.jp/victory-road/character/chronicle/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "クロニクル | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): クロニクル | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
-      "truncated": false
-    },
-    {
-      "id": "615eb51276baf09b",
-      "timestamp": "2026-12-04T08:03:58Z",
-      "url": "https://www.inazuma.jp/victory-road/character/hokuyo/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "北陽学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 北陽学園 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
-      "truncated": false
-    },
-    {
-      "id": "fcb1e631e960fb01",
-      "timestamp": "2026-12-04T08:03:58Z",
-      "url": "https://www.inazuma.jp/victory-road/character/nagumohara-select/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "南雲原中 セレクトキャラ | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 南雲原中 セレクトキャラ | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
-      "truncated": false
-    },
-    {
-      "id": "0bcd75b489e90585",
-      "timestamp": "2026-12-04T08:03:58Z",
-      "url": "https://www.inazuma.jp/victory-road/character/nagumohara/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "南雲原中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 南雲原中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
-      "truncated": false
-    },
-    {
-      "id": "a0a2d5ca548ae7f0",
-      "timestamp": "2026-12-04T08:03:58Z",
-      "url": "https://www.inazuma.jp/victory-road/character/nishinomiya/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "西ノ宮中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 西ノ宮中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
-      "truncated": false
-    },
-    {
-      "id": "8d9d6373da069aed",
-      "timestamp": "2026-12-04T08:03:58Z",
-      "url": "https://www.inazuma.jp/victory-road/character/raimon/",
-      "franchise": "inazuma-eleven",
-      "type": "PAGE_CHANGED",
-      "title": "雷門中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): 雷門中 | キャラクター | イナズマイレブン 英雄たちのヴィクトリーロード",
-      "lines": [
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "（2026.11.11更新）",
-          "newText": "（2026.12.4更新）"
-        }
-      ],
-      "rawDetail": "✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）\n✏️ （2026.1~~1~~**2**.~~11~~**4**更新）",
       "truncated": false
     }
   ]
