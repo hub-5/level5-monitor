@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "a8c434a0ba8d4f1e",
+      "timestamp": "2026-12-18T03:33:24Z",
+      "url": "https://www.fantasylife.jp/fli/patchnote/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "パッチノート | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): パッチノート | ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.18 [JST]"
+        },
+        {
+          "kind": "ADDED",
+          "text": "ver.2.2.4配信のお知らせ"
+        },
+        {
+          "kind": "ADDED",
+          "text": "iOS"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報（2026.12.16更新）",
+          "newText": "アップデート情報（2026.12.18更新）"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.18 [JST]\n➕ ver.2.2.4配信のお知らせ\n➕ iOS\n✏️ アップデート情報（2026.12.1~~6~~**8**更新）",
+      "truncated": false
+    },
+    {
       "id": "8ae2172420cafc77",
       "timestamp": "2026-12-18T03:23:27Z",
       "url": "https://www.fantasylife.jp/fli/",
@@ -9225,27 +9255,6 @@
         }
       ],
       "rawDetail": "➕ 2026.12.1\n➕ 发售前宣传视频 现已公开！\n➕ 发售前宣传视频",
-      "truncated": false
-    },
-    {
-      "id": "14acbbd07a07defa",
-      "timestamp": "2026-12-01T08:23:37Z",
-      "url": "https://www.layton.jp/jouki/premiere/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "レイトン教授と蒸気の新世界 完成披露会",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界 完成披露会",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "ご視聴ありがとうございました。"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "LEVEL5ch（YouTube）"
-        }
-      ],
-      "rawDetail": "➕ ご視聴ありがとうございました。\n➖ LEVEL5ch（YouTube）",
       "truncated": false
     }
   ]
