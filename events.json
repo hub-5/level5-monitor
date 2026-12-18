@@ -2,6 +2,27 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "0efebd025c4bbda7",
+      "timestamp": "2026-12-18T12:23:09Z",
+      "url": "https://www.layton.jp/jouki/kr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "레이튼 교수와 증기의 신세계",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 레이튼 교수와 증기의 신세계",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "레이튼과 루크의 만남을 그린 최신 영상 공개!a href=\"https://www.youtube.com/embed/lGg-DYmG3fI?rel=0\" class=\"modal_movie\">레이튼과 루크의 만남을 그린 최신 영상 공개!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "레이튼과 루크의 만남을 그린 최신 영상 공개!"
+        }
+      ],
+      "rawDetail": "➖ 레이튼과 루크의 만남을 그린 최신 영상 공개!a href=\"https://www.youtube.com/embed/lGg-DYmG3fI?rel=0\" class=\"modal_movie\">레이튼과 루크의 만남을 그린 최신 영상 공개!\n➕ 레이튼과 루크의 만남을 그린 최신 영상 공개!",
+      "truncated": false
+    },
+    {
       "id": "2202b3693736500d",
       "timestamp": "2026-12-18T12:13:25Z",
       "url": "https://www.layton.jp/jouki/fr/",
@@ -8706,31 +8727,6 @@
         }
       ],
       "rawDetail": "➕ 2026.12.5\n➕ 「TVCM 家族会議篇」 、 「TVCM 言わないで篇」 、 「TVCM 家族でひらめいた篇」 を公開しました！\n➖ 東京ゲームショウ2026 試遊体験版 プレイ動画\n➕ TVCM 家族会議篇\n➖ PV（LEVEL5 VISION 2026 II Ver.）\n➕ TVCM 言わないで篇\n➖ The Making of \"The New World\" Theme Song\n➕ TVCM 家族でひらめいた篇",
-      "truncated": false
-    },
-    {
-      "id": "0f68704894205100",
-      "timestamp": "2026-12-05T06:13:12Z",
-      "url": "https://www.layton.jp/jouki/movie/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "ムービー | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ムービー | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "TVCM 家族会議篇"
-        },
-        {
-          "kind": "ADDED",
-          "text": "TVCM 言わないで篇"
-        },
-        {
-          "kind": "ADDED",
-          "text": "TVCM 家族でひらめいた篇"
-        }
-      ],
-      "rawDetail": "➕ TVCM 家族会議篇\n➕ TVCM 言わないで篇\n➕ TVCM 家族でひらめいた篇",
       "truncated": false
     }
   ]
