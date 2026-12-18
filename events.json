@@ -2,6 +2,27 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "2202b3693736500d",
+      "timestamp": "2026-12-18T12:13:25Z",
+      "url": "https://www.layton.jp/jouki/fr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "Professeur Layton et le Nouveau Monde à vapeur",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professeur Layton et le Nouveau Monde à vapeur",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "17/12/2026"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Consignes relatives à la diffusion de vidéos, d'images, d'astuces de jeu, de guides ou autres types de contenus mises à jour."
+        }
+      ],
+      "rawDetail": "➖ 17/12/2026\n➖ Consignes relatives à la diffusion de vidéos, d'images, d'astuces de jeu, de guides ou autres types de contenus mises à jour.",
+      "truncated": false
+    },
+    {
       "id": "326b64087aafb800",
       "timestamp": "2026-12-18T12:03:30Z",
       "url": "https://www.layton.jp/jouki/de/",
@@ -8710,51 +8731,6 @@
         }
       ],
       "rawDetail": "➕ TVCM 家族会議篇\n➕ TVCM 言わないで篇\n➕ TVCM 家族でひらめいた篇",
-      "truncated": false
-    },
-    {
-      "id": "698bfb7b601fb9e1",
-      "timestamp": "2026-12-04T09:13:21Z",
-      "url": "https://www.layton.jp/jouki/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "2026.12.4"
-        },
-        {
-          "kind": "ADDED",
-          "text": "「動画・静止画・攻略情報等の投稿および掲載に関するガイドライン」 、 「ストリーマーキット」 を公開しました！"
-        },
-        {
-          "kind": "ADDED",
-          "text": "動画・静止画・攻略情報等の"
-        },
-        {
-          "kind": "ADDED",
-          "text": "投稿および掲載に関するガイドライン"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ストリーマーキット"
-        },
-        {
-          "kind": "ADDED",
-          "text": "動画・静止画・攻略情報等の"
-        },
-        {
-          "kind": "ADDED",
-          "text": "投稿および掲載に関するガイドライン"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ストリーマーキット"
-        }
-      ],
-      "rawDetail": "➕ 2026.12.4\n➕ 「動画・静止画・攻略情報等の投稿および掲載に関するガイドライン」 、 「ストリーマーキット」 を公開しました！\n➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット\n➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット",
       "truncated": false
     }
   ]
