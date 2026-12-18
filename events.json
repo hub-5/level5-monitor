@@ -2,6 +2,55 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "86ee8366b50dfd1e",
+      "timestamp": "2026-12-18T06:43:33Z",
+      "url": "https://www.layton.jp/jouki/patchnote/261207/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "日刊ナゾ通信に関する機能の更新について | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 日刊ナゾ通信に関する機能の更新について | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "（※2026.12.18更新）"
+        }
+      ],
+      "rawDetail": "➕ （※2026.12.18更新）",
+      "truncated": false
+    },
+    {
+      "id": "f6e165885f9a118c",
+      "timestamp": "2026-12-18T06:43:33Z",
+      "url": "https://www.layton.jp/jouki/patchnote/ver_1_0_2/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "ver.1.0.2配信のお知らせ | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ver.1.0.2配信のお知らせ | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "更新日：2026.12.17 [JST]",
+          "newText": "更新日：2026.12.18 [JST]"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "●タイトル画面で「Esc」キーを押すと、ゲーム終了のメニューが表示される機能を追加しました。",
+          "newText": "●タイトル画面で「Esc」キーを押すと、ゲーム終了のウィンドウが表示される機能を追加しました。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "●「セーブ／ロード」メニューに、「ゲーム終了」ボタンを追加しました。",
+          "newText": "●「セーブ／ロード」メニューに、「ゲーム終了」の項目を追加しました。"
+        },
+        {
+          "kind": "ADDED",
+          "text": "（※2026.12.18更新）"
+        }
+      ],
+      "rawDetail": "✏️ 更新日：2026.12.1~~7~~**8** [JST]\n✏️ ●タイトル画面で「Esc」キーを押すと、ゲーム終了の~~メニュー~~**ウィンドウ**が表示される機能を追加しました。\n✏️ ●「セーブ／ロード」メニューに、「ゲーム終了」~~ボタン~~**の項目**を追加しました。\n➕ （※2026.12.18更新）",
+      "truncated": false
+    },
+    {
       "id": "e70e5f67798a4775",
       "timestamp": "2026-12-18T03:53:02Z",
       "url": "https://www.inazuma.jp/victory-road/",
@@ -8687,56 +8736,6 @@
       "type": "PAGE_CHANGED",
       "title": "ムービー | レイトン教授と蒸気の新世界",
       "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ムービー | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "動画・静止画・攻略情報等の"
-        },
-        {
-          "kind": "ADDED",
-          "text": "投稿および掲載に関するガイドライン"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ストリーマーキット"
-        }
-      ],
-      "rawDetail": "➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット",
-      "truncated": false
-    },
-    {
-      "id": "12006f97eca59d42",
-      "timestamp": "2026-12-04T09:13:21Z",
-      "url": "https://www.layton.jp/jouki/product/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "商品情報 | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 商品情報 | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "動画・静止画・攻略情報等の"
-        },
-        {
-          "kind": "ADDED",
-          "text": "投稿および掲載に関するガイドライン"
-        },
-        {
-          "kind": "ADDED",
-          "text": "ストリーマーキット"
-        }
-      ],
-      "rawDetail": "➕ 動画・静止画・攻略情報等の\n➕ 投稿および掲載に関するガイドライン\n➕ ストリーマーキット",
-      "truncated": false
-    },
-    {
-      "id": "5b30efa4ed080246",
-      "timestamp": "2026-12-04T09:13:21Z",
-      "url": "https://www.layton.jp/jouki/topics/240929/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
       "lines": [
         {
           "kind": "ADDED",
