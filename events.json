@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "3e9e33a87c29f157",
+      "timestamp": "2026-12-22T05:43:23Z",
+      "url": "https://www.layton.jp/jouki/topics/261009/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "トピックス | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "アップデート情報 （2026.12.17更新）",
+          "newText": "アップデート情報 （2026.12.21更新）"
+        }
+      ],
+      "rawDetail": "✏️ アップデート情報 （2026.12.**2**1~~7~~更新）",
+      "truncated": false
+    },
+    {
       "id": "00551f92c83b23d8",
       "timestamp": "2026-12-21T09:52:48Z",
       "url": "https://www.layton.jp/jouki/",
@@ -8564,51 +8582,6 @@
         }
       ],
       "rawDetail": "➕ 7.12.2026\n➕ ¡Ya están disponibles las páginas de guardado multiplataforma , preguntas frecuentes y actualización de \"Puzles diarios\" !\n➕ Información de actualizaciones\n➕ (Última actualización: 7.12.2026 (JST))\n➕ Cómo utilizar el guardado multiplataforma\n➕ Preguntas frecuentes\n➕ Información de actualizaciones\n➕ (Última actualización: 7.12.2026 (JST))\n…y 2 líneas más de diferencia.",
-      "truncated": true
-    },
-    {
-      "id": "8f6817a372dd548c",
-      "timestamp": "2026-12-07T11:33:24Z",
-      "url": "https://www.layton.jp/jouki/fr/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "Professeur Layton et le Nouveau Monde à vapeur",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professeur Layton et le Nouveau Monde à vapeur",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "7/12/2026"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Les pages : « Comment effectuer une sauvegarde multi-plateforme », « Foire aux questions » et une mise à jour des énigmes du jour sont désormais disponibles !"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Informations relatives aux mises à jour"
-        },
-        {
-          "kind": "ADDED",
-          "text": "(Dernière actualisation : 7/12/2026 (JST))"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Comment effectuer une sauvegarde multi-plateforme"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Foire aux questions"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Informations relatives aux mises à jour"
-        },
-        {
-          "kind": "ADDED",
-          "text": "(Dernière actualisation : 7/12/2026 (JST))"
-        }
-      ],
-      "rawDetail": "➕ 7/12/2026\n➕ Les pages : « Comment effectuer une sauvegarde multi-plateforme », « Foire aux questions » et une mise à jour des énigmes du jour sont désormais disponibles !\n➕ Informations relatives aux mises à jour\n➕ (Dernière actualisation : 7/12/2026 (JST))\n➕ Comment effectuer une sauvegarde multi-plateforme\n➕ Foire aux questions\n➕ Informations relatives aux mises à jour\n➕ (Dernière actualisation : 7/12/2026 (JST))\n…y 2 líneas más de diferencia.",
       "truncated": true
     }
   ]
