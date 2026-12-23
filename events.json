@@ -2,6 +2,27 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "19aba3c17ddabb27",
+      "timestamp": "2026-12-23T10:12:49Z",
+      "url": "https://www.inazuma.jp/re/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "イナズマイレブン RE",
+      "summary": "Modificada en Inazuma Eleven RE (IERE): イナズマイレブン RE",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "2026年予定"
+        },
+        {
+          "kind": "ADDED",
+          "text": "未定"
+        }
+      ],
+      "rawDetail": "➖ 2026年予定\n➕ 未定",
+      "truncated": false
+    },
+    {
       "id": "540a9365d63c0b8a",
       "timestamp": "2026-12-23T10:03:18Z",
       "url": "https://www.inazuma.jp/re/en/",
@@ -8309,91 +8330,6 @@
         }
       ],
       "rawDetail": "購入者アンケート | レイトン教授と蒸気の新世界\nレイトンシリーズサイト\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nトップページ\nゲーム概要\nムービー\n商品情報\n購入者アンケート\n日本語\n繁體中文\n简体中文\n実施期間：\n2026年12月10日（木）0:00～\n2027年2月9日（火）23:59（JST）\n『レイトン教授と蒸気の新世界…",
-      "truncated": true
-    },
-    {
-      "id": "cde41b5e931fa6b0",
-      "timestamp": "2026-12-09T15:04:05Z",
-      "url": "https://www.layton.jp/jouki/eula/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "エンドユーザーライセンス契約書 | レイトン教授と蒸気の新世界",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): エンドユーザーライセンス契約書 | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "エンドユーザーライセンス契約書 | レイトン教授と蒸気の新世界"
-        },
-        {
-          "kind": "OTHER",
-          "text": "レイトンシリーズサイト"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English US"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English UK"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Français"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Italiano"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Español"
-        },
-        {
-          "kind": "OTHER",
-          "text": "繁體中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "简体中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "한국어"
-        },
-        {
-          "kind": "OTHER",
-          "text": "トップページ"
-        },
-        {
-          "kind": "OTHER",
-          "text": "ゲーム概要"
-        },
-        {
-          "kind": "OTHER",
-          "text": "ムービー"
-        },
-        {
-          "kind": "OTHER",
-          "text": "商品情報"
-        },
-        {
-          "kind": "OTHER",
-          "text": "エンドユーザーライセンス契約書"
-        },
-        {
-          "kind": "OTHER",
-          "text": "株式会社レベルファイブ（以下｢当社｣）が提供するゲーム用ソフトウェア｢レイトン教授と蒸気の新世界｣（以下「本ソフトウェア」）の…"
-        }
-      ],
-      "rawDetail": "エンドユーザーライセンス契約書 | レイトン教授と蒸気の新世界\nレイトンシリーズサイト\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nトップページ\nゲーム概要\nムービー\n商品情報\nエンドユーザーライセンス契約書\n株式会社レベルファイブ（以下｢当社｣）が提供するゲーム用ソフトウェア｢レイトン教授と蒸気の新世界｣（以下「本ソフトウェア」）の…",
       "truncated": true
     }
   ]
