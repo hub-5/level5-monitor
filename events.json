@@ -2,6 +2,27 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "540a9365d63c0b8a",
+      "timestamp": "2026-12-23T10:03:18Z",
+      "url": "https://www.inazuma.jp/re/en/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN RE",
+      "summary": "Modificada en Inazuma Eleven RE (IERE): INAZUMA ELEVEN RE",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "Scheduled for release in 2026"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Undecided"
+        }
+      ],
+      "rawDetail": "➖ Scheduled for release in 2026\n➕ Undecided",
+      "truncated": false
+    },
+    {
       "id": "af12e4afc3ac37e8",
       "timestamp": "2026-12-23T03:03:17Z",
       "url": "https://www.inazuma.jp/victory-road/",
@@ -8374,49 +8395,6 @@
       ],
       "rawDetail": "エンドユーザーライセンス契約書 | レイトン教授と蒸気の新世界\nレイトンシリーズサイト\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nトップページ\nゲーム概要\nムービー\n商品情報\nエンドユーザーライセンス契約書\n株式会社レベルファイブ（以下｢当社｣）が提供するゲーム用ソフトウェア｢レイトン教授と蒸気の新世界｣（以下「本ソフトウェア」）の…",
       "truncated": true
-    },
-    {
-      "id": "656c2a7ba843b9d0",
-      "timestamp": "2026-12-08T10:43:33Z",
-      "url": "https://www.layton.jp/jouki/de/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "Professor Layton und die Neue Welt des Dampfes",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton und die Neue Welt des Dampfes",
-      "lines": [
-        {
-          "kind": "REMOVED",
-          "text": "Aktualisierungsinfo"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Update-Informationen"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "(Aktualisierungsdatum: 7.12.2026 [JST])",
-          "newText": "(Datum des Updates: 7.12.2026 [JST])"
-        },
-        {
-          "kind": "REMOVED",
-          "text": "Aktualisierungsinfo"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Update-Informationen"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "(Aktualisierungsdatum: 7.12.2026 [JST])",
-          "newText": "(Datum des Updates: 7.12.2026 [JST])"
-        },
-        {
-          "kind": "OTHER",
-          "text": "✏️ ***␣**Die unbefugte Vervielfältig**ung oder Weiterverbreit**ung von Texten, Bildern, Audio- oder Videoinhalten dieser Website ist strengstens untersagt."
-        }
-      ],
-      "rawDetail": "➖ Aktualisierungsinfo\n➕ Update-Informationen\n✏️ (~~Aktualisierungsd~~**D**atum** des Updates**: 7.12.2026 [JST])\n➖ Aktualisierungsinfo\n➕ Update-Informationen\n✏️ (~~Aktualisierungsd~~**D**atum** des Updates**: 7.12.2026 [JST])\n✏️ ***␣**Die unbefugte Vervielfältig**ung oder Weiterverbreit**ung von Texten, Bildern, Audio- oder Videoinhalten dieser Website ist strengstens untersagt.",
-      "truncated": false
     }
   ]
 }
