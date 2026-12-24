@@ -2,6 +2,96 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "17727d0a5103ce5d",
+      "timestamp": "2026-12-24T10:23:09Z",
+      "url": "https://www.fantasylife.jp/fli/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "summary": "Modificada en Fantasy Life i (FLI): ファンタジーライフｉ グルグルの竜と時をぬすむ少女",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.24"
+        },
+        {
+          "kind": "ADDED",
+          "text": "【ファンタジーライフｉセール記念特別対談】"
+        },
+        {
+          "kind": "ADDED",
+          "text": "はじめしゃちょー×日野晃博 を公開しました！"
+        },
+        {
+          "kind": "ADDED",
+          "text": "【ファンタジーライフｉセール記念特別対談】"
+        },
+        {
+          "kind": "ADDED",
+          "text": "はじめしゃちょー×日野晃博"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "スマホでFL！PV ～家族の裏の顔 編～"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "スマホでFL！PV ～FLから始まる恋 編～"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "スマホでFL！PV ～おばあちゃんの夢 編～"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.24\n➕ 【ファンタジーライフｉセール記念特別対談】\n➕ はじめしゃちょー×日野晃博 を公開しました！\n➕ 【ファンタジーライフｉセール記念特別対談】\n➕ はじめしゃちょー×日野晃博\n➖ スマホでFL！PV ～家族の裏の顔 編～\n➖ スマホでFL！PV ～FLから始まる恋 編～\n➖ スマホでFL！PV ～おばあちゃんの夢 編～\n…y 3 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
+      "id": "bb98cf7f9a687985",
+      "timestamp": "2026-12-24T10:23:09Z",
+      "url": "https://www.fantasylife.jp/fli/de/",
+      "franchise": "fantasy-life",
+      "type": "PAGE_CHANGED",
+      "title": "FANTASY LIFE i: Die Zeitdiebin",
+      "summary": "Modificada en Fantasy Life i (FLI): FANTASY LIFE i: Die Zeitdiebin",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.24"
+        },
+        {
+          "kind": "ADDED",
+          "text": "The \"Hajime Syacho × Akihiro Hino: A Special Talk to Mark the Fantasy Life i Sale\" has been released!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Hajime Syacho × Akihiro Hino:"
+        },
+        {
+          "kind": "ADDED",
+          "text": "A Special Talk to Mark the Fantasy Life i Sale"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Mobile – Teaser Trailer"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "How to Beat the Primordial Dragon"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Primordial Dragon Trailer"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "Which One Will You Choose? |"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.24\n➕ The \"Hajime Syacho × Akihiro Hino: A Special Talk to Mark the Fantasy Life i Sale\" has been released!\n➕ Hajime Syacho × Akihiro Hino:\n➕ A Special Talk to Mark the Fantasy Life i Sale\n➖ Mobile – Teaser Trailer\n➖ How to Beat the Primordial Dragon\n➖ Primordial Dragon Trailer\n➖ Which One Will You Choose? |\n…y 1 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
       "id": "8d5f4e9379c1549b",
       "timestamp": "2026-12-24T10:12:53Z",
       "url": "https://www.fantasylife.jp/fli/en/",
@@ -8309,84 +8399,6 @@
         }
       ],
       "rawDetail": "➕ To All Players\n➕ To All Players\n➕ A New Puzzle Every Day\n➕ Daily Puzzles\n➕ A New Puzzle Every Day\n➕ Daily Puzzles\n✏️ ~~Scheduled for release on ~~10 December 2026 (JST)\n✏️ ©**2026 **LEVEL5 Inc.",
-      "truncated": false
-    },
-    {
-      "id": "543f35e36c5598be",
-      "timestamp": "2026-12-09T16:33:51Z",
-      "url": "https://www.layton.jp/jouki/en-us/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "Professor Layton and the New World of Steam",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "To All Players"
-        },
-        {
-          "kind": "ADDED",
-          "text": "To All Players"
-        },
-        {
-          "kind": "ADDED",
-          "text": "A New Puzzle Every Day"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Daily Puzzles"
-        },
-        {
-          "kind": "ADDED",
-          "text": "A New Puzzle Every Day"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Daily Puzzles"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "Scheduled for release on December 10, 2026 (JST)",
-          "newText": "December 10, 2026 (JST)"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "©LEVEL5 Inc.",
-          "newText": "©2026 LEVEL5 Inc."
-        }
-      ],
-      "rawDetail": "➕ To All Players\n➕ To All Players\n➕ A New Puzzle Every Day\n➕ Daily Puzzles\n➕ A New Puzzle Every Day\n➕ Daily Puzzles\n✏️ ~~Scheduled for release on ~~December 10, 2026 (JST)\n✏️ ©**2026 **LEVEL5 Inc.",
-      "truncated": false
-    },
-    {
-      "id": "161421287d8cd387",
-      "timestamp": "2026-12-09T16:33:51Z",
-      "url": "https://www.layton.jp/jouki/enq/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "購入者アンケート | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 購入者アンケート | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "毎日新しいナゾを配信"
-        },
-        {
-          "kind": "ADDED",
-          "text": "日刊ナゾ通信"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "2026年12月10日（木）予定",
-          "newText": "2026年12月10日（木）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "©LEVEL5 Inc.",
-          "newText": "©2026 LEVEL5 Inc."
-        }
-      ],
-      "rawDetail": "➕ 毎日新しいナゾを配信\n➕ 日刊ナゾ通信\n✏️ 2026年12月10日（木）~~予定~~\n✏️ ©**2026 **LEVEL5 Inc.",
       "truncated": false
     }
   ]
