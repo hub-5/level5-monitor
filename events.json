@@ -2,6 +2,27 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "59cabe4df5006972",
+      "timestamp": "2026-12-24T09:23:05Z",
+      "url": "https://www.layton.jp/jouki/kr/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "레이튼 교수와 증기의 신세계",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 레이튼 교수와 증기의 신세계",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "레이튼과 루크의 만남을 그린 최신 영상 공개!a href=\"https://www.youtube.com/embed/lGg-DYmG3fI?rel=0\" class=\"modal_movie\">레이튼과 루크의 만남을 그린 최신 영상 공개!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "레이튼과 루크의 만남을 그린 최신 영상 공개!"
+        }
+      ],
+      "rawDetail": "➖ 레이튼과 루크의 만남을 그린 최신 영상 공개!a href=\"https://www.youtube.com/embed/lGg-DYmG3fI?rel=0\" class=\"modal_movie\">레이튼과 루크의 만남을 그린 최신 영상 공개!\n➕ 레이튼과 루크의 만남을 그린 최신 영상 공개!",
+      "truncated": false
+    },
+    {
       "id": "0b51e19b2cdf7ba7",
       "timestamp": "2026-12-24T09:13:11Z",
       "url": "https://www.layton.jp/jouki/",
@@ -8297,37 +8318,6 @@
       "type": "PAGE_CHANGED",
       "title": "「レイトン教授」シリーズ作品紹介 | レイトン教授と蒸気の新世界",
       "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 「レイトン教授」シリーズ作品紹介 | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "毎日新しいナゾを配信"
-        },
-        {
-          "kind": "ADDED",
-          "text": "日刊ナゾ通信"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "2026年12月10日（木）予定",
-          "newText": "2026年12月10日（木）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "©LEVEL5 Inc.",
-          "newText": "©2026 LEVEL5 Inc."
-        }
-      ],
-      "rawDetail": "➕ 毎日新しいナゾを配信\n➕ 日刊ナゾ通信\n✏️ 2026年12月10日（木）~~予定~~\n✏️ ©**2026 **LEVEL5 Inc.",
-      "truncated": false
-    },
-    {
-      "id": "fa4652a20f0481b6",
-      "timestamp": "2026-12-09T16:33:51Z",
-      "url": "https://www.layton.jp/jouki/movie/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "ムービー | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ムービー | レイトン教授と蒸気の新世界",
       "lines": [
         {
           "kind": "ADDED",
