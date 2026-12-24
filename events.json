@@ -2,6 +2,111 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "c8d213cab7f4c7ec",
+      "timestamp": "2026-12-24T03:03:20Z",
+      "url": "https://www.inazuma.jp/victory-road/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "イナズマイレブン 英雄たちのヴィクトリーロード",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): イナズマイレブン 英雄たちのヴィクトリーロード",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.24"
+        },
+        {
+          "kind": "ADDED",
+          "text": "「クロニクルモード ノンクレジットオープニング映像」を公開しました！"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.24\n➕ 「クロニクルモード ノンクレジットオープニング映像」を公開しました！",
+      "truncated": false
+    },
+    {
+      "id": "f5c20007b45297b9",
+      "timestamp": "2026-12-24T03:03:20Z",
+      "url": "https://www.inazuma.jp/victory-road/de/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Helden der Siegesstraße",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Helden der Siegesstraße",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.24"
+        },
+        {
+          "kind": "ADDED",
+          "text": "\"Chronicle Mode Opening (Creditless)\" is now live !"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.24\n➕ \"Chronicle Mode Opening (Creditless)\" is now live !",
+      "truncated": false
+    },
+    {
+      "id": "063d5bd4f212f923",
+      "timestamp": "2026-12-24T03:03:20Z",
+      "url": "https://www.inazuma.jp/victory-road/en/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Victory Road",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.24"
+        },
+        {
+          "kind": "ADDED",
+          "text": "\"Chronicle Mode Opening (Creditless)\" is now live !"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.24\n➕ \"Chronicle Mode Opening (Creditless)\" is now live !",
+      "truncated": false
+    },
+    {
+      "id": "aaf4b41a97ab4a2b",
+      "timestamp": "2026-12-24T03:03:20Z",
+      "url": "https://www.inazuma.jp/victory-road/es/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Heroes' Victory Road",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Heroes' Victory Road",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.24"
+        },
+        {
+          "kind": "ADDED",
+          "text": "\"Chronicle Mode Opening (Creditless)\" is now live !"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.24\n➕ \"Chronicle Mode Opening (Creditless)\" is now live !",
+      "truncated": false
+    },
+    {
+      "id": "d517b41e017d8188",
+      "timestamp": "2026-12-24T03:03:20Z",
+      "url": "https://www.inazuma.jp/victory-road/fr/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Victory Road",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.24"
+        },
+        {
+          "kind": "ADDED",
+          "text": "\"Chronicle Mode Opening (Creditless)\" is now live !"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.24\n➕ \"Chronicle Mode Opening (Creditless)\" is now live !",
+      "truncated": false
+    },
+    {
       "id": "19aba3c17ddabb27",
       "timestamp": "2026-12-23T10:12:49Z",
       "url": "https://www.inazuma.jp/re/",
@@ -8122,215 +8227,6 @@
       ],
       "rawDetail": "➕ 購入者アンケート\n➕ エンドユーザーライセンス契約書\n➕ お問い合わせフォーム",
       "truncated": false
-    },
-    {
-      "id": "fbf92f3734287745",
-      "timestamp": "2026-12-09T15:04:05Z",
-      "url": "https://www.layton.jp/jouki/topics/250925/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "購入者アンケート"
-        },
-        {
-          "kind": "ADDED",
-          "text": "エンドユーザーライセンス契約書"
-        },
-        {
-          "kind": "ADDED",
-          "text": "お問い合わせフォーム"
-        }
-      ],
-      "rawDetail": "➕ 購入者アンケート\n➕ エンドユーザーライセンス契約書\n➕ お問い合わせフォーム",
-      "truncated": false
-    },
-    {
-      "id": "f7004eaf7d832591",
-      "timestamp": "2026-12-09T15:04:05Z",
-      "url": "https://www.layton.jp/jouki/topics/261001/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "購入者アンケート"
-        },
-        {
-          "kind": "ADDED",
-          "text": "エンドユーザーライセンス契約書"
-        },
-        {
-          "kind": "ADDED",
-          "text": "お問い合わせフォーム"
-        }
-      ],
-      "rawDetail": "➕ 購入者アンケート\n➕ エンドユーザーライセンス契約書\n➕ お問い合わせフォーム",
-      "truncated": false
-    },
-    {
-      "id": "3c7d1d19971b5c90",
-      "timestamp": "2026-12-09T15:04:05Z",
-      "url": "https://www.layton.jp/jouki/topics/261009/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "購入者アンケート"
-        },
-        {
-          "kind": "ADDED",
-          "text": "エンドユーザーライセンス契約書"
-        },
-        {
-          "kind": "ADDED",
-          "text": "お問い合わせフォーム"
-        }
-      ],
-      "rawDetail": "➕ 購入者アンケート\n➕ エンドユーザーライセンス契約書\n➕ お問い合わせフォーム",
-      "truncated": false
-    },
-    {
-      "id": "26f4d2e17519a590",
-      "timestamp": "2026-12-09T15:04:05Z",
-      "url": "https://www.layton.jp/jouki/topics/261201/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "購入者アンケート"
-        },
-        {
-          "kind": "ADDED",
-          "text": "エンドユーザーライセンス契約書"
-        },
-        {
-          "kind": "ADDED",
-          "text": "お問い合わせフォーム"
-        }
-      ],
-      "rawDetail": "➕ 購入者アンケート\n➕ エンドユーザーライセンス契約書\n➕ お問い合わせフォーム",
-      "truncated": false
-    },
-    {
-      "id": "8bfe41112b189e92",
-      "timestamp": "2026-12-09T15:04:05Z",
-      "url": "https://www.layton.jp/jouki/enq/",
-      "franchise": "professor-layton",
-      "type": "PAGE_NEW",
-      "title": "購入者アンケート | レイトン教授と蒸気の新世界",
-      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): 購入者アンケート | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "OTHER",
-          "text": "購入者アンケート | レイトン教授と蒸気の新世界"
-        },
-        {
-          "kind": "OTHER",
-          "text": "レイトンシリーズサイト"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English US"
-        },
-        {
-          "kind": "OTHER",
-          "text": "English UK"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Français"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Italiano"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Deutsch"
-        },
-        {
-          "kind": "OTHER",
-          "text": "Español"
-        },
-        {
-          "kind": "OTHER",
-          "text": "繁體中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "简体中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "한국어"
-        },
-        {
-          "kind": "OTHER",
-          "text": "トップページ"
-        },
-        {
-          "kind": "OTHER",
-          "text": "ゲーム概要"
-        },
-        {
-          "kind": "OTHER",
-          "text": "ムービー"
-        },
-        {
-          "kind": "OTHER",
-          "text": "商品情報"
-        },
-        {
-          "kind": "OTHER",
-          "text": "購入者アンケート"
-        },
-        {
-          "kind": "OTHER",
-          "text": "日本語"
-        },
-        {
-          "kind": "OTHER",
-          "text": "繁體中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "简体中文"
-        },
-        {
-          "kind": "OTHER",
-          "text": "実施期間："
-        },
-        {
-          "kind": "OTHER",
-          "text": "2026年12月10日（木）0:00～"
-        },
-        {
-          "kind": "OTHER",
-          "text": "2027年2月9日（火）23:59（JST）"
-        },
-        {
-          "kind": "OTHER",
-          "text": "『レイトン教授と蒸気の新世界…"
-        }
-      ],
-      "rawDetail": "購入者アンケート | レイトン教授と蒸気の新世界\nレイトンシリーズサイト\n日本語\nEnglish US\nEnglish UK\nFrançais\nItaliano\nDeutsch\nEspañol\n繁體中文\n简体中文\n한국어\nトップページ\nゲーム概要\nムービー\n商品情報\n購入者アンケート\n日本語\n繁體中文\n简体中文\n実施期間：\n2026年12月10日（木）0:00～\n2027年2月9日（火）23:59（JST）\n『レイトン教授と蒸気の新世界…",
-      "truncated": true
     }
   ]
 }
