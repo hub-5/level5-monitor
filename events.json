@@ -2,6 +2,76 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "9eddf38c7caaa8c7",
+      "timestamp": "2026-12-25T10:02:54Z",
+      "url": "https://www.layton.jp/jouki/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "ADDED",
+          "text": "2026.12.25"
+        },
+        {
+          "kind": "ADDED",
+          "text": "「レイトン教授と蒸気の新世界 完成披露会」イベントレポートを公開しました！"
+        }
+      ],
+      "rawDetail": "➕ 2026.12.25\n➕ 「レイトン教授と蒸気の新世界 完成披露会」イベントレポートを公開しました！",
+      "truncated": false
+    },
+    {
+      "id": "59907c2fe1bd5436",
+      "timestamp": "2026-12-25T10:02:54Z",
+      "url": "https://www.layton.jp/jouki/premiere/report/",
+      "franchise": "professor-layton",
+      "type": "PAGE_NEW",
+      "title": "イベントレポート | レイトン教授と蒸気の新世界 完成披露会",
+      "summary": "Nueva página en Professor Layton: New World of Steam (PLNWOS): イベントレポート | レイトン教授と蒸気の新世界 完成披露会",
+      "lines": [
+        {
+          "kind": "OTHER",
+          "text": "イベントレポート | レイトン教授と蒸気の新世界 完成披露会"
+        },
+        {
+          "kind": "OTHER",
+          "text": "レイトンシリーズサイト"
+        },
+        {
+          "kind": "OTHER",
+          "text": "日本語"
+        },
+        {
+          "kind": "OTHER",
+          "text": "English"
+        },
+        {
+          "kind": "OTHER",
+          "text": "イベントレポート"
+        },
+        {
+          "kind": "OTHER",
+          "text": "『レイトン教授と蒸気の新世界』の完成を記念し、完成披露会を開催。"
+        },
+        {
+          "kind": "OTHER",
+          "text": "エルシャール・レイトン役 大泉洋さん、ルーク・トライトン役 今田美桜さん、エッグマフィン・ソンダー役 高杉真宙さん、"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ナゾ開発を手掛けた、知的エンタメ集団QuizKnockから、伊沢拓司さん、山本祥彰さん、湯川英さんにご登壇いただきました。"
+        },
+        {
+          "kind": "OTHER",
+          "text": "ファ…"
+        }
+      ],
+      "rawDetail": "イベントレポート | レイトン教授と蒸気の新世界 完成披露会\nレイトンシリーズサイト\n日本語\nEnglish\nイベントレポート\n『レイトン教授と蒸気の新世界』の完成を記念し、完成披露会を開催。\nエルシャール・レイトン役 大泉洋さん、ルーク・トライトン役 今田美桜さん、エッグマフィン・ソンダー役 高杉真宙さん、\nナゾ開発を手掛けた、知的エンタメ集団QuizKnockから、伊沢拓司さん、山本祥彰さん、湯川英さんにご登壇いただきました。\nファ…",
+      "truncated": true
+    },
+    {
       "id": "f0c0b35de2b4c1d1",
       "timestamp": "2026-12-25T06:03:14Z",
       "url": "https://www.layton.jp/jouki/movie/",
@@ -8275,100 +8345,6 @@
         }
       ],
       "rawDetail": "➕ 毎日新しいナゾを配信\n➕ 日刊ナゾ通信\n✏️ 2026年12月10日（木）~~予定~~\n✏️ ©**2026 **LEVEL5 Inc.",
-      "truncated": false
-    },
-    {
-      "id": "3c606291aaefa60e",
-      "timestamp": "2026-12-09T16:33:51Z",
-      "url": "https://www.layton.jp/jouki/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "プレイ中の方へ"
-        },
-        {
-          "kind": "ADDED",
-          "text": "プレイ中の方へ"
-        },
-        {
-          "kind": "ADDED",
-          "text": "毎日新しいナゾを配信"
-        },
-        {
-          "kind": "ADDED",
-          "text": "日刊ナゾ通信"
-        },
-        {
-          "kind": "ADDED",
-          "text": "毎日新しいナゾを配信"
-        },
-        {
-          "kind": "ADDED",
-          "text": "日刊ナゾ通信"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "2026年12月10日（木）予定",
-          "newText": "2026年12月10日（木）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "©LEVEL5 Inc.",
-          "newText": "©2026 LEVEL5 Inc."
-        }
-      ],
-      "rawDetail": "➕ プレイ中の方へ\n➕ プレイ中の方へ\n➕ 毎日新しいナゾを配信\n➕ 日刊ナゾ通信\n➕ 毎日新しいナゾを配信\n➕ 日刊ナゾ通信\n✏️ 2026年12月10日（木）~~予定~~\n✏️ ©**2026 **LEVEL5 Inc.",
-      "truncated": false
-    },
-    {
-      "id": "22b826b4e5d69e3b",
-      "timestamp": "2026-12-09T16:33:51Z",
-      "url": "https://www.layton.jp/jouki/de/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "Professor Layton und die Neue Welt des Dampfes",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton und die Neue Welt des Dampfes",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "An Alle Spieler"
-        },
-        {
-          "kind": "ADDED",
-          "text": "An Alle Spieler"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Ein neues Rätsel, jeden Tag"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Rätsel des Tages"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Ein neues Rätsel, jeden Tag"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Rätsel des Tages"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "Voraussichtlich 10. Dezember 2026 (JST)",
-          "newText": "10. Dezember 2026 (JST)"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "©LEVEL5 Inc.",
-          "newText": "©2026 LEVEL5 Inc."
-        }
-      ],
-      "rawDetail": "➕ An Alle Spieler\n➕ An Alle Spieler\n➕ Ein neues Rätsel, jeden Tag\n➕ Rätsel des Tages\n➕ Ein neues Rätsel, jeden Tag\n➕ Rätsel des Tages\n✏️ ~~Voraussichtlich ~~10. Dezember 2026 (JST)\n✏️ ©**2026 **LEVEL5 Inc.",
       "truncated": false
     }
   ]
