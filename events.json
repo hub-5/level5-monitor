@@ -2,6 +2,53 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "b9a36ec5fedc67de",
+      "timestamp": "2026-12-25T11:59:45Z",
+      "url": "https://www.layton.jp/jouki/premiere/report/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "イベントレポート | レイトン教授と蒸気の新世界 完成披露会",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): イベントレポート | レイトン教授と蒸気の新世界 完成披露会",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "MCは声優の吉岡茉祐さんが務め、今作含むレイトンシリーズの総監督／ゲームデザイン／脚本を務める日野晃博が登壇しました。"
+        },
+        {
+          "kind": "REMOVED",
+          "text": "イベントの冒頭では、吉岡さんが今作に登場するキャラクター「サンデー」の声を担当することも発表いたしました。"
+        },
+        {
+          "kind": "ADDED",
+          "text": "MCは声優の吉岡茉祐さんが務め、今作を含む「レイトン」シリーズの総監督／ゲームデザイン／脚本を務める日野晃博が登壇しました。"
+        },
+        {
+          "kind": "ADDED",
+          "text": "イベントの冒頭では、"
+        },
+        {
+          "kind": "ADDED",
+          "text": "吉岡茉祐さんが今作に登場するキャラクター"
+        },
+        {
+          "kind": "ADDED",
+          "text": "「サンデー」の声を担当することも発表いたしました。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "大泉洋さん、今田美桜さん、高杉真宙さんが登壇し、作品、キャラクターについての魅力、キャスティングや収録の際の裏話など、様々な話題のトークを行いました。",
+          "newText": "大泉洋さん、今田美桜さん、高杉真宙さんが登壇し、作品やキャラクターの魅力、キャスティングや収録の際の裏話など、様々な話題でトークを繰り広げました。"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "エリノア／エリーダを演じた吉岡里帆さん、メインテーマ曲「The New World」の作曲を手がけた久石譲さん、作詞・歌唱を担当した幾田りらさんから、作品や楽曲への思いが込められたメッセージが寄せられました。",
+          "newText": "エリノア／エリーダを演じた吉岡里帆さん、メインテーマ曲「The New World」の作曲を手掛けた久石譲さん、作詞・歌唱を担当した幾田りらさんから、作品や楽曲への思いが込められたメッセージが寄せられました。"
+        }
+      ],
+      "rawDetail": "➖ MCは声優の吉岡茉祐さんが務め、今作含むレイトンシリーズの総監督／ゲームデザイン／脚本を務める日野晃博が登壇しました。\n➖ イベントの冒頭では、吉岡さんが今作に登場するキャラクター「サンデー」の声を担当することも発表いたしました。\n➕ MCは声優の吉岡茉祐さんが務め、今作を含む「レイトン」シリーズの総監督／ゲームデザイン／脚本を務める日野晃博が登壇しました。\n➕ イベントの冒頭では、\n➕ 吉岡茉祐さんが今作に登場するキャラクター\n➕ 「サンデー」の声を担当することも発表いたしました。\n✏️ 大泉洋さん、今田美桜さん、高杉真宙さんが登壇し、作品~~、~~**や**キャラクター~~について~~の魅力、キャスティングや収録の際の裏話など、様々な話題~~の~~**で**トークを~~行い~~**繰り広げ**ました。\n✏️ エリノア／エリーダを演じた吉岡里帆さん、メインテーマ曲「The New World」の作曲を手~~が~~**掛**けた久石譲さん、作詞・歌唱を担当した幾田りらさんから、作品や楽曲への思いが込められたメッセージが寄せられました。\n…y 1 líneas más de diferencia.",
+      "truncated": true
+    },
+    {
       "id": "e8930a4f5ea51354",
       "timestamp": "2026-12-25T11:53:16Z",
       "url": "https://www.inazuma.jp/victory-road/de/",
@@ -8233,37 +8280,6 @@
       "type": "PAGE_CHANGED",
       "title": "クロスセーブを行う方法 | レイトン教授と蒸気の新世界",
       "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): クロスセーブを行う方法 | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "毎日新しいナゾを配信"
-        },
-        {
-          "kind": "ADDED",
-          "text": "日刊ナゾ通信"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "2026年12月10日（木）予定",
-          "newText": "2026年12月10日（木）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "©LEVEL5 Inc.",
-          "newText": "©2026 LEVEL5 Inc."
-        }
-      ],
-      "rawDetail": "➕ 毎日新しいナゾを配信\n➕ 日刊ナゾ通信\n✏️ 2026年12月10日（木）~~予定~~\n✏️ ©**2026 **LEVEL5 Inc.",
-      "truncated": false
-    },
-    {
-      "id": "da059cc431ad88a7",
-      "timestamp": "2026-12-09T16:43:35Z",
-      "url": "https://www.layton.jp/jouki/guideline/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 動画・静止画・攻略情報等の投稿および掲載に関するガイドライン | レイトン教授と蒸気の新世界",
       "lines": [
         {
           "kind": "ADDED",
