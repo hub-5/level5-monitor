@@ -2,6 +2,58 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "e8080eb6a4585f8c",
+      "timestamp": "2026-12-25T11:43:11Z",
+      "url": "https://www.inazuma.jp/victory-road/es/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Heroes' Victory Road",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Heroes' Victory Road",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "The Official Page for the Demo Is Now Live!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "¡La página oficial de la demo ya está disponible!"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "*©2025 Valve Corporation. Steam y el logotipo de Steam son marcas comerciales o registradas de Valve Corporation en los EE. UU. u otros países.",
+          "newText": "*©2026 Valve Corporation. Steam y el logotipo de Steam son marcas comerciales o registradas de Valve Corporation en los EE. UU. u otros países."
+        }
+      ],
+      "rawDetail": "➖ The Official Page for the Demo Is Now Live!\n➕ ¡La página oficial de la demo ya está disponible!\n✏️ *©202~~5~~**6** Valve Corporation. Steam y el logotipo de Steam son marcas comerciales o registradas de Valve Corporation en los EE. UU. u otros países.",
+      "truncated": false
+    },
+    {
+      "id": "1561b5d7e84530cc",
+      "timestamp": "2026-12-25T11:43:11Z",
+      "url": "https://www.inazuma.jp/victory-road/fr/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Victory Road",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "The Official Page for the Demo Is Now Live!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "La page officielle de la démo est désormais disponible !"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "* ©2025 Valve Corporation. Steam et le logo Steam sont des marques déposées et/ou des marques enregistrées par Valve Corporation aux É.U. et/ou dans d'autres pays.",
+          "newText": "* ©2026 Valve Corporation. Steam et le logo Steam sont des marques déposées et/ou des marques enregistrées par Valve Corporation aux É.U. et/ou dans d'autres pays."
+        }
+      ],
+      "rawDetail": "➖ The Official Page for the Demo Is Now Live!\n➕ La page officielle de la démo est désormais disponible !\n✏️ * ©202~~5~~**6** Valve Corporation. Steam et le logo Steam sont des marques déposées et/ou des marques enregistrées par Valve Corporation aux É.U. et/ou dans d'autres pays.",
+      "truncated": false
+    },
+    {
       "id": "9eddf38c7caaa8c7",
       "timestamp": "2026-12-25T10:02:54Z",
       "url": "https://www.layton.jp/jouki/",
@@ -8283,68 +8335,6 @@
         }
       ],
       "rawDetail": "➕ 플레이어분들께\n➕ 플레이어분들께\n➕ 매일 새로운 수수께끼 배포\n➕ 오늘의 수수께끼\n➕ 매일 새로운 수수께끼 배포\n➕ 오늘의 수수께끼\n✏️ 2026년 12월 10일(목)~~ 출시 예정（JST）~~\n✏️ ©**2026 **LEVEL5 Inc.",
-      "truncated": false
-    },
-    {
-      "id": "e93232217eff55a0",
-      "timestamp": "2026-12-09T16:43:35Z",
-      "url": "https://www.layton.jp/jouki/patchnote/261207/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "日刊ナゾ通信に関する機能の更新について | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 日刊ナゾ通信に関する機能の更新について | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "毎日新しいナゾを配信"
-        },
-        {
-          "kind": "ADDED",
-          "text": "日刊ナゾ通信"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "2026年12月10日（木）予定",
-          "newText": "2026年12月10日（木）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "©LEVEL5 Inc.",
-          "newText": "©2026 LEVEL5 Inc."
-        }
-      ],
-      "rawDetail": "➕ 毎日新しいナゾを配信\n➕ 日刊ナゾ通信\n✏️ 2026年12月10日（木）~~予定~~\n✏️ ©**2026 **LEVEL5 Inc.",
-      "truncated": false
-    },
-    {
-      "id": "9e7e9ce32dd9533a",
-      "timestamp": "2026-12-09T16:43:35Z",
-      "url": "https://www.layton.jp/jouki/topics/261009/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "トピックス | レイトン教授と蒸気の新世界",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): トピックス | レイトン教授と蒸気の新世界",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "毎日新しいナゾを配信"
-        },
-        {
-          "kind": "ADDED",
-          "text": "日刊ナゾ通信"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "2026年12月10日（木）予定",
-          "newText": "2026年12月10日（木）"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "©LEVEL5 Inc.",
-          "newText": "©2026 LEVEL5 Inc."
-        }
-      ],
-      "rawDetail": "➕ 毎日新しいナゾを配信\n➕ 日刊ナゾ通信\n✏️ 2026年12月10日（木）~~予定~~\n✏️ ©**2026 **LEVEL5 Inc.",
       "truncated": false
     }
   ]
