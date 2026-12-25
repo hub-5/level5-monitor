@@ -2,6 +2,23 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "f0c0b35de2b4c1d1",
+      "timestamp": "2026-12-25T06:03:14Z",
+      "url": "https://www.layton.jp/jouki/movie/",
+      "franchise": "professor-layton",
+      "type": "PAGE_CHANGED",
+      "title": "ムービー | レイトン教授と蒸気の新世界",
+      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): ムービー | レイトン教授と蒸気の新世界",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "ファイナルトレーラー"
+        }
+      ],
+      "rawDetail": "➖ ファイナルトレーラー",
+      "truncated": false
+    },
+    {
       "id": "17727d0a5103ce5d",
       "timestamp": "2026-12-24T10:23:09Z",
       "url": "https://www.fantasylife.jp/fli/",
@@ -8352,53 +8369,6 @@
         }
       ],
       "rawDetail": "➕ An Alle Spieler\n➕ An Alle Spieler\n➕ Ein neues Rätsel, jeden Tag\n➕ Rätsel des Tages\n➕ Ein neues Rätsel, jeden Tag\n➕ Rätsel des Tages\n✏️ ~~Voraussichtlich ~~10. Dezember 2026 (JST)\n✏️ ©**2026 **LEVEL5 Inc.",
-      "truncated": false
-    },
-    {
-      "id": "c57eabd8cf1bd2d3",
-      "timestamp": "2026-12-09T16:33:51Z",
-      "url": "https://www.layton.jp/jouki/en-gb/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "Professor Layton and the New World of Steam",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Professor Layton and the New World of Steam",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "To All Players"
-        },
-        {
-          "kind": "ADDED",
-          "text": "To All Players"
-        },
-        {
-          "kind": "ADDED",
-          "text": "A New Puzzle Every Day"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Daily Puzzles"
-        },
-        {
-          "kind": "ADDED",
-          "text": "A New Puzzle Every Day"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Daily Puzzles"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "Scheduled for release on 10 December 2026 (JST)",
-          "newText": "10 December 2026 (JST)"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "©LEVEL5 Inc.",
-          "newText": "©2026 LEVEL5 Inc."
-        }
-      ],
-      "rawDetail": "➕ To All Players\n➕ To All Players\n➕ A New Puzzle Every Day\n➕ Daily Puzzles\n➕ A New Puzzle Every Day\n➕ Daily Puzzles\n✏️ ~~Scheduled for release on ~~10 December 2026 (JST)\n✏️ ©**2026 **LEVEL5 Inc.",
       "truncated": false
     }
   ]
