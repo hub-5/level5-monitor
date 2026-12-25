@@ -2,6 +2,50 @@
   "schemaVersion": 1,
   "events": [
     {
+      "id": "e8930a4f5ea51354",
+      "timestamp": "2026-12-25T11:53:16Z",
+      "url": "https://www.inazuma.jp/victory-road/de/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Helden der Siegesstraße",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Helden der Siegesstraße",
+      "lines": [
+        {
+          "kind": "REMOVED",
+          "text": "The Official Page for the Demo Is Now Live!"
+        },
+        {
+          "kind": "ADDED",
+          "text": "Die offizielle Website zur Demo ist jetzt online!"
+        },
+        {
+          "kind": "CHANGED",
+          "oldText": "*©2025 Valve Corporation. Steam und das Steam Logo sind Warenzeichen und/oder eingetragene Warenzeichen von Valve Corporation in den USA und/oder anderen Ländern.",
+          "newText": "*©2026 Valve Corporation. Steam und das Steam Logo sind Warenzeichen und/oder eingetragene Warenzeichen von Valve Corporation in den USA und/oder anderen Ländern."
+        }
+      ],
+      "rawDetail": "➖ The Official Page for the Demo Is Now Live!\n➕ Die offizielle Website zur Demo ist jetzt online!\n✏️ *©202~~5~~**6** Valve Corporation. Steam und das Steam Logo sind Warenzeichen und/oder eingetragene Warenzeichen von Valve Corporation in den USA und/oder anderen Ländern.",
+      "truncated": false
+    },
+    {
+      "id": "bcc901741123b7e0",
+      "timestamp": "2026-12-25T11:53:16Z",
+      "url": "https://www.inazuma.jp/victory-road/en/",
+      "franchise": "inazuma-eleven",
+      "type": "PAGE_CHANGED",
+      "title": "INAZUMA ELEVEN: Victory Road",
+      "summary": "Modificada en Inazuma Eleven: Victory Road (IEVR): INAZUMA ELEVEN: Victory Road",
+      "lines": [
+        {
+          "kind": "CHANGED",
+          "oldText": "*©2025 Valve Corporation. Steam and the Steam logo are trademarks and/or registered trademarks of Valve Corporation in the U.S. and/or other countries.",
+          "newText": "*©2026 Valve Corporation. Steam and the Steam logo are trademarks and/or registered trademarks of Valve Corporation in the U.S. and/or other countries."
+        }
+      ],
+      "rawDetail": "✏️ *©202~~5~~**6** Valve Corporation. Steam and the Steam logo are trademarks and/or registered trademarks of Valve Corporation in the U.S. and/or other countries.",
+      "truncated": false
+    },
+    {
       "id": "e8080eb6a4585f8c",
       "timestamp": "2026-12-25T11:43:11Z",
       "url": "https://www.inazuma.jp/victory-road/es/",
@@ -8241,100 +8285,6 @@
         }
       ],
       "rawDetail": "➕ 毎日新しいナゾを配信\n➕ 日刊ナゾ通信\n✏️ 2026年12月10日（木）~~予定~~\n✏️ ©**2026 **LEVEL5 Inc.",
-      "truncated": false
-    },
-    {
-      "id": "8a7b4b2cf87d570e",
-      "timestamp": "2026-12-09T16:43:35Z",
-      "url": "https://www.layton.jp/jouki/it/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "Il professor Layton e il Nuovo Mondo a vapore",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): Il professor Layton e il Nuovo Mondo a vapore",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "A tutti voi che state giocando"
-        },
-        {
-          "kind": "ADDED",
-          "text": "A tutti voi che state giocando"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Un enigma nuovo ogni giorno"
-        },
-        {
-          "kind": "ADDED",
-          "text": "enigmi del giorno"
-        },
-        {
-          "kind": "ADDED",
-          "text": "Un enigma nuovo ogni giorno"
-        },
-        {
-          "kind": "ADDED",
-          "text": "enigmi del giorno"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "Uscita prevista per il 10 dicembre 2026 (JST)",
-          "newText": "10 dicembre 2026 (JST)"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "©LEVEL5 Inc.",
-          "newText": "©2026 LEVEL5 Inc."
-        }
-      ],
-      "rawDetail": "➕ A tutti voi che state giocando\n➕ A tutti voi che state giocando\n➕ Un enigma nuovo ogni giorno\n➕ enigmi del giorno\n➕ Un enigma nuovo ogni giorno\n➕ enigmi del giorno\n✏️ ~~Uscita prevista per il ~~10 dicembre 2026 (JST)\n✏️ ©**2026 **LEVEL5 Inc.",
-      "truncated": false
-    },
-    {
-      "id": "f818c7dbe8c64c49",
-      "timestamp": "2026-12-09T16:43:35Z",
-      "url": "https://www.layton.jp/jouki/kr/",
-      "franchise": "professor-layton",
-      "type": "PAGE_CHANGED",
-      "title": "레이튼 교수와 증기의 신세계",
-      "summary": "Modificada en Professor Layton: New World of Steam (PLNWOS): 레이튼 교수와 증기의 신세계",
-      "lines": [
-        {
-          "kind": "ADDED",
-          "text": "플레이어분들께"
-        },
-        {
-          "kind": "ADDED",
-          "text": "플레이어분들께"
-        },
-        {
-          "kind": "ADDED",
-          "text": "매일 새로운 수수께끼 배포"
-        },
-        {
-          "kind": "ADDED",
-          "text": "오늘의 수수께끼"
-        },
-        {
-          "kind": "ADDED",
-          "text": "매일 새로운 수수께끼 배포"
-        },
-        {
-          "kind": "ADDED",
-          "text": "오늘의 수수께끼"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "2026년 12월 10일(목) 출시 예정（JST）",
-          "newText": "2026년 12월 10일(목)"
-        },
-        {
-          "kind": "CHANGED",
-          "oldText": "©LEVEL5 Inc.",
-          "newText": "©2026 LEVEL5 Inc."
-        }
-      ],
-      "rawDetail": "➕ 플레이어분들께\n➕ 플레이어분들께\n➕ 매일 새로운 수수께끼 배포\n➕ 오늘의 수수께끼\n➕ 매일 새로운 수수께끼 배포\n➕ 오늘의 수수께끼\n✏️ 2026년 12월 10일(목)~~ 출시 예정（JST）~~\n✏️ ©**2026 **LEVEL5 Inc.",
       "truncated": false
     }
   ]
